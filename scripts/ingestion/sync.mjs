@@ -5,7 +5,7 @@ import {stableId} from './pipeline.mjs';
 const url=process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key=process.env.SUPABASE_SECRET_KEY;
 if(!url||!key||key.startsWith('sb_publishable_')||key===process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY){
- console.error('Direct sync needs SUPABASE_SECRET_KEY in local .env.local. Keep it server-only; never paste it into chat. No fetch or writes performed.');process.exit(1);
+ console.error('Direct sync needs SUPABASE_SECRET_KEY in the server environment (local .env.local or Actions secret). Keep it server-only; never paste it into chat. No fetch or writes performed.');process.exit(1);
 }
 if(!key.startsWith('sb_secret_')){
  try{if(JSON.parse(Buffer.from(key.split('.')[1],'base64url').toString()).role!=='service_role')throw new Error();}

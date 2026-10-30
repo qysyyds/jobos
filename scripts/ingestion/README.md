@@ -89,3 +89,19 @@ pnpm jobs:verify-sync --scope pension-statistics
 ```
 
 This snapshots catalog IDs/first-ingested times and personal record counts, performs a fresh fetch/direct sync, replays the exact generated batch once (no second upstream fetch), and checks stable records, unique fingerprints and unchanged personal counts. The sanitized result is saved to `work/ingestion/sync-verification.json`. `jobs:sync --reuse` only accepts a batch fetched within the last hour. No real-write acceptance is claimed until that command completes successfully with the configured project.
+
+## Cloud schedule (GitHub Actions)
+
+`.github/workflows/sync-jobs.yml` runs every six hours at minute 17 UTC
+(00:17, 06:17, 12:17, 18:17) and supports manual **Run workflow**.
+All registered boards are synced; overlapping runs are serialized. The job has
+read-only repository permissions and a 30-minute timeout. Failed sources make
+the run fail while keeping their previous successful checkpoint.
+
+Setup: push this workflow to the default branch, then add repository Actions
+secret `SUPABASE_SECRET_KEY` containing the server key. No `.env.local` file is
+uploaded or needed in CI; the sync script reads the runner environment directly.
+Go to Actions → Sync jobs → Run workflow and check for a green completed run
+before treating the cloud schedule as verified. GitHub schedules can be delayed;
+public repository schedules may be disabled after 60 days without activity.
+Local real-write/replay verification passed on 2026-10-30; this does not verify CI.
