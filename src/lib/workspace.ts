@@ -12,7 +12,7 @@ export async function loadWorkspace() {
   if(authError || !user) throw new Error('Please sign in to open your workspace.');
   const results=await Promise.all([
     db.from('jobs').select('*').order('ingested_at',{ascending:false}),
-    db.from('companies').select('id,name'),
+    db.from('companies').select('id,name,industry'),
     db.from('saved_jobs').select('job_id').eq('user_id',user.id),
     db.from('user_job_states').select('job_id,ignored_at').eq('user_id',user.id),
     db.from('applications').select('id,job_id,status,notes,applied_at').eq('user_id',user.id).order('created_at',{ascending:false}),
@@ -20,6 +20,6 @@ export async function loadWorkspace() {
     db.from('job_sources').select('id,company_id,provider,board_key,last_checked_at,last_success_at,last_error')
   ]);
   for(const r of results) if(r.error) throw new Error(r.error.message);
-  return {userId:user.id,jobs:results[0].data as CatalogJob[], companies:results[1].data as {id:string;name:string}[],saved:results[2].data as Saved[],states:results[3].data as State[],applications:results[4].data as TrackedApplication[],events:results[5].data as History[],sources:results[6].data as {id:string;company_id:string;provider:string;board_key:string;last_checked_at:string|null;last_success_at:string|null;last_error:string|null}[]};
+  return {userId:user.id,jobs:results[0].data as CatalogJob[], companies:results[1].data as {id:string;name:string;industry:string|null}[],saved:results[2].data as Saved[],states:results[3].data as State[],applications:results[4].data as TrackedApplication[],events:results[5].data as History[],sources:results[6].data as {id:string;company_id:string;provider:string;board_key:string;last_checked_at:string|null;last_success_at:string|null;last_error:string|null}[]};
 }
 export type Workspace = Awaited<ReturnType<typeof loadWorkspace>>;

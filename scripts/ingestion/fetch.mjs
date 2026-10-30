@@ -3,12 +3,13 @@ import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {fetchWorkday} from './workday.mjs';
 import {normalizeJob,sourceSQL} from './pipeline.mjs';
-const companies=JSON.parse(await readFile(new URL('./companies.json',import.meta.url),'utf8'));
-const now=new Date().toISOString(),statements=[],report=[];
-for(const company of companies){
+const registry=JSON.parse(await readFile(new URL('./companies.json',import.meta.url),'utf8'));
+const only=process.argv.indexOf('--scope');
+const companies=only>=0?registry.filter(c=>c.scope===process.argv[only+1]):registry;
+if(!companies.length)throw new Error('No company sources selected');
+const now=new Date().toISOString(),results=[];
+async function collect(company){
  try{
-  // Preserve original locations and dates: upstream normalization drops secondary
-  // locations and substitutes today's date when publication time is missing.
   let entries,fetched,closed=0;
   if(company.provider==='workday'){
    const result=await fetchWorkday(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;
@@ -16,16 +17,21 @@ for(const company of companies){
    const {jobs:raw}=await ats.fetchBoard(company.provider,company.board,{timeoutMs:15000,maxRetries:2});fetched=raw.length;
    entries=raw.map(r=>({raw:r,normalized:ats.normalize(company.provider,[r],company.name)[0]}));
   }
-  const jobs=new Map();
-  for(const {raw,normalized,endDate} of entries){if(!normalized)continue;const j=normalizeJob(company,raw,normalized,now);if(j){if(endDate)j.deadlineAt=endDate+'T23:59:59Z';jobs.set(j.externalId,j);}}
-
-  statements.push(sourceSQL(company,[...jobs.values()],now));
-  report.push({company:company.name,provider:company.provider,fetched,closed,accepted:jobs.size,checkedAt:now,error:null});
-  console.log(`${company.name} (${company.board}): ${fetched} fetched, ${jobs.size} accepted, ${closed} closed`);
- }catch(e){const error=String(e.message).slice(0,1000);statements.push(sourceSQL(company,[],now,error));report.push({company:company.name,checkedAt:now,error});}
+  const unique=new Map();
+  for(const {raw,normalized,endDate} of entries){if(!normalized)continue;const j=normalizeJob(company,raw,normalized,now);if(j){if(endDate)j.deadlineAt=endDate+'T23:59:59Z';unique.set(j.externalId,j);}}
+  const jobs=[...unique.values()];
+  console.log(`${company.name} (${company.board}): ${fetched} fetched, ${jobs.length} accepted, ${closed} closed`);
+  return {company,jobs,error:null,report:{company:company.name,board:company.board,provider:company.provider,fetched,closed,accepted:jobs.length,checkedAt:now,error:null}};
+ }catch(e){const error=String(e.message).slice(0,1000);console.log(`${company.name}: ${error}`);return {company,jobs:[],error,report:{company:company.name,board:company.board,checkedAt:now,error}};}
+}
+// Fetch distinct company boards in bounded batches, with sequential pagination per board.
+for(let i=0;i<companies.length;i+=3){
+ const batch=await Promise.allSettled(companies.slice(i,i+3).map(collect));
+ for(const result of batch){if(result.status==='rejected')throw result.reason;results.push(result.value);}
 }
 const dir=resolve('work/ingestion');await mkdir(dir,{recursive:true});
-await writeFile(resolve(dir,'latest.sql'),`-- Public ATS catalog fetched ${now}. Apply with trusted SQL Editor.\n-- No private user data or secrets. Source-ID dedupe; missing jobs are not auto-expired.\nbegin;\nset local standard_conforming_strings = on;\n${statements.join('\n')}\ncommit;\n`);
-await writeFile(resolve(dir,'latest-report.json'),JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({report,sqlFile:'work/ingestion/latest.sql'},null,2));
-if(report.some(r=>r.error))process.exitCode=1;
+await writeFile(resolve(dir,'latest.sql'),`-- Public ATS catalog fetched ${now}. Trusted SQL Editor fallback.\nbegin;\nset local standard_conforming_strings = on;\n${results.map(r=>sourceSQL(r.company,r.jobs,now,r.error)).join('\n')}\ncommit;\n`);
+await writeFile(resolve(dir,'latest-batches.json'),JSON.stringify({fetchedAt:now,batches:results.map(({company,jobs,error})=>({company,jobs,error}))}));
+await writeFile(resolve(dir,'latest-report.json'),JSON.stringify(results.map(r=>r.report),null,2)+'\n');
+console.log(JSON.stringify({report:results.map(r=>r.report),sqlFile:'work/ingestion/latest.sql'},null,2));
+if(results.some(r=>r.error))process.exitCode=1;

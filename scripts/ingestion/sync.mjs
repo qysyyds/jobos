@@ -1,0 +1,38 @@
+// Trusted local/backend command only. Never import this module into the Next.js client.
+import {createClient} from '@supabase/supabase-js';
+import {readFile} from 'node:fs/promises';
+import {stableId} from './pipeline.mjs';
+const url=process.env.NEXT_PUBLIC_SUPABASE_URL;
+const key=process.env.SUPABASE_SECRET_KEY;
+if(!url||!key||key.startsWith('sb_publishable_')||key===process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY){
+ console.error('Direct sync needs SUPABASE_SECRET_KEY in local .env.local. Keep it server-only; never paste it into chat. No fetch or writes performed.');process.exit(1);
+}
+if(!key.startsWith('sb_secret_')){
+ try{if(JSON.parse(Buffer.from(key.split('.')[1],'base64url').toString()).role!=='service_role')throw new Error();}
+ catch{console.error('The sync key must be a Supabase server secret or service-role key. No writes performed.');process.exit(1);}
+}
+const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}});
+// Verify catalog write credential access before making public-board requests.
+const check=await db.from('job_sources').select('id').limit(1);
+if(check.error){console.error(`Database connection failed: ${check.error.code}`);process.exit(1);}
+await import('./fetch.mjs');
+const {fetchedAt,batches}=JSON.parse(await readFile('work/ingestion/latest-batches.json','utf8'));
+function checked(result){if(result.error)throw new Error(result.error.message);return result.data;}
+for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
+ try{
+  const companyId=stableId(`company:${company.website}`);
+  checked(await db.from('companies').upsert({id:companyId,name:company.name,website:company.website,career_url:company.careerUrl,...(company.industry?{industry:company.industry}:{})},{onConflict:'id'}));
+  const source=checked(await db.from('job_sources').upsert({id:stableId(`source:${company.provider}:${company.board}`),company_id:companyId,provider:company.provider,board_key:company.board,career_url:company.careerUrl,last_checked_at:fetchedAt},{onConflict:'provider,board_key'}).select('id').single());
+  sourceId=source.id;
+  if(error)throw new Error(error);
+  for(let offset=0;offset<jobs.length;offset+=100){
+   const chunk=jobs.slice(offset,offset+100);
+   const previous=checked(await db.from('jobs').select('id,ingested_at').in('id',chunk.map(j=>j.id)));
+   const ingested=new Map(previous.map(j=>[j.id,j.ingested_at]));
+   checked(await db.from('jobs').upsert(chunk.map(j=>({id:j.id,company_id:companyId,title:j.title,location:j.location,country_code:'CA',category:j.category,workplace:j.workplace,employment_type:j.employmentType,description:j.description,apply_url:j.url,fingerprint:j.fingerprint,posted_at:j.postedAt,ingested_at:ingested.get(j.id)||fetchedAt,last_seen_at:fetchedAt,deadline_at:j.deadlineAt||null,expires_at:j.deadlineAt||null,is_active:true})),{onConflict:'id'}));
+   checked(await db.from('job_source_records').upsert(chunk.map(j=>({source_id:sourceId,external_id:j.externalId,job_id:j.id,source_url:j.url,last_seen_at:fetchedAt})),{onConflict:'source_id,external_id'}));
+  }
+  checked(await db.from('job_sources').update({last_success_at:fetchedAt,last_error:null}).eq('id',sourceId));
+  console.log(`${company.name}: synced ${jobs.length} jobs`);
+ }catch(e){if(sourceId)await db.from('job_sources').update({last_error:String(e.message).slice(0,1000)}).eq('id',sourceId);console.error(`${company.name}: sync failed; last successful checkpoint retained`);process.exitCode=1;}
+}

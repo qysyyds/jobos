@@ -47,3 +47,35 @@ Workday jobs use company + requisition identity so the same Sun Life requisition
 All 11 boards fetched successfully. Added 77 jobs from seven insurers: Manulife 17, Sun Life 17 (12 experienced + 5 campus), Intact 16, Aviva Canada 6, Beneva 2, iA Financial Group 16, Gore Mutual 3. Together with the previous 10 listings, Supabase contains 87 real jobs, including 9 classified Actuarial. Some are experienced/specialist roles; no personal suitability claim is made.
 
 Seventeen ingestion regression tests, TypeScript and production build passed. Database counts were checked by company/category. Signed-in browser verification confirmed Actuarial filtering and the Intact company filter. An Intact Actuarial Analyst link was opened and matched the official role/requisition R154306.
+
+## Pension and actuarial/statistics expansion
+
+Seven more Workday sources: OMERS, Ontario Teachers’ Pension Plan, HOOPP, PSP Investments, BCI, IMCO and TELUS Health (LifeWorks). These sources have `scope: pension-statistics` and an industry tag. New-source jobs must contain a relevant role title or a relevant degree requirement, rather than merely mentioning a pension in the benefits package. BCI currently yields zero matching roles; successful connectivity is not the same as having matching internships.
+
+```sh
+pnpm jobs:fetch --scope pension-statistics
+```
+
+Source reads run in bounded batches of three, sharing the same adapters. `latest-batches.json` contains structured records for direct sync. These files contain public jobs and are ignored by Git.
+
+### Direct database sync (prepared, credential setup pending)
+
+Put `SUPABASE_SECRET_KEY` in the ignored local `.env.local`, using a Supabase server secret or legacy service-role key. Never use `NEXT_PUBLIC_` for this variable or paste it into chat. Then:
+
+```sh
+pnpm jobs:sync --scope pension-statistics
+# Or sync every configured board:
+pnpm jobs:sync
+```
+
+The command validates configuration, fetches boards, upserts companies/jobs/source records and records per-source success/failure. It preserves first-ingested timestamps and existing job IDs/user application references. A source's success timestamp advances only after all its writes complete. Unlike the SQL Editor fallback, REST sync is NOT one database transaction: a failed run may have partially updated catalog rows; rerun safely to finish, and the source remains marked failed. No jobs are deleted or closed because of a failed/missing response.
+
+The missing/publishable-key guard has been tested. Live direct writes have NOT been tested because no server secret is configured. No scheduler or public refresh endpoint is enabled. Browser SQL import remains a fallback for this first batch.
+
+Discover now has Pension employers and Actuarial / statistics internships checkboxes, Pension classification, and visible keyword/degree-based relevance reasons. This is transparent heuristic filtering, not an AI fit score or a guarantee of academic/term/work-authorization eligibility.
+
+WTW and Aon example internship URLs found in web search returned 404 on a live fetch (WTW still embedded stale JSON-LD). They were not ingested. Mercer and broader consultancy adapters remain unimplemented.
+
+### Verified pension run (2026-10-30)
+
+Seven new sources fetched successfully: OMERS 4 accepted, Ontario Teachers’ 2, HOOPP 3, PSP 4, BCI 0, IMCO 6, TELUS Health 26. Total new rows: 45; database audit confirmed 132 real jobs overall, 45 pension-source roles, 9 pension-source internships. Signed-in browser verification confirmed the combined Pension employers + Actuarial / statistics internships filters display those 9 internships with relevance reasons. Twenty-two ingestion tests, TypeScript and production build passed. Direct REST sync remains unverified/disabled until a server-only key is supplied locally.

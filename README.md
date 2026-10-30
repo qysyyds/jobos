@@ -41,3 +41,9 @@ Real email delivery/confirmation, signed-in browser interactions and reload pers
 Pinned `ats-jobs@0.1.3` (MIT, rishilahoti/ats-jobs) is now used by the ingestion runner. Run `pnpm test:ingestion` for Canada filtering, seniority/title matching, raw-location/date handling, trusted URLs, stable IDs and failure SQL tests. The initial 10 real listings were imported and repeated import did not create duplicates. The insurance expansion adds Workday/Greenhouse sources, complete pagination, posting details, deadlines, French-title handling and a company filter. General cross-provider merging, automatic missing-posting expiry and scheduled refresh remain future work.
 
 Insurance expansion verified: 87 real catalog jobs, including 9 Actuarial, across 10 companies / 11 boards. Seventeen ingestion tests, typecheck and build pass; signed-in company/category filtering and an official Workday job link were checked.
+
+## Pension / statistics milestone
+
+Added seven pension/investment/retirement sources using the existing Workday adapter, bounded parallel source reads, relevant internship filters and transparent relevance reasons. `Pension employers` and `Actuarial / statistics internships` can be combined in Discover. Direct trusted sync is prepared as `pnpm jobs:sync` but needs a local server-only Supabase key and live-write verification; no schedule is enabled. See `scripts/ingestion/README.md` and `OPEN_SOURCE_OPTIONS.md` for actual implementation versus candidate open-source components.
+
+Pension-source acceptance completed: 45 new related roles, including 9 related internships; 132 real jobs overall. Combined pension-employer/study-internship filters were verified in the signed-in browser. 22 ingestion tests and the production build passed.

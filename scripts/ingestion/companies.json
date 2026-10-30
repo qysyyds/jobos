@@ -75,5 +75,68 @@
     "careerUrl": "https://job-boards.greenhouse.io/goremutualinsurance",
     "provider": "greenhouse",
     "board": "goremutualinsurance"
+  },
+  {
+    "name": "OMERS",
+    "website": "https://www.omers.com",
+    "careerUrl": "https://omers.wd3.myworkdayjobs.com/OMERS_External",
+    "provider": "workday",
+    "board": "omers/wd3/OMERS_External",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "Ontario Teachers\u2019 Pension Plan",
+    "website": "https://www.otpp.com",
+    "careerUrl": "https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers",
+    "provider": "workday",
+    "board": "otppb/wd3/OntarioTeachers_Careers",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "HOOPP",
+    "website": "https://hoopp.com",
+    "careerUrl": "https://hoopp.wd10.myworkdayjobs.com/HOOPP",
+    "provider": "workday",
+    "board": "hoopp/wd10/HOOPP",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "PSP Investments",
+    "website": "https://www.investpsp.com",
+    "careerUrl": "https://investpsp.wd3.myworkdayjobs.com/psp_careers",
+    "provider": "workday",
+    "board": "investpsp/wd3/psp_careers",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "BCI",
+    "website": "https://www.bci.ca",
+    "careerUrl": "https://bci.wd10.myworkdayjobs.com/BCI_Careers",
+    "provider": "workday",
+    "board": "bci/wd10/BCI_Careers",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "IMCO",
+    "website": "https://www.imcoinvest.com",
+    "careerUrl": "https://imcoinvest.wd3.myworkdayjobs.com/IMCO",
+    "provider": "workday",
+    "board": "imcoinvest/wd3/IMCO",
+    "scope": "pension-statistics",
+    "industry": "Pension investment"
+  },
+  {
+    "name": "TELUS Health (LifeWorks)",
+    "website": "https://www.telushealth.com",
+    "careerUrl": "https://lifeworks.wd3.myworkdayjobs.com/External",
+    "provider": "workday",
+    "board": "lifeworks/wd3/External",
+    "scope": "pension-statistics",
+    "industry": "Pension consulting"
   }
 ]
