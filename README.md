@@ -26,7 +26,7 @@ pnpm start --hostname 127.0.0.1
 - Search/type filters, save/unsave, ignore/restore (Show ignored), Mark applied, application status changes, notes, and read-only event history.
 - Dashboard/Analytics derive saved/application counts and interview/offer counts from account records. Interview/offer metrics count applications that reached the stage, including those later rejected. Stage counts reflect current status.
 - Private resume storage and folder tables are prepared, but resume uploads/selection and folder UI are not implemented yet. Settings is informational.
-- Three clearly labeled sample jobs in Supabase for acceptance; no live jobs, real apply links, ATS integration, Outlook, autofill, or automated submission.
+- Live public ATS listings from Wealthsimple, Waabi and Cohere, plus three optional sample jobs. Samples are hidden by default. Discover shows source timestamps, role categories, descriptions and official application links. Refresh is manual; see `scripts/ingestion/README.md`. No Outlook, autofill, or automated submission.
 
 See `supabase/README.md` for schema setup. `seed-demo.sql` inserts sample catalog rows once (safe to rerun); the configured project already has these fixtures. `test-owner-flow.sql` creates temporary fixture users inside a transaction, asserts save/ignore/status/history and cross-user isolation, then rolls everything back. Run it only in a development project.
 
@@ -35,3 +35,7 @@ See `supabase/README.md` for schema setup. `seed-demo.sql` inserts sample catalo
 TypeScript and production build pass. Browser checks confirm unauthenticated Dashboard redirects to login and the signup view renders. Database integration tests passed for save, ignore, status/history, blocked client event insertion, cross-user read/write isolation, and rollback cleanup.
 
 Real email delivery/confirmation, signed-in browser interactions and reload persistence still require the owner's acceptance with their JobOS account. No password reset, server-rendered authenticated pages, generated database typings, or deployment is included in this milestone. Never use a service-role key in the client.
+
+## Live catalog milestone
+
+Pinned `ats-jobs@0.1.3` (MIT, rishilahoti/ats-jobs) is now used by the ingestion runner. Run `pnpm test:ingestion` for Canada filtering, seniority/title matching, raw-location/date handling, trusted URLs, stable IDs and failure SQL tests. The initial 10 real listings were imported and repeated import did not create duplicates. Cross-provider merging, automatic expiry, scheduled refresh and wider insurer coverage remain future work.
