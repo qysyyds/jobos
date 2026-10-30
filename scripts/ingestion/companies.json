@@ -1,5 +1,79 @@
 [
- {"name":"Wealthsimple","website":"https://www.wealthsimple.com","careerUrl":"https://jobs.ashbyhq.com/wealthsimple","provider":"ashby","board":"wealthsimple"},
- {"name":"Waabi","website":"https://www.waabi.ai","careerUrl":"https://jobs.lever.co/waabi","provider":"lever","board":"waabi"},
- {"name":"Cohere","website":"https://cohere.com","careerUrl":"https://jobs.ashbyhq.com/cohere","provider":"ashby","board":"cohere"}
+  {
+    "name": "Wealthsimple",
+    "website": "https://www.wealthsimple.com",
+    "careerUrl": "https://jobs.ashbyhq.com/wealthsimple",
+    "provider": "ashby",
+    "board": "wealthsimple"
+  },
+  {
+    "name": "Waabi",
+    "website": "https://www.waabi.ai",
+    "careerUrl": "https://jobs.lever.co/waabi",
+    "provider": "lever",
+    "board": "waabi"
+  },
+  {
+    "name": "Cohere",
+    "website": "https://cohere.com",
+    "careerUrl": "https://jobs.ashbyhq.com/cohere",
+    "provider": "ashby",
+    "board": "cohere"
+  },
+  {
+    "name": "Manulife",
+    "website": "https://www.manulife.com",
+    "careerUrl": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
+    "provider": "workday",
+    "board": "manulife/wd3/MFCJH_Jobs"
+  },
+  {
+    "name": "Sun Life",
+    "website": "https://www.sunlife.ca",
+    "careerUrl": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
+    "provider": "workday",
+    "board": "sunlife/wd3/Experienced-Jobs"
+  },
+  {
+    "name": "Sun Life",
+    "website": "https://www.sunlife.ca",
+    "careerUrl": "https://sunlife.wd3.myworkdayjobs.com/Campus",
+    "provider": "workday",
+    "board": "sunlife/wd3/Campus"
+  },
+  {
+    "name": "Intact",
+    "website": "https://www.intactfc.com",
+    "careerUrl": "https://intactfc.wd3.myworkdayjobs.com/intactfc",
+    "provider": "workday",
+    "board": "intactfc/wd3/intactfc"
+  },
+  {
+    "name": "Aviva Canada",
+    "website": "https://www.aviva.ca",
+    "careerUrl": "https://aviva.wd1.myworkdayjobs.com/External",
+    "provider": "workday",
+    "board": "aviva/wd1/External"
+  },
+  {
+    "name": "Beneva",
+    "website": "https://www.beneva.ca",
+    "careerUrl": "https://beneva.wd10.myworkdayjobs.com/BenevaSite_carriere",
+    "provider": "workday",
+    "board": "beneva/wd10/BenevaSite_carriere"
+  },
+  {
+    "name": "iA Financial Group",
+    "website": "https://ia.ca",
+    "careerUrl": "https://ia.wd3.myworkdayjobs.com/Professional",
+    "provider": "workday",
+    "board": "ia/wd3/Professional"
+  },
+  {
+    "name": "Gore Mutual",
+    "website": "https://www.goremutual.ca",
+    "careerUrl": "https://job-boards.greenhouse.io/goremutualinsurance",
+    "provider": "greenhouse",
+    "board": "goremutualinsurance"
+  }
 ]
