@@ -24,7 +24,7 @@ Configuration alone does not create tables or switch the UI away from demo mode.
 
 ## Validation and remaining work
 
-The migration has been reviewed locally but has NOT been executed against PostgreSQL/Supabase yet. The read-only verification checks structure, not cross-user behavioral isolation; verify ownership policies with two authenticated test users before shipping.
+Applied successfully on 2026-10-30 to the configured JobOS Supabase project through its SQL Editor. Read-only verification confirmed all 13 tables have RLS enabled, one private 10 MiB resume bucket, two application triggers, nine owner policies, and two resume storage policies. This verifies structure, not cross-user behavioral isolation; verify ownership policies with two authenticated test users before shipping.
 
 After successful execution: generate `src/types/database.ts` from the actual database, align the domain mappings (camelCase to SQL snake_case), implement authentication/session refresh and the repository, then connect the pages. The existing `domain.ts` and read-only repository remain skeleton contracts; do not assume they already match every new column.
 
