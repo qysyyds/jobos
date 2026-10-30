@@ -79,3 +79,13 @@ WTW and Aon example internship URLs found in web search returned 404 on a live f
 ### Verified pension run (2026-10-30)
 
 Seven new sources fetched successfully: OMERS 4 accepted, Ontario Teachers’ 2, HOOPP 3, PSP 4, BCI 0, IMCO 6, TELUS Health 26. Total new rows: 45; database audit confirmed 132 real jobs overall, 45 pension-source roles, 9 pension-source internships. Signed-in browser verification confirmed the combined Pension employers + Actuarial / statistics internships filters display those 9 internships with relevance reasons. Twenty-two ingestion tests, TypeScript and production build passed. Direct REST sync remains unverified/disabled until a server-only key is supplied locally.
+
+### Real-write acceptance command
+
+After configuring the server-only key locally:
+
+```sh
+pnpm jobs:verify-sync --scope pension-statistics
+```
+
+This snapshots catalog IDs/first-ingested times and personal record counts, performs a fresh fetch/direct sync, replays the exact generated batch once (no second upstream fetch), and checks stable records, unique fingerprints and unchanged personal counts. The sanitized result is saved to `work/ingestion/sync-verification.json`. `jobs:sync --reuse` only accepts a batch fetched within the last hour. No real-write acceptance is claimed until that command completes successfully with the configured project.

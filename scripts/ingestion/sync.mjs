@@ -15,8 +15,10 @@ const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false
 // Verify catalog write credential access before making public-board requests.
 const check=await db.from('job_sources').select('id').limit(1);
 if(check.error){console.error(`Database connection failed: ${check.error.code}`);process.exit(1);}
-await import('./fetch.mjs');
+const reuse=process.argv.includes('--reuse');
+if(!reuse)await import('./fetch.mjs');
 const {fetchedAt,batches}=JSON.parse(await readFile('work/ingestion/latest-batches.json','utf8'));
+if(reuse&&(!Number.isFinite(Date.parse(fetchedAt))||Date.now()-Date.parse(fetchedAt)>3600000)){console.error('Replay payload is older than one hour. Fetch again before syncing.');process.exit(1);}
 function checked(result){if(result.error)throw new Error(result.error.message);return result.data;}
 for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
  try{
