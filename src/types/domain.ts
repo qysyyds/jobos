@@ -1,6 +1,6 @@
 export type ID = string;
 export type ISODateTime = string;
-export type ApplicationStatus = "draft" | "applied" | "screening" | "interview" | "offer" | "rejected" | "withdrawn";
+export type ApplicationStatus = "draft" | "applied" | "screening" | "assessment" | "interview" | "offer" | "rejected" | "withdrawn";
 export interface Company { id: ID; name: string; website: string | null; logoUrl: string | null; }
 export interface Job { id: ID; companyId: ID; title: string; location: string; countryCode: string; workplace: "remote" | "hybrid" | "onsite" | "unknown"; employmentType: "internship" | "co-op" | "full-time" | "part-time" | "contract"; description: string; applyUrl: string; source: string; sourceId: string; postedAt: ISODateTime | null; ingestedAt: ISODateTime; expiresAt: ISODateTime | null; }
 export interface Folder { id: ID; userId: ID; name: string; color: string; createdAt: ISODateTime; }

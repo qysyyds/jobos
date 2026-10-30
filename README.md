@@ -1,57 +1,37 @@
-# JobOS V1 foundation
+# JobOS V1
 
-A local Next.js App Router codebase for a Canadian job-search workspace. TypeScript, Tailwind v4, shadcn/ui source-owned Button/Card primitives, Radix Slot, and Lucide icons.
+Canadian job-search workspace using Next.js App Router, TypeScript, Tailwind, shadcn-style primitives, and Supabase.
 
-## Run
+## Run locally
 
-Requires Node.js 20.9+ and pnpm.
+Node.js 20.9+ and pnpm are required. Copy `.env.example` to `.env.local` and fill in the Supabase project URL and publishable key. Never commit `.env.local`.
 
 ```sh
-pnpm install
-pnpm dev
+pnpm install --frozen-lockfile
+pnpm dev --hostname 127.0.0.1
 ```
 
-Open http://localhost:3000. The root redirects to `/dashboard`.
+Open http://127.0.0.1:3000/login. Create an account, confirm its email, then return to this address and sign in with the password. If the confirmation link opens another localhost address, return to this login page manually. The Supabase dashboard login and JobOS user login are separate accounts/sessions.
 
 ```sh
 pnpm typecheck
 pnpm build
+pnpm start --hostname 127.0.0.1
 ```
 
-## Included
+## Current features
 
-- Responsive shared sidebar and six routes: Dashboard, Discover, Saved, Applications, Analytics, Settings.
-- Accessible navigation and a sample Discover feed with working text/type filters.
-- Explicit demo labeling, no invented live openings, no database required to run.
-- Domain interfaces for companies, jobs, applications, folders, saved jobs, resume versions, and application events.
-- Lazy browser/server Supabase factories. Copy `.env.example` to `.env.local` when connecting Supabase; no credentials are required for demo mode.
-- `JobRepository` persistence boundary and `JobSource` ingestion contract for a future ats-jobs adapter.
-- shadcn `components.json`, shared utility, and editable UI primitives. Add additional components using the shadcn CLI.
+- Email/password signup, sign-in, sign-out, and browser-managed Supabase session refresh.
+- Dashboard, Discover, Saved, Applications and Analytics require an authenticated browser session. Database RLS enforces actual data access; UI redirects are not a security boundary.
+- Search/type filters, save/unsave, ignore/restore (Show ignored), Mark applied, application status changes, notes, and read-only event history.
+- Dashboard/Analytics derive saved/application counts and interview/offer counts from account records. Interview/offer metrics count applications that reached the stage, including those later rejected. Stage counts reflect current status.
+- Private resume storage and folder tables are prepared, but resume uploads/selection and folder UI are not implemented yet. Settings is informational.
+- Three clearly labeled sample jobs in Supabase for acceptance; no live jobs, real apply links, ATS integration, Outlook, autofill, or automated submission.
+
+See `supabase/README.md` for schema setup. `seed-demo.sql` inserts sample catalog rows once (safe to rerun); the configured project already has these fixtures. `test-owner-flow.sql` creates temporary fixture users inside a transaction, asserts save/ignore/status/history and cross-user isolation, then rolls everything back. Run it only in a development project.
 
 ## Verification
 
-TypeScript and the production build passed. The browser preview rendered Dashboard and Discover, and a search for “actuarial” correctly narrowed three samples to one. Scripts use Webpack because this environment restricts a local process required by Turbopack.
+TypeScript and production build pass. Browser checks confirm unauthenticated Dashboard redirects to login and the signup view renders. Database integration tests passed for save, ignore, status/history, blocked client event insertion, cross-user read/write isolation, and rollback cleanup.
 
-## Structure
-
-```text
-src/app/                 Pages and shared layout
-src/components/          Workspace shell and reusable UI
-src/lib/demo.ts          Clearly labeled sample catalog
-src/lib/repository.ts    Persistence contract
-src/lib/ingestion/       ATS source boundary
-src/lib/supabase/        Client factories (unused in demo)
-src/types/domain.ts      Domain contracts
-supabase/README.md       Database/RLS integration plan
-```
-
-## Next milestones
-
-1. Add Supabase migrations, generated database types, authentication, RLS, and a repository implementation.
-2. Connect an ats-jobs adapter, normalize source IDs, deduplicate, and surface freshness.
-3. Implement save/ignore, folders, application transitions with event history, and resume storage.
-4. Derive analytics from actual application records.
-
-Saved, Applications, Analytics, and Settings are intentional placeholders. Dashboard counters represent an empty workspace; sample jobs exist only in Discover. Folder labels are illustrative. No saved state, uploads, authentication, background jobs, Outlook, browser autofill, or automatic submission is implemented.
-
-No external font or image requests are needed. The codebase is intended for conventional Next.js hosting such as Vercel; nothing is deployed by this skeleton.
+Real email delivery/confirmation, signed-in browser interactions and reload persistence still require the owner's acceptance with their JobOS account. No password reset, server-rendered authenticated pages, generated database typings, or deployment is included in this milestone. Never use a service-role key in the client.
