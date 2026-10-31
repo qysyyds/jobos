@@ -1,0 +1,76 @@
+{
+  "scope": "Original 288-entry cohort; actuarial evidence prioritized; additive integrations only",
+  "originalEntries": 288,
+  "originalConfiguredEntries": 73,
+  "ciaEvidencedEntries": 85,
+  "ciaEvidencedConfiguredEntries": 30,
+  "existingSourceEntriesPreserved": true,
+  "preservedBaselineCommit": "84a4170",
+  "preservedSourceEntries": 226,
+  "verifiedAt": "2026-10-31T01:22:19.345Z",
+  "newJobs": 3,
+  "verifiedSourceCount": 6,
+  "replayVerified": true,
+  "sources": [
+    {
+      "company": "Aon",
+      "board": "jobs.aon.com",
+      "provider": "jibe",
+      "fetched": 58,
+      "closed": 0,
+      "accepted": 2,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    },
+    {
+      "company": "Gallagher",
+      "board": "jobs.ajg.com",
+      "provider": "jibe",
+      "fetched": 39,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    },
+    {
+      "company": "PwC",
+      "board": "pwc/wd3/Global_Campus_Careers",
+      "provider": "workday",
+      "fetched": 35,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    },
+    {
+      "company": "Wawanesa Insurance",
+      "board": "jobs.wawanesa.com",
+      "provider": "successfactors",
+      "fetched": 53,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    },
+    {
+      "company": "Swiss Re",
+      "board": "careers.swissre.com",
+      "provider": "successfactors",
+      "fetched": 236,
+      "closed": 0,
+      "accepted": 1,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    },
+    {
+      "company": "Zurich",
+      "board": "www.careers.zurich.com",
+      "provider": "successfactors",
+      "fetched": 724,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-10-31T01:21:48.740Z",
+      "error": null
+    }
+  ]
+}

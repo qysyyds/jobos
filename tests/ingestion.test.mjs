@@ -130,3 +130,37 @@ test('degree and duration signals distinguish explicit constraints from generic 
  assert.ok(qualificationSignals({title:'Engineering Intern (16 Months)'}).some(s=>s.includes('16 months')));
  assert.deepEqual(qualificationSignals({title:'Master Data Analyst Intern'}),[]);
 });
+
+
+import {collectJibePages,jibeIsPublic} from '../scripts/ingestion/jibe.mjs';
+import {parseSuccessFactorsList,parseSuccessFactorsDetail} from '../scripts/ingestion/successfactors.mjs';
+test('Jibe pagination accounts for language duplicates and preserves the English posting',async()=>{
+ const en={req_id:'1',title:'Actuarial Intern',language:'en-us'};const fr={...en,title:'Stage actuariat',language:'fr-ca'};
+ const jobs=await collectJibePages(async p=>({totalCount:3,jobs:(p===1?[en,fr]:[{req_id:'2',title:'Pension Intern',language:'en-us'}]).map(data=>({data}))}));
+ assert.equal(jobs.length,2);assert.equal(jobs[0].title,'Actuarial Intern');
+ await assert.rejects(()=>collectJibePages(async()=>({totalCount:4,jobs:[{data:en}]})),/repeated page/);
+ assert.equal(jibeIsPublic({external:false,internal:false,applyable:true,searchable:true,meta_data:{icims:{jps_is_public:true}}}),true);
+ assert.equal(jibeIsPublic({meta_data:{icims:{jps_is_public:false}}}),false);
+});
+test('SAP list parsing follows real pagination and rejects employer-host escapes',()=>{
+ const html='<table id="searchresults" aria-label="Search results. Page 1 of 2, Results 1 to 1 of 2"><tr><td><a class="jobTitle-link" href="/job/Toronto/123/">Actuarial Intern</a><a class="jobTitle-link" href="/job/Toronto/123/">Actuarial Intern</a></td></tr></table><a href="?startrow=25" title="Page 2">2</a>';
+ const d=parseSuccessFactorsList(html,'https://jobs.example.com/search/?startrow=0');assert.equal(d.jobs.length,1);assert.equal(d.total,2);assert.equal(new URL(d.next).searchParams.get('startrow'),'25');
+ assert.throws(()=>parseSuccessFactorsList(html.replaceAll('/job/Toronto/123/','https://evil.test/job/123/'),'https://jobs.example.com/search/'),/Untrusted/);
+ assert.throws(()=>parseSuccessFactorsList('<h1>Maintenance</h1>','https://jobs.example.com/search/'),/table not found/);
+});
+test('SAP microdata retains explicit Canadian locations and posted date',()=>{
+ const html='<div itemtype="http://schema.org/JobPosting"><meta itemprop="addressCountry" content="CA"><meta itemprop="addressLocality" content="Winnipeg"><meta itemprop="datePosted" content="2026-10-30"><h1 itemprop="title">Actuarial Intern</h1><span itemprop="description"><p>Studying actuarial science.</p></span></div>';
+ const d=parseSuccessFactorsDetail(html,{id:'123',url:'https://jobs.example.com/job/123/'});assert.match(d.raw.location,/Canada/);assert.equal(d.raw.publishedAt,'2026-10-30');assert.equal(d.normalized.title,'Actuarial Intern');assert.match(d.normalized.description,/actuarial science/);
+});
+
+
+test('existing Workday sources keep their original unfiltered search; new focused terms deduplicate',async()=>{
+ const {fetchWorkday}=await import('../scripts/ingestion/workday.mjs');
+ const calls=[];await fetchWorkday({name:'Existing',board:'existing/wd3/Careers'},'2026-10-30T00:00:00Z',async(url,body)=>{calls.push(body.searchText);return {jobPostings:[],total:0,facets:[]};});assert.deepEqual(calls,['']);
+ let details=0;const searches=[];
+ const result=await fetchWorkday({name:'PwC',board:'pwc/wd3/Global_Campus_Careers',searchTerms:['actuarial','pension']},'2026-10-30T00:00:00Z',async(url,body)=>{
+  if(body){searches.push(body.searchText);return {total:1,facets:[],jobPostings:[{title:'Actuarial Intern',externalPath:'/job/Toronto/Intern_R123'}]};}
+  details++;return {jobPostingInfo:{jobReqId:'R123',title:'Actuarial Intern',country:{descriptor:'Canada'},location:'Toronto',jobDescription:'Statistics degree',posted:true,canApply:true}};
+ });
+ assert.deepEqual(searches,['actuarial','pension']);assert.equal(result.fetched,1);assert.equal(details,1);
+});

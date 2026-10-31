@@ -57,16 +57,21 @@ export async function collectWorkdayPages(fetchPage){
  }
  return list;
 }
-export async function fetchWorkday(company,now){
+export async function fetchWorkday(company,now,fetchData=request){
  const b=workdayBoard(company.board);
- const first=await request(`${b.root}/jobs`,{appliedFacets:{},limit:20,offset:0,searchText:''});
- if(!Array.isArray(first.jobPostings))throw new Error('Invalid Workday list response');
- const facets=canadaFacet(first.facets);
- const unique=await collectWorkdayPages(offset=>offset===0&&!Object.keys(facets).length?Promise.resolve(first):request(`${b.root}/jobs`,{appliedFacets:facets,limit:20,offset,searchText:''}));
+ const selected=new Map();
+ for(const searchText of company.searchTerms||['']){
+  const first=await fetchData(`${b.root}/jobs`,{appliedFacets:{},limit:20,offset:0,searchText});
+  if(!Array.isArray(first.jobPostings))throw new Error('Invalid Workday list response');
+  const facets=canadaFacet(first.facets);
+  const list=await collectWorkdayPages(offset=>offset===0&&!Object.keys(facets).length?Promise.resolve(first):fetchData(`${b.root}/jobs`,{appliedFacets:facets,limit:20,offset,searchText}));
+  for(const j of list)selected.set(j.externalPath,j);
+ }
+ const unique=[...selected.values()];
  const entries=[];let closed=0;
  for(const j of unique.filter(j=>targetRole(j.title,'')&&(!company.studentOnly||isStudent(j.title,'')))){
   if(!j.externalPath?.startsWith('/job/')||j.externalPath.includes('..'))throw new Error('Invalid Workday detail path');
-  const d=await request(`${b.root}${j.externalPath}`);
+  const d=await fetchData(`${b.root}${j.externalPath}`);
   if(!d.jobPostingInfo)throw new Error('Workday detail unavailable; source not imported');
   const result=detailRecord(company,j,d.jobPostingInfo,now);
   if(result)entries.push(result);else closed++;

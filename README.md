@@ -90,3 +90,21 @@ has 446 entries: 42 existing directory entries were connected in this batch and
 automated feed. See `scripts/ingestion/canada-scale-validation.json` for the audit.
 The six-hour GitHub workflow uses ten stable shards (maximum three concurrent
 runners). Secrets remain server-only; no browser refresh endpoint was introduced.
+
+
+## Actuarial sourcing priority (user clarification)
+
+Keep existing sources. The target is to ingest jobs from actuarial-relevant
+employers in the original 288-entry directory, as far toward 200 as real access
+allows. Directory-external sources remain but do not count toward this objective.
+`AGENTS.md` preserves this scope; `src/data/original-employer-cohort.json` freezes
+the original cohort. Employers defaults to the 85 entries with explicit CIA
+actuarial-employer evidence; broader original and all-retained scopes remain
+selectable. Evidence of actuarial work is not evidence of a current internship.
+
+Original coverage is 73/288; the CIA-evidenced subset is 30/85. This batch added
+Aon, Gallagher, PwC, Wawanesa, Swiss Re and Zurich, without changing any of the
+226 previously configured source entries. Six complete feed reads, real writes,
+source checkpoints and identical replay were verified; three jobs were added.
+See `scripts/ingestion/original-actuarial-validation.json`. These are not 200
+completed original-directory integrations.

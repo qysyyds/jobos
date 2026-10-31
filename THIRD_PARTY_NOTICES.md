@@ -49,3 +49,11 @@ that repository (no license was found). US filters were discarded, Canadian
 coverage and complete public reads were independently verified, and only the
 selected employer/board facts plus their verification evidence are retained in
 the JobOS source registry. This is separate from the MIT ats-jobs dependency.
+
+
+### htmlparser2 12.0.0
+
+MIT; package notice: Copyright 2010, 2011, Chris Winberry. Used directly to parse public SuccessFactors HTML
+microdata and pagination, with no browser execution. It was already a transitive
+dependency of sanitize-html; now declared explicitly. License text is distributed
+with the npm package at node_modules/htmlparser2/LICENSE.

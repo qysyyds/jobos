@@ -3,6 +3,8 @@ import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {selectSources,ingestionDir} from './selection.mjs';
 import {fetchWorkday} from './workday.mjs';
+import {fetchSuccessFactors} from './successfactors.mjs';
+import {fetchJibe} from './jibe.mjs';
 import {fetchSmartRecruiters} from './smartrecruiters.mjs';
 import {normalizeJob,sourceSQL,greenhouseLink} from './pipeline.mjs';
 const registry=JSON.parse(await readFile(new URL('./companies.json',import.meta.url),'utf8'));
@@ -14,6 +16,10 @@ async function collect(company){
   let entries,fetched,closed=0;
   if(company.provider==='workday'){
    const result=await fetchWorkday(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='successfactors'){
+   const result=await fetchSuccessFactors(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='jibe'){
+   const result=await fetchJibe(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
   }else if(company.provider==='smartrecruiters'){
    const result=await fetchSmartRecruiters(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
   }else{

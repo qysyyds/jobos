@@ -1,0 +1,2340 @@
+[
+  {
+    "id": "accenture-canada",
+    "name": "Accenture Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.accenture.com/ca-en",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "actuarial-solutions-inc",
+    "name": "Actuarial Solutions Inc.",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "aon",
+    "name": "Aon",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "axxima-inc",
+    "name": "Axxima Inc.",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "bdo-canada",
+    "name": "BDO Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.bdo.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "capco-canada",
+    "name": "Capco Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.capco.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cgi-canada",
+    "name": "CGI Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cgi.com/canada/en-ca",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "deloitte",
+    "name": "Deloitte",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "dion-strategic-consulting-group-inc",
+    "name": "Dion Strategic Consulting Group Inc.",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "eckler",
+    "name": "Eckler",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ellement",
+    "name": "Ellement",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ey",
+    "name": "EY",
+    "aliases": [
+      "Ernst & Young"
+    ],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "gallagher",
+    "name": "Gallagher",
+    "aliases": [
+      "Buck"
+    ],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "grant-thornton-canada-doane-grant-thornton",
+    "name": "Grant Thornton Canada / Doane Grant Thornton",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.doanegrantthornton.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "guy-carpenter",
+    "name": "Guy Carpenter",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "hub-international",
+    "name": "HUB International",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.hubinternational.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "jscp",
+    "name": "JSCP",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "kpmg",
+    "name": "KPMG",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "lussier",
+    "name": "Lussier",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "marsh",
+    "name": "Marsh",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://careers.marsh.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "mercer",
+    "name": "Mercer",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "milliman",
+    "name": "Milliman",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.milliman.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "mnp",
+    "name": "MNP",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.mnp.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "mondelis",
+    "name": "Mondelis",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "nfp-canada",
+    "name": "NFP Canada",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.nfp.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "normandin-beaudry",
+    "name": "Normandin Beaudry",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "oliver-wyman",
+    "name": "Oliver Wyman",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "pbi-actuarial-consultants",
+    "name": "PBI Actuarial Consultants",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "pwc",
+    "name": "PwC",
+    "aliases": [
+      "PWC"
+    ],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "robertson-eadie-associates",
+    "name": "Robertson, Eadie & Associates",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "rsm-canada",
+    "name": "RSM Canada",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "sai-actuarial-services",
+    "name": "SAI Actuarial Services",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "segal",
+    "name": "Segal",
+    "aliases": [
+      "The Segal Group"
+    ],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "tt-actuarial-inc",
+    "name": "TT Actuarial Inc.",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "valani-global",
+    "name": "Valani Global",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "westcoast-actuaries",
+    "name": "Westcoast Actuaries",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "wtw",
+    "name": "WTW",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "alterna-savings",
+    "name": "Alterna Savings",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.alterna.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "atb-financial",
+    "name": "ATB Financial",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.atb.com/company/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bmo",
+    "name": "BMO",
+    "aliases": [
+      "BMO Financial"
+    ],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "borrowell",
+    "name": "Borrowell",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://borrowell.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "central-1",
+    "name": "Central 1",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.central1.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cibc",
+    "name": "CIBC",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cibc.com/en/about-cibc/careers/students-and-graduates/internships-and-co-op-students.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "coast-capital",
+    "name": "Coast Capital",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.coastcapitalsavings.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "conexus-credit-union",
+    "name": "Conexus Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.conexus.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "desjardins",
+    "name": "Desjardins",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "duca",
+    "name": "DUCA",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.duca.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "eq-bank-equitable-bank",
+    "name": "EQ Bank / Equitable Bank",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.eqbank.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fairstone-bank",
+    "name": "Fairstone Bank",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.fairstonebank.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "first-national-financial",
+    "name": "First National Financial",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.firstnational.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "firstontario-credit-union",
+    "name": "FirstOntario Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.firstontario.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "innovation-federal-credit-union",
+    "name": "Innovation Federal Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.innovationcu.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "interac",
+    "name": "Interac",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.interac.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "koho",
+    "name": "KOHO",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.koho.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "laurentian-bank",
+    "name": "Laurentian Bank",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.laurentianbank.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "libro-credit-union",
+    "name": "Libro Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.libro.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "mcan-financial",
+    "name": "MCAN Financial",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://mcanfinancial.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "meridian-credit-union",
+    "name": "Meridian Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.meridiancu.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "moneris",
+    "name": "Moneris",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.moneris.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "national-bank",
+    "name": "National Bank",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "neo-financial",
+    "name": "Neo Financial",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.neofinancial.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "questrade",
+    "name": "Questrade",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.questrade.com/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "rbc",
+    "name": "RBC",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "scotiabank",
+    "name": "Scotiabank",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "servus-credit-union",
+    "name": "Servus Credit Union",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.servus.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "td",
+    "name": "TD",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "vancity",
+    "name": "Vancity",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.vancity.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "wealthsimple",
+    "name": "Wealthsimple",
+    "aliases": [],
+    "sector": "Banking & credit",
+    "sourceUrl": "https://www.wealthsimple.com/en-ca/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "air-canada",
+    "name": "Air Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "amazon-canada",
+    "name": "Amazon Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.amazon.jobs/en/search?category_type=studentprograms&country%5B%5D=CAN",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bc-hydro",
+    "name": "BC Hydro",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.bchydro.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bce",
+    "name": "BCE",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "bombardier",
+    "name": "Bombardier",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "canadian-national-railway",
+    "name": "Canadian National Railway",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cn.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canadian-pacific-kansas-city",
+    "name": "Canadian Pacific Kansas City",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cpkcr.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canadian-tire",
+    "name": "Canadian Tire",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://corp.canadiantire.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "clio",
+    "name": "Clio",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.clio.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://cohere.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "d2l",
+    "name": "D2L",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.d2l.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "electronic-arts-canada",
+    "name": "Electronic Arts Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.ea.com/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "enbridge",
+    "name": "Enbridge",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.enbridge.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "environics-analytics",
+    "name": "Environics Analytics",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://environicsanalytics.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "equifax-canada",
+    "name": "Equifax Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.consumer.equifax.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "faire",
+    "name": "Faire",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.faire.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fico",
+    "name": "FICO",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.fico.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "geotab",
+    "name": "Geotab",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.geotab.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "google-canada",
+    "name": "Google Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.google.com/about/careers/applications/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hootsuite",
+    "name": "Hootsuite",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.hootsuite.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hopper",
+    "name": "Hopper",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://hopper.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "manitoba-hydro",
+    "name": "Manitoba Hydro",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.hydro.mb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hydro-one",
+    "name": "Hydro One",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.hydroone.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hydro-quebec",
+    "name": "Hydro Quebec",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.hydroquebec.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ipsos-canada",
+    "name": "Ipsos Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.ipsos.com/en-ca",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "kantar-canada",
+    "name": "Kantar Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.kantar.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "kinaxis",
+    "name": "Kinaxis",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.kinaxis.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "leger",
+    "name": "Leger",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://leger360.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "lightspeed",
+    "name": "Lightspeed",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.lightspeedhq.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "loblaw-companies",
+    "name": "Loblaw Companies",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.loblaw.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "lseg-canada",
+    "name": "LSEG Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.lseg.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "metro",
+    "name": "Metro",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://corpo.metro.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "microsoft-canada",
+    "name": "Microsoft Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://careers.microsoft.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "moody-s",
+    "name": "Moody’s",
+    "aliases": [
+      "Moody’s Analytics"
+    ],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "morningstar-dbrs",
+    "name": "Morningstar DBRS",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://dbrs.morningstar.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "msci",
+    "name": "MSCI",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.msci.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "nav-canada",
+    "name": "NAV CANADA",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.navcanada.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "nielseniq",
+    "name": "NielsenIQ",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://nielseniq.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "numerator",
+    "name": "Numerator",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.numerator.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-power-generation",
+    "name": "Ontario Power Generation",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.opg.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "opentext",
+    "name": "OpenText",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.opentext.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "pointclickcare",
+    "name": "PointClickCare",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://pointclickcare.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "rogers-communications",
+    "name": "Rogers Communications",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.rogers.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "s-p-global",
+    "name": "S&P Global",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.spglobal.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sas-canada",
+    "name": "SAS Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.sas.com/en_ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.shopify.com/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sobeys-empire-company",
+    "name": "Sobeys / Empire Company",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.empireco.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "telus",
+    "name": "TELUS",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.telus.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "telus-health-lifeworks",
+    "name": "TELUS Health (LifeWorks)",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://lifeworks.wd3.myworkdayjobs.com/External",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "thomson-reuters",
+    "name": "Thomson Reuters",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.thomsonreuters.com/en/careers.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "transunion-canada",
+    "name": "TransUnion Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.transunion.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ubisoft-canada",
+    "name": "Ubisoft Canada",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://www.ubisoft.com/en-us/company/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "waabi",
+    "name": "Waabi",
+    "aliases": [],
+    "sector": "Data & business analytics",
+    "sourceUrl": "https://waabi.ai/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "agriculture-and-agri-food-canada",
+    "name": "Agriculture and Agri-Food Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://agriculture.canada.ca/en",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "alberta-public-service",
+    "name": "Alberta Public Service",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.alberta.ca/internships-and-student-employment",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "alberta-securities-commission",
+    "name": "Alberta Securities Commission",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.asc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "autorit-des-march-s-financiers",
+    "name": "Autorité des marchés financiers",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "bank-of-canada",
+    "name": "Bank of Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.bankofcanada.ca/careers/students/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bc-public-service",
+    "name": "BC Public Service",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "british-columbia-securities-commission",
+    "name": "British Columbia Securities Commission",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.bcsc.bc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "business-development-bank-of-canada",
+    "name": "Business Development Bank of Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.bdc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canada-deposit-insurance-corporation",
+    "name": "Canada Deposit Insurance Corporation",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cdic.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canada-revenue-agency",
+    "name": "Canada Revenue Agency",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "canadian-food-inspection-agency",
+    "name": "Canadian Food Inspection Agency",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://inspection.canada.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canadian-institute-for-health-information",
+    "name": "Canadian Institute for Health Information",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cihi.ca/en",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-calgary",
+    "name": "City of Calgary",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.calgary.ca/careers.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-edmonton",
+    "name": "City of Edmonton",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.edmonton.ca/city_government/jobs",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-montreal",
+    "name": "City of Montreal",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://montreal.ca/carrieres",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-ottawa",
+    "name": "City of Ottawa",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://jobs-emplois.ottawa.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-toronto",
+    "name": "City of Toronto",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://jobs.toronto.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-vancouver",
+    "name": "City of Vancouver",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://jobs.vancouver.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "city-of-winnipeg",
+    "name": "City of Winnipeg",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://legacy.winnipeg.ca/hr/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cmhc",
+    "name": "CMHC",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "cnesst",
+    "name": "CNESST",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "department-of-finance-canada",
+    "name": "Department of Finance Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/department-finance.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "employment-and-social-development-canada",
+    "name": "Employment and Social Development Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/employment-social-development.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "environment-and-climate-change-canada",
+    "name": "Environment and Climate Change Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/environment-climate-change.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "export-development-canada",
+    "name": "Export Development Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "farm-credit-canada",
+    "name": "Farm Credit Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.fcc-fac.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fsra",
+    "name": "FSRA",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "government-of-manitoba",
+    "name": "Government of Manitoba",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.gov.mb.ca/govjobs/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-new-brunswick",
+    "name": "Government of New Brunswick",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.ere.gnb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-newfoundland-and-labrador",
+    "name": "Government of Newfoundland and Labrador",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.gov.nl.ca/exec/tbs/working-with-us/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-northwest-territories",
+    "name": "Government of Northwest Territories",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.gov.nt.ca/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-nova-scotia",
+    "name": "Government of Nova Scotia",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://jobs.novascotia.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-nunavut",
+    "name": "Government of Nunavut",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.gov.nu.ca/en/employment-training-and-career-development",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-prince-edward-island",
+    "name": "Government of Prince Edward Island",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.princeedwardisland.ca/en/topic/jobs",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-quebec",
+    "name": "Government of Quebec",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.quebec.ca/emploi",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-saskatchewan",
+    "name": "Government of Saskatchewan",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.saskatchewan.ca/residents/jobs-working-and-training/find-and-apply-for-jobs",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "government-of-yukon",
+    "name": "Government of Yukon",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://yukon.ca/en/employment",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "health-canada",
+    "name": "Health Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/health-canada.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "icbc",
+    "name": "ICBC",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "national-research-council-canada",
+    "name": "National Research Council Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://nrc.canada.ca/en",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "natural-resources-canada",
+    "name": "Natural Resources Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://natural-resources.canada.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-public-service",
+    "name": "Ontario Public Service",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.gojobs.gov.on.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-securities-commission",
+    "name": "Ontario Securities Commission",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.osc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "osfi",
+    "name": "OSFI",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "public-health-agency-of-canada",
+    "name": "Public Health Agency of Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/public-health.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "region-of-peel",
+    "name": "Region of Peel",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://peelregion.ca/about/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "region-of-waterloo",
+    "name": "Region of Waterloo",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.regionofwaterloo.ca/careers-and-engagement/career-opportunities/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "retraite-qu-bec",
+    "name": "Retraite Québec",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "saskatchewan-workers-compensation-board",
+    "name": "Saskatchewan Workers’ Compensation Board",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.wcbsask.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "statistics-canada",
+    "name": "Statistics Canada",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.statcan.gc.ca/en/job-opportunities",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "treasury-board-of-canada-secretariat",
+    "name": "Treasury Board of Canada Secretariat",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.canada.ca/en/treasury-board-secretariat.html",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "wcb-manitoba",
+    "name": "WCB Manitoba",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.wcb.mb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "wcb-nova-scotia",
+    "name": "WCB Nova Scotia",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.wcb.ns.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "wcb-alberta",
+    "name": "WCB-Alberta",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "workplacenl",
+    "name": "WorkplaceNL",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://workplacenl.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "worksafebc",
+    "name": "WorkSafeBC",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.worksafebc.com/en/about-us/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "worksafenb",
+    "name": "WorkSafeNB",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.worksafenb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "wsib",
+    "name": "WSIB",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "york-region",
+    "name": "York Region",
+    "aliases": [],
+    "sector": "Government & public sector",
+    "sourceUrl": "https://www.york.ca/york-region/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "alberta-health-services",
+    "name": "Alberta Health Services",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.albertahealthservices.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bc-cancer",
+    "name": "BC Cancer",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.bccancer.bc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "camh",
+    "name": "CAMH",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.camh.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fortrea-canada",
+    "name": "Fortrea Canada",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.fortrea.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fraser-health",
+    "name": "Fraser Health",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.fraserhealth.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ices",
+    "name": "ICES",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.ices.on.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "icon-canada",
+    "name": "ICON Canada",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.iconplc.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "iqvia-canada",
+    "name": "IQVIA Canada",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.iqvia.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-health",
+    "name": "Ontario Health",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.ontariohealth.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-institute-for-cancer-research",
+    "name": "Ontario Institute for Cancer Research",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://oicr.on.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "parexel-canada",
+    "name": "Parexel Canada",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.parexel.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "provincial-health-services-authority",
+    "name": "Provincial Health Services Authority",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.phsa.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "public-health-ontario",
+    "name": "Public Health Ontario",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.publichealthontario.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sickkids",
+    "name": "SickKids",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.sickkids.ca/en/careers-volunteer/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sinai-health",
+    "name": "Sinai Health",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.sinaihealth.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sunnybrook",
+    "name": "Sunnybrook",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://sunnybrook.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "unity-health-toronto",
+    "name": "Unity Health Toronto",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://unityhealth.to/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "university-health-network",
+    "name": "University Health Network",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.uhn.ca/corporate/Careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "vancouver-coastal-health",
+    "name": "Vancouver Coastal Health",
+    "aliases": [],
+    "sector": "Health & research",
+    "sourceUrl": "https://www.vch.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "aig-canada",
+    "name": "AIG Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.aig.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "alberta-blue-cross",
+    "name": "Alberta Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.ab.bluecross.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "allstate",
+    "name": "Allstate",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "arch-insurance-canada",
+    "name": "Arch Insurance Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://insurance.archgroup.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "assumption",
+    "name": "Assumption",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "aviva-canada",
+    "name": "Aviva Canada",
+    "aliases": [
+      "Aviva"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "axa-xl-canada",
+    "name": "AXA XL Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://axaxl.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "beneva",
+    "name": "Beneva",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "berkley-canada",
+    "name": "Berkley Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.berkleycanada.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "berkshire-hathaway-specialty-insurance",
+    "name": "Berkshire Hathaway Specialty Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "blue-cross",
+    "name": "Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "caa-club-group",
+    "name": "CAA Club Group",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.caaclubgroup.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "caa-quebec",
+    "name": "CAA Quebec",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.caaquebec.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canada-guaranty",
+    "name": "Canada Guaranty",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.canadaguaranty.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "canada-life",
+    "name": "Canada Life",
+    "aliases": [
+      "The Canada Life Assurance Company"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "chubb",
+    "name": "Chubb",
+    "aliases": [
+      "Chubb Group"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "cna-canada",
+    "name": "CNA Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cnacanada.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "co-operators",
+    "name": "Co-operators",
+    "aliases": [
+      "The Co-operators",
+      "CUMIS"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "definity",
+    "name": "Definity",
+    "aliases": [
+      "Economical Insurance"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "empire-life",
+    "name": "Empire Life",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "equitable-life-of-canada",
+    "name": "Equitable Life of Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "everest-canada",
+    "name": "Everest Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.everestglobal.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "foresters-financial",
+    "name": "Foresters Financial",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "gore-mutual",
+    "name": "Gore Mutual",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "greenshield",
+    "name": "GreenShield",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.greenshield.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "groupe-promutuel",
+    "name": "Groupe Promutuel",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.promutuelassurance.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hannover-re-canada",
+    "name": "Hannover Re Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.hannover-re.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "humania-assurance",
+    "name": "Humania Assurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.humania.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ia-financial-group",
+    "name": "iA Financial Group",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "intact",
+    "name": "Intact",
+    "aliases": [
+      "Intact Insurance",
+      "RSA"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ivari",
+    "name": "ivari",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "liberty-mutual-canada",
+    "name": "Liberty Mutual Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.libertymutualcanada.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "manitoba-blue-cross",
+    "name": "Manitoba Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.mb.bluecross.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "manitoba-public-insurance",
+    "name": "Manitoba Public Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.mpi.mb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "manulife",
+    "name": "Manulife",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "medavie-blue-cross",
+    "name": "Medavie Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.medaviebc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "munich-re",
+    "name": "Munich Re",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "northbridge",
+    "name": "Northbridge",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ontario-blue-cross",
+    "name": "Ontario Blue Cross",
+    "aliases": [
+      "Québec Blue Cross / Canassurance"
+    ],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://on.bluecross.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "optimum-group",
+    "name": "Optimum Group",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "pacific-blue-cross",
+    "name": "Pacific Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.pac.bluecross.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "pacific-life-re",
+    "name": "Pacific Life Re",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "partnerre",
+    "name": "PartnerRe",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "peace-hills-insurance",
+    "name": "Peace Hills Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.peacehillsinsurance.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "portage-mutual",
+    "name": "Portage Mutual",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.portagemutual.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "rga",
+    "name": "RGA",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "sagen",
+    "name": "Sagen",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.sagen.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "saskatchewan-blue-cross",
+    "name": "Saskatchewan Blue Cross",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.sk.bluecross.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "saskatchewan-government-insurance-sgi",
+    "name": "Saskatchewan Government Insurance (SGI)",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.sgi.sk.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "scor",
+    "name": "SCOR",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "sovereign-insurance",
+    "name": "Sovereign Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.sovereigninsurance.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "sun-life",
+    "name": "Sun Life",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "swiss-re",
+    "name": "Swiss Re",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "telus-health",
+    "name": "TELUS Health",
+    "aliases": [],
+    "sector": "Actuarial consulting",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "travelers-canada",
+    "name": "Travelers Canada",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "trisura",
+    "name": "Trisura",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.trisura.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "trupanion",
+    "name": "Trupanion",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.trupanion.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "uv-insurance",
+    "name": "UV Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "wawanesa-insurance",
+    "name": "Wawanesa Insurance",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "zurich",
+    "name": "Zurich",
+    "aliases": [],
+    "sector": "Insurance & reinsurance",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "addenda-capital",
+    "name": "Addenda Capital",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://addendacapital.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "agf-investments",
+    "name": "AGF Investments",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.agf.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "aimco",
+    "name": "AIMCo",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.aimco.ca/careers",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "alberta-pensions-services",
+    "name": "Alberta Pensions Services",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.apsc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bc-pension-corporation",
+    "name": "BC Pension Corporation",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.pensionsbc.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "bci",
+    "name": "BCI",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.bci.ca/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "brookfield",
+    "name": "Brookfield",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.brookfield.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "caat-pension-plan",
+    "name": "CAAT Pension Plan",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.caatpension.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cdpq",
+    "name": "CDPQ",
+    "aliases": [
+      "Caisse de dépôt et placement du Québec"
+    ],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ci-financial",
+    "name": "CI Financial",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cifinancial.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "connor-clark-lunn-financial-group",
+    "name": "Connor Clark & Lunn Financial Group",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://cclgroup.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "cpp-investments",
+    "name": "CPP Investments",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cppinvestments.com/careers/early-careers/internships/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fidelity-canada",
+    "name": "Fidelity Canada",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.fidelity.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "fiera-capital",
+    "name": "Fiera Capital",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.fieracapital.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "hoopp",
+    "name": "HOOPP",
+    "aliases": [
+      "Healthcare of Ontario Pension Plan"
+    ],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ig-wealth-management",
+    "name": "IG Wealth Management",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "imco",
+    "name": "IMCO",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.imcoinvest.com/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "mackenzie-investments",
+    "name": "Mackenzie Investments",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.mackenzieinvestments.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "nova-scotia-pension-services-corporation",
+    "name": "Nova Scotia Pension Services Corporation",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.novascotiapension.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "omers",
+    "name": "OMERS",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "ontario-pension-board",
+    "name": "Ontario Pension Board",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.opb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "ontario-teachers-pension-plan",
+    "name": "Ontario Teachers’ Pension Plan",
+    "aliases": [
+      "Ontario Teacher’s Pension Plan"
+    ],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "actuarialEmployerEvidence": true
+  },
+  {
+    "id": "optrust",
+    "name": "OPTrust",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.optrust.com/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "psp-investments",
+    "name": "PSP Investments",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.investpsp.com/en/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "rpia",
+    "name": "RPIA",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://rpia.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "teachers-pension-plan-corporation-newfoundland-and-labrador",
+    "name": "Teachers’ Pension Plan Corporation Newfoundland and Labrador",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.tppcnl.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "teachers-retirement-allowances-fund-manitoba",
+    "name": "Teachers’ Retirement Allowances Fund Manitoba",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://www.traf.mb.ca/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "university-pension-plan",
+    "name": "University Pension Plan",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://myupp.ca/careers/",
+    "actuarialEmployerEvidence": false
+  },
+  {
+    "id": "vestcor",
+    "name": "Vestcor",
+    "aliases": [],
+    "sector": "Pension & investment",
+    "sourceUrl": "https://vestcor.org/",
+    "actuarialEmployerEvidence": false
+  }
+]

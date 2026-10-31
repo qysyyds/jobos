@@ -156,3 +156,22 @@ Lyft and other roles without broadly accepting arbitrary application domains.
 Use `--provider greenhouse` to validate/refetch only the affected provider.
 The follow-up 61-board write/replay acceptance added 10 rows; 18 internships have
 been added in this 200-employer expansion overall. No existing records were deleted.
+
+
+## Original actuarial cohort
+
+`--scope original-actuarial` selects the six newly added original-directory
+employers. iCIMS/Jibe powers Aon/Gallagher; server-rendered SAP SuccessFactors
+powers Wawanesa/Swiss Re/Zurich. Public list/detail schemas and complete pagination
+are required; maintenance pages and pagination failures are not reported as empty
+successes. Jibe's external=false does not mean closed; explicit public/searchable/
+applyable signals are checked. Standard public job URLs avoid login-only apply
+links. SAP country microdata is normalized to Canada. New sources still require
+Canadian, student/internship and relevant role/degree evidence.
+
+PwC Global Campus has no Canada facet in its current response. Only its new
+entry uses explicit actuarial/actuariat/pension/retirement search terms, followed
+by the normal Canada filter. Existing Workday sources retain the unfiltered
+search behavior and their original registry entries. All six boards passed live
+writes/replay; current matching counts are Aon 2, Swiss Re 1, others 0. School term
+and academic requirements remain to be checked per posting.
