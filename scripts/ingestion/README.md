@@ -105,3 +105,28 @@ Go to Actions → Sync jobs → Run workflow and check for a green completed run
 before treating the cloud schedule as verified. GitHub schedules can be delayed;
 public repository schedules may be disabled after 60 days without activity.
 Local real-write/replay verification passed on 2026-10-30; this does not verify CI.
+
+
+## Opportunity-discovery source expansion (October 30, 2026, Toronto)
+
+Added RBC Early Talent, TD, CPP Investments and S&P Global using the shared
+Workday adapter. All have `scope: opportunity-discovery` and `studentOnly: true`.
+The listing prefilter only requests student/new-grad details for these boards;
+normalization also requires student status and a relevant title/degree reason.
+Existing boards keep their prior inclusion rules. Canada-only filtering remains.
+
+Verified four boards successfully: RBC 13 fetched/0 accepted, TD 952/0,
+CPP 33/1, S&P 12/1. Direct writes added two rows (146 to 148 including samples).
+Identical replay preserved IDs, first-ingested timestamps, source checkpoints,
+unique fingerprints and personal record counts. These are two catalog discoveries,
+not two personally eligible recommendations: CPP's current role explicitly requires
+PhD study; S&P's Ratings Analytical Intern requires penultimate-year undergraduate
+status and local work authorization. RBC and TD yielded no current accepted roles.
+Search-engine historical postings were not imported as active vacancies.
+
+Cards now surface conservative explicit PhD/penultimate-year and title-based term
+signals; absence of a warning is not evidence of eligibility. User profiles do not
+currently drive ingestion or ranking. No LLM, US ingestion or automatic application
+submission was added. These four boards join the six-hour cloud workflow after the
+registry changes are pushed; local direct-write validation is not a cloud run.
+24 ingestion tests, TypeScript and production build passed.

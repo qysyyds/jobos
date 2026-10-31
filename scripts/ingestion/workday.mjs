@@ -1,7 +1,7 @@
 import {setTimeout as pause} from 'node:timers/promises';
 import ats from 'ats-jobs';
 import {createRequire} from 'node:module';
-import {targetRole} from './pipeline.mjs';
+import {targetRole,isStudent} from './pipeline.mjs';
 const require=createRequire(import.meta.url);
 const sanitize=require('sanitize-html');
 export function workdayBoard(board){
@@ -64,7 +64,7 @@ export async function fetchWorkday(company,now){
  const facets=canadaFacet(first.facets);
  const unique=await collectWorkdayPages(offset=>offset===0&&!Object.keys(facets).length?Promise.resolve(first):request(`${b.root}/jobs`,{appliedFacets:facets,limit:20,offset,searchText:''}));
  const entries=[];let closed=0;
- for(const j of unique.filter(j=>targetRole(j.title,''))){
+ for(const j of unique.filter(j=>targetRole(j.title,'')&&(!company.studentOnly||isStudent(j.title,'')))){
   if(!j.externalPath?.startsWith('/job/')||j.externalPath.includes('..'))throw new Error('Invalid Workday detail path');
   const d=await request(`${b.root}${j.externalPath}`);
   if(!d.jobPostingInfo)throw new Error('Workday detail unavailable; source not imported');

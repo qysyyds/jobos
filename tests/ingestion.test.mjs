@@ -37,3 +37,23 @@ test('degree requirements are evidence, but full-time roles are not internships'
 test('pension-scoped sources reject unrelated student work and classify pensions',()=>{const c={...company,scope:'pension-statistics'};assert.equal(normalizeJob(c,{location:'Canada'},{...job,title:'HR Intern',description:'Company benefits include a pension.'},'now'),null);assert.equal(normalizeJob(c,{location:'Canada'},{...job,title:'Pension Actuarial Intern'},'now').category,'Pension');});
 import {spawnSync} from 'node:child_process';
 test('direct sync rejects a publishable key before network or writes',()=>{const r=spawnSync(process.execPath,['scripts/ingestion/sync.mjs'],{encoding:'utf8',env:{...process.env,NEXT_PUBLIC_SUPABASE_URL:'https://example.supabase.co',NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:'sb_publishable_test',SUPABASE_SECRET_KEY:'sb_publishable_test'}});assert.equal(r.status,1);assert.match(r.stderr,/No fetch or writes performed/);assert.doesNotMatch(r.stderr,/sb_publishable_test/);});
+
+
+test('discovery sources require student status and relevant responsibilities',()=>{
+ const c={name:'S&P Global',website:'https://www.spglobal.com',provider:'workday',board:'spgi/wd5/SPGI_Careers',scope:'opportunity-discovery',studentOnly:true};
+ const make=(title,description='')=>normalizeJob(c,{location:'Toronto, Canada'},{jobId:'123',title,description,jobUrl:'https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Toronto/Role_123',employmentType:'Full time'},'2026-10-30T00:00:00Z');
+ assert.ok(make('Ratings Analytical Intern'));
+ assert.ok(make('Credit Risk Co-op'));
+ assert.ok(make('AI Applications Intern'));
+ assert.equal(make('Human Resources Intern'),null);
+ assert.equal(make('Credit Risk Analyst'),null);
+ assert.equal(make('Marketing Intern','A generous pension benefit.'),null);
+});
+
+
+test('explicit qualification warnings do not turn skill mentions into eligibility', async()=>{
+ const {qualificationSignals}=await import('../src/lib/study-focus.mjs');
+ assert.deepEqual(qualificationSignals({title:'Intern Analyst, PhD – Systematic Strategies'}),['PhD required — not an undergraduate match']);
+ assert.deepEqual(qualificationSignals({title:'Ratings Analytical Intern',description:'Undergraduate students in their penultimate year of study only.'}),['Undergraduate penultimate year only']);
+ assert.deepEqual(qualificationSignals({title:'Analyst Intern',description:'Work with PhD researchers; pension benefits.'}),[]);
+});

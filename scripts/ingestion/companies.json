@@ -86,7 +86,7 @@
     "industry": "Pension investment"
   },
   {
-    "name": "Ontario Teachers\u2019 Pension Plan",
+    "name": "Ontario Teachers’ Pension Plan",
     "website": "https://www.otpp.com",
     "careerUrl": "https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers",
     "provider": "workday",
@@ -138,5 +138,45 @@
     "board": "lifeworks/wd3/External",
     "scope": "pension-statistics",
     "industry": "Pension consulting"
+  },
+  {
+    "name": "RBC",
+    "website": "https://www.rbc.com",
+    "careerUrl": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1",
+    "provider": "workday",
+    "board": "rbc/wd3/RBCEARLYTALENT1",
+    "scope": "opportunity-discovery",
+    "industry": "Banking",
+    "studentOnly": true
+  },
+  {
+    "name": "TD",
+    "website": "https://www.td.com",
+    "careerUrl": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
+    "provider": "workday",
+    "board": "td/wd3/TD_Bank_Careers",
+    "scope": "opportunity-discovery",
+    "industry": "Banking",
+    "studentOnly": true
+  },
+  {
+    "name": "CPP Investments",
+    "website": "https://www.cppinvestments.com",
+    "careerUrl": "https://cppib.wd10.myworkdayjobs.com/cppinvestments",
+    "provider": "workday",
+    "board": "cppib/wd10/cppinvestments",
+    "scope": "opportunity-discovery",
+    "industry": "Pension investment",
+    "studentOnly": true
+  },
+  {
+    "name": "S&P Global",
+    "website": "https://www.spglobal.com",
+    "careerUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
+    "provider": "workday",
+    "board": "spgi/wd5/SPGI_Careers",
+    "scope": "opportunity-discovery",
+    "industry": "Credit ratings and analytics",
+    "studentOnly": true
   }
 ]

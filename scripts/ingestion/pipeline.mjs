@@ -22,8 +22,9 @@ export function normalizeJob(company,raw,job,now){
  else{const host=company.provider==='ashby'?'jobs.ashbyhq.com':'jobs.lever.co';trusted=url.hostname===host&&url.pathname.startsWith(`/${company.board}/`);}
  if(url.protocol!=='https:'||!trusted)return null;
  const title=String(job.title).trim();
- if(company.scope==='pension-statistics'&&!studyReasons({title,description:job.description}).length)return null;
- const category=/pension|retirement|defined benefit|retraite/i.test(title)?'Pension':/actuar|actuaire/i.test(title)?'Actuarial':/risk|risque|safety/i.test(title)?'Risk':/data|machine learning|research/i.test(title)?'Data':/financ|capital|investment|pricing|tarification|reserving/i.test(title)?'Finance':'Other';
+ if(company.studentOnly&&!isStudent(job.title,job.employmentType))return null;
+ if(['pension-statistics','opportunity-discovery'].includes(company.scope)&&!studyReasons({title,description:job.description}).length)return null;
+ const category=/pension|retirement|defined benefit|retraite/i.test(title)?'Pension':/actuar|actuaire/i.test(title)?'Actuarial':/risk|risque|safety/i.test(title)?'Risk':/data|machine learning|research/i.test(title)?'Data':/financ|capital|investment|pricing|tarification|reserving|ratings|credit research/i.test(title)?'Finance':'Other';
  const workplaceRaw=String(raw.workplaceType||raw.locationType||'').toLowerCase();
  const workplace=['hybrid','remote','onsite'].includes(workplaceRaw)?workplaceRaw:raw.isRemote===true?'remote':'unknown';
  const type=/co[ -]?op/i.test(title)?'co-op':/\b(intern(ship)?|student|stagiaire|stage|étudiant[e]?|etudiant[e]?)\b/i.test(`${title} ${job.employmentType}`)?'internship':/full[ -]?time|temps plein/i.test(job.employmentType||'')?'full-time':'unknown';
