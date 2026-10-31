@@ -1,6 +1,8 @@
 // Trusted local/backend command only. Never import this module into the Next.js client.
 import {createClient} from '@supabase/supabase-js';
 import {readFile} from 'node:fs/promises';
+import {ingestionDir} from './selection.mjs';
+import {resolve} from 'node:path';
 import {stableId} from './pipeline.mjs';
 const url=process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key=process.env.SUPABASE_SECRET_KEY;
@@ -17,7 +19,7 @@ const check=await db.from('job_sources').select('id').limit(1);
 if(check.error){console.error(`Database connection failed: ${check.error.code}`);process.exit(1);}
 const reuse=process.argv.includes('--reuse');
 if(!reuse)await import('./fetch.mjs');
-const {fetchedAt,batches}=JSON.parse(await readFile('work/ingestion/latest-batches.json','utf8'));
+const {fetchedAt,batches}=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
 if(reuse&&(!Number.isFinite(Date.parse(fetchedAt))||Date.now()-Date.parse(fetchedAt)>3600000)){console.error('Replay payload is older than one hour. Fetch again before syncing.');process.exit(1);}
 function checked(result){if(result.error)throw new Error(result.error.message);return result.data;}
 for(const batch of batches){const {company,jobs,error}=batch;let sourceId;

@@ -1,4 +1,4 @@
-import {studyReasons} from '../../src/lib/study-focus.mjs';
+import {studyReasons,isInternship} from '../../src/lib/study-focus.mjs';
 import {createHash} from 'node:crypto';
 export const hash = value => createHash('sha256').update(value).digest('hex');
 export function stableId(value){const h=hash(value);return `${h.slice(0,8)}-${h.slice(8,12)}-4${h.slice(13,16)}-8${h.slice(17,20)}-${h.slice(20,32)}`;}
@@ -19,10 +19,15 @@ export function normalizeJob(company,raw,job,now){
  let trusted=false;
  if(company.provider==='workday'){const [tenant,pod,site]=company.board.split('/');trusted=url.hostname===`${tenant}.${pod}.myworkdayjobs.com`&&url.pathname.startsWith(`/${site}/job/`);}
  else if(company.provider==='greenhouse'){trusted=['job-boards.greenhouse.io','boards.greenhouse.io'].includes(url.hostname)&&url.pathname.startsWith(`/${company.board}/jobs/`);}
+ else if(company.provider==='smartrecruiters'){trusted=url.hostname==='jobs.smartrecruiters.com'&&url.pathname.toLowerCase().startsWith(`/${company.board.toLowerCase()}/`);}
+ else if(company.provider==='workable'){trusted=(url.hostname==='apply.workable.com'&&url.pathname.startsWith(`/${company.board}/`))||url.hostname===`${company.board}.workable.com`;}
+ else if(company.provider==='recruitee'){trusted=url.hostname===`${company.board}.recruitee.com`&&url.pathname.startsWith('/o/');}
+ else if(company.provider==='pinpoint'){trusted=url.hostname===`${company.board}.pinpointhq.com`&&url.pathname.includes('/postings/');}
  else{const host=company.provider==='ashby'?'jobs.ashbyhq.com':'jobs.lever.co';trusted=url.hostname===host&&url.pathname.startsWith(`/${company.board}/`);}
  if(url.protocol!=='https:'||!trusted)return null;
  const title=String(job.title).trim();
  if(company.studentOnly&&!isStudent(job.title,job.employmentType))return null;
+ if(company.internshipsOnly&&!isInternship({title:job.title,employment_type:job.employmentType}))return null;
  if((company.relevantOnly||['pension-statistics','opportunity-discovery'].includes(company.scope))&&!studyReasons({title,description:job.description}).length)return null;
  const category=/pension|retirement|defined benefit|retraite/i.test(title)?'Pension':/actuar|actuaire/i.test(title)?'Actuarial':/risk|risque|safety/i.test(title)?'Risk':/data|machine learning|research/i.test(title)?'Data':/financ|capital|investment|pricing|tarification|reserving|ratings|credit research/i.test(title)?'Finance':'Other';
  const workplaceRaw=String(raw.workplaceType||raw.locationType||'').toLowerCase();

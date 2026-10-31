@@ -130,3 +130,21 @@ currently drive ingestion or ranking. No LLM, US ingestion or automatic applicat
 submission was added. These four boards join the six-hour cloud workflow after the
 registry changes are pushed; local direct-write validation is not a cloud run.
 24 ingestion tests, TypeScript and production build passed.
+
+
+## Scaled Canadian coverage
+
+200 additional verified sources are recorded in `canada-scale-validation.json`.
+225 employer identities / 226 boards are configured. See ../employers/README.md
+for provenance, original-directory vs additional-employer coverage and live-write
+results. The 200 feeds currently yielded eight accepted internships, not 200
+current suitable vacancies. New sources require internship status plus related
+role/degree evidence. Profiles do not yet control collection or ranking.
+
+Use `--shard INDEX/TOTAL` with fetch, sync or verify-sync for a stable partition.
+Each shard uses its own `work/ingestion/shard-INDEX-of-TOTAL` directory. The cloud
+workflow runs ten shards with at most three parallel runners. For a just-fetched,
+reviewed payload, `jobs:verify-sync --reuse-first --scope canada-scale` validates
+two writes of the same payload instead of refetching every board. The one-hour
+freshness guard still applies. Checkpoint comparison uses timestamp instants,
+accepting PostgreSQL's +00:00 and JavaScript's Z as the same time.

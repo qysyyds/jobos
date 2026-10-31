@@ -1,11 +1,12 @@
 import ats from 'ats-jobs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {selectSources,ingestionDir} from './selection.mjs';
 import {fetchWorkday} from './workday.mjs';
+import {fetchSmartRecruiters} from './smartrecruiters.mjs';
 import {normalizeJob,sourceSQL} from './pipeline.mjs';
 const registry=JSON.parse(await readFile(new URL('./companies.json',import.meta.url),'utf8'));
-const only=process.argv.indexOf('--scope');
-const companies=only>=0?registry.filter(c=>c.scope===process.argv[only+1]):registry;
+const companies=selectSources(registry,process.argv.slice(2));
 if(!companies.length)throw new Error('No company sources selected');
 const now=new Date().toISOString(),results=[];
 async function collect(company){
@@ -13,6 +14,8 @@ async function collect(company){
   let entries,fetched,closed=0;
   if(company.provider==='workday'){
    const result=await fetchWorkday(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='smartrecruiters'){
+   const result=await fetchSmartRecruiters(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
   }else{
    const {jobs:raw}=await ats.fetchBoard(company.provider,company.board,{timeoutMs:15000,maxRetries:2});fetched=raw.length;
    entries=raw.map(r=>({raw:r,normalized:ats.normalize(company.provider,[r],company.name)[0]}));
@@ -29,7 +32,7 @@ for(let i=0;i<companies.length;i+=3){
  const batch=await Promise.allSettled(companies.slice(i,i+3).map(collect));
  for(const result of batch){if(result.status==='rejected')throw result.reason;results.push(result.value);}
 }
-const dir=resolve('work/ingestion');await mkdir(dir,{recursive:true});
+const dir=ingestionDir(process.argv.slice(2));await mkdir(dir,{recursive:true});
 await writeFile(resolve(dir,'latest.sql'),`-- Public ATS catalog fetched ${now}. Trusted SQL Editor fallback.\nbegin;\nset local standard_conforming_strings = on;\n${results.map(r=>sourceSQL(r.company,r.jobs,now,r.error)).join('\n')}\ncommit;\n`);
 await writeFile(resolve(dir,'latest-batches.json'),JSON.stringify({fetchedAt:now,batches:results.map(({company,jobs,error})=>({company,jobs,error}))}));
 await writeFile(resolve(dir,'latest-report.json'),JSON.stringify(results.map(r=>r.report),null,2)+'\n');

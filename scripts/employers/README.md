@@ -35,3 +35,49 @@ including sample rows); identical replay did not add rows or change existing IDs
 first-ingested timestamps or personal-record counts. Work term, language and
 academic requirements still need individual review. New registry sources join
 cloud schedules only once this commit is pushed to the default branch.
+
+
+## 200 additional sources (October 30, 2026 Toronto)
+
+200 additional unique employer identities / boards passed full public reads,
+server writes and identical replay. The registry now has 225 employer identities
+and 226 boards; the directory now contains 446 entries. Of the new integrations,
+42 were existing directory entries; 158 are additional employers with Canadian
+vacancies independently observed in their public ATS. This does not mean that
+200 of the original directory-only employers were connected. The remaining
+original directory entries are still honestly labelled Directory only.
+
+Candidates: 263 original directory-only sites were explored (four-page bound),
+and public employer/ATS URL facts from career-radar were independently probed.
+The discovery leads were US-oriented; their US facets were discarded and Canada
+coverage rechecked. 629 compatible public board candidates were probed; 224 had
+current Canadian listings. Full reads of 240 staged candidates succeeded; 200
+unique employer/board identities were selected, prioritizing original-directory
+coverage and currently accepted student roles. Generic data/quantitative employers
+are included, not just insurers or actuarial firms. No blanket individual eligibility
+claim is made; some feeds currently return zero suitable internships.
+
+The pinned ats-jobs MIT implementation continues to supply hosted-board reads
+and normalization. No code from career-radar was imported; its public URL facts
+were discovery leads, not a substitute for live validation. Per-source evidence,
+fetched/accepted counts and verification timestamps are in
+`scripts/ingestion/canada-scale-validation.json`.
+
+Providers added: Workday 131, Workable 3, Ashby 4, Lever 1, Greenhouse 61.
+SmartRecruiters pagination/detail support is implemented and tested but no
+SmartRecruiters board is counted in this 200-source batch. Recruitee/Pinpoint
+trust rules are supported but no such board is counted either.
+
+Full-read validation and replay added eight internship rows (156→164 including
+sample rows). Existing IDs, first-ingested times and personal record counts were
+preserved; all 200 source success checkpoints were read back and verified.
+Some accepted roles explicitly require PhD study or 12/16-month terms; these are
+flagged and are not counted as personally eligible January–August recommendations.
+New-grad full-time roles and obvious data-centre hardware false matches are
+excluded from the new sources. No old jobs are deleted or auto-expired.
+
+Cloud sync partitions all sources into ten stable hash shards, at most three
+runners in parallel, with isolated output paths and independent source failures.
+The six-hour schedule and read-only repository token permissions remain.
+`node scripts/employers/discover-boards.mjs` can rerun official-page discovery;
+it writes only ignored audit files and does not auto-enable sources.

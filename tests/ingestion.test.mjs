@@ -66,3 +66,49 @@ test('new Canadian employer sources retain both relevance and student gates',()=
  assert.equal(make('Human Resources Co-op'),null);
  assert.equal(make('Risk Analyst'),null);
 });
+
+
+import {selectSources,parseShard,ingestionDir} from '../scripts/ingestion/selection.mjs';
+import {collectSmartPages} from '../scripts/ingestion/smartrecruiters.mjs';
+test('shards partition the registry without omissions or duplicate ownership',()=>{
+ const sources=Array.from({length:237},(_,i)=>({provider:'workday',board:`tenant${i}/wd3/Careers`,scope:i%2?'new':'old'}));
+ const shards=Array.from({length:10},(_,i)=>selectSources(sources,['--shard',`${i}/10`]));
+ assert.equal(shards.flat().length,sources.length);
+ assert.equal(new Set(shards.flat().map(c=>c.board)).size,sources.length);
+ for(let i=0;i<10;i++)assert.deepEqual(selectSources([...sources].reverse(),['--shard',`${i}/10`]).map(c=>c.board).sort(),shards[i].map(c=>c.board).sort());
+ assert.deepEqual(selectSources(sources,['--scope','new','--shard','2/10']),shards[2].filter(c=>c.scope==='new'));
+ assert.throws(()=>parseShard(['--shard','10/10']));assert.throws(()=>parseShard(['--shard','0/0']));
+ assert.notEqual(ingestionDir(['--shard','1/10']),ingestionDir(['--shard','2/10']));
+});
+test('SmartRecruiters paginates fully and rejects repeated pages',async()=>{
+ const first=Array.from({length:100},(_,i)=>({id:String(i)}));
+ const calls=[];const jobs=await collectSmartPages(async offset=>{calls.push(offset);return {totalFound:101,content:offset===0?first:[{id:'100'}]};});
+ assert.equal(jobs.length,101);assert.deepEqual(calls,[0,100]);
+ await assert.rejects(()=>collectSmartPages(async()=>({totalFound:1000,content:first})),/repeated page/);
+});
+test('new provider links remain employer-scoped and HTTPS only',()=>{
+ for(const [provider,board,url] of [['workable','ellement','https://apply.workable.com/ellement/j/ABC/'],['recruitee','sample','https://sample.recruitee.com/o/data-intern'],['pinpoint','sample','https://sample.pinpointhq.com/en/postings/123'],['smartrecruiters','Sample','https://jobs.smartrecruiters.com/Sample/123']]){
+  const c={name:'Sample',website:'https://sample.test',provider,board,studentOnly:true,relevantOnly:true};
+  const make=jobUrl=>normalizeJob(c,{location:'Toronto, Canada'},{jobId:'123',title:'Data Intern',description:'',employmentType:'Internship',jobUrl},'2026-10-30T00:00:00Z');
+  assert.ok(make(url));assert.equal(make(url.replace('https:','http:')),null);assert.equal(make(url.replace(new URL(url).host,'attacker.test')),null);
+ }
+});
+
+
+test('internship-only sources exclude new-grad jobs and hardware title false matches',()=>{
+ const c={...company,internshipsOnly:true};
+ assert.equal(normalizeJob(c,{location:'Toronto, Canada'},{...job,title:'Machine Learning Engineer New Grad',employmentType:'full-time'},'2026-10-30'),null);
+ assert.ok(normalizeJob(c,{location:'Toronto, Canada'},{...job,title:'Machine Learning Intern'},'2026-10-30'));
+ assert.deepEqual(studyReasons({title:'Data Center Silicon Hardware Engineering Intern',description:'Electrical engineering degree required.'}),[]);
+});
+
+
+import {sourceCheckpointsMatch} from '../scripts/ingestion/validation.mjs';
+test('checkpoint validation compares instants across PostgreSQL timestamp formatting',()=>{
+ const company={provider:'workday',board:'example/wd3/Careers'};
+ const id=stableId('source:workday:example/wd3/Careers');
+ const row={id,last_error:null,last_success_at:'2026-10-31T00:42:50.07+00:00'};
+ assert.equal(sourceCheckpointsMatch([row],[{company}],'2026-10-31T00:42:50.070Z'),true);
+ assert.equal(sourceCheckpointsMatch([{...row,last_error:'failed'}],[{company}],'2026-10-31T00:42:50.070Z'),false);
+ assert.equal(sourceCheckpointsMatch([row],[{company}],'2026-10-31T00:43:00.000Z'),false);
+});

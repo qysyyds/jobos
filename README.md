@@ -79,3 +79,14 @@ adjacent candidates cite official websites. Each entry distinguishes configured
 sync from directory-only coverage and shows website/career link-check status.
 Government student programs link separately to FSWEP, school co-op and RAP.
 See `scripts/employers/README.md` for provenance and live-sync validation.
+
+
+## Scaled source integration
+
+Configured coverage is now 225 employer identities and 226 boards, including
+200 additional full-read/database/replay-verified sources. The employer directory
+has 446 entries: 42 existing directory entries were connected in this batch and
+158 additional Canada-hiring employers were added. Directory only still means no
+automated feed. See `scripts/ingestion/canada-scale-validation.json` for the audit.
+The six-hour GitHub workflow uses ten stable shards (maximum three concurrent
+runners). Secrets remain server-only; no browser refresh endpoint was introduced.

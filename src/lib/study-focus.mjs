@@ -8,7 +8,7 @@ export function studyReasons(job){
  if(/\b(ai applications|workflow automation|process automation)\b/.test(title))reasons.push('AI applications / workflows');
  if(/pension|retirement|defined benefit|retraite/.test(title))reasons.push('Pension / retirement');
  if(/\b(risk|risque|quantitative|quant|portfolio|asset.liability|investment analytics|valuation|total fund)\b/.test(title))reasons.push('Risk / quantitative finance');
- if(/\b(data|statistic\w*|statistique\w*|analytics|analytique\w*|modelling|modeling|machine learning|econometric\w*)\b/.test(title))reasons.push('Statistics / data');
+ if((!/data cent(er|re)|silicon hardware/.test(title)||/data scien|statistic|analytics/.test(title))&&/\b(data|statistic\w*|statistique\w*|analytics|analytique\w*|modelling|modeling|machine learning|econometric\w*)\b/.test(title))reasons.push('Statistics / data');
  // Require education/qualification context; pension benefits boilerplate is not a match.
  if(!reasons.length&&/\b(degree|studying|enrolled|pursuing|education|qualifications|bachelor|master|etudes|baccalaureat)\b[^.\n]{0,180}\b(actuarial|actuariat|statistics|statistique\w*|mathematics|mathematique\w*|econometrics)\b/.test(description))reasons.push('Relevant degree listed');
  return reasons;
@@ -24,6 +24,7 @@ export function qualificationSignals(job){
  if(/undergraduate students in their penultimate year of study only/.test(description))notes.push('Undergraduate penultimate year only');
  if(/\bwinter\s*2027\b/.test(title))notes.push('Title lists Winter 2027 — confirm exact dates');
  if(/\bsummer\s*2027\b/.test(title))notes.push('Title lists Summer 2027 — confirm exact dates');
+ const duration=title.match(/\b(\d+)[ -]months?\b/);if(duration&&Number(duration[1])>8)notes.push(`Title lists ${duration[1]} months — longer than the January–August plan`);
  if(/\b8[ -]month|\beight[ -]month/.test(title))notes.push('Title lists 8 months — confirm start date');
  return notes;
 }

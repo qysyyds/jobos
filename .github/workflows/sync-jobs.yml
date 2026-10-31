@@ -16,14 +16,19 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6.1.0
         with:
           version: 10
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7.1.0
         with:
           node-version: '22'
           cache: pnpm
@@ -33,4 +38,4 @@ jobs:
         env:
           NEXT_PUBLIC_SUPABASE_URL: https://huxdbpqdhbtxgnzctuxf.supabase.co
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-        run: node scripts/ingestion/sync.mjs
+        run: node scripts/ingestion/sync.mjs --shard ${{ matrix.shard }}/10
