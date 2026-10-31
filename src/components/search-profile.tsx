@@ -1,0 +1,15 @@
+"use client";
+import {useEffect,useState} from 'react';
+import {createClient} from '@/lib/supabase/client';
+import {Card} from '@/components/ui/card';
+import {Button} from '@/components/ui/button';
+const suggested={education:'Actuarial science / Statistics',skills:'Excel, SQL, Python, R',exams:'2 actuarial exams passed',terms:'Winter 2027 (Jan–Apr) + Summer 2027 (May–Aug); one 8-month role or two 4-month roles',ai:'Codex, WorkBuddy, Claude; vibe coding, AI applications and workflow automation'};
+const labels={education:'Education',skills:'Data skills',exams:'Actuarial exams',terms:'Work terms',ai:'AI tools and workflow experience'};
+type Profile=typeof suggested;
+const empty:Profile={education:'',skills:'',exams:'',terms:'',ai:''};
+export function SearchProfile(){
+ const [profile,setProfile]=useState<Profile>(empty);const [loading,setLoading]=useState(true);const [signedIn,setSignedIn]=useState(false);const [busy,setBusy]=useState(false);const [message,setMessage]=useState('');
+ useEffect(()=>{let active=true;const db=createClient();db.auth.getUser().then(({data:{user},error})=>{if(!active)return;setSignedIn(!!user);if(error)setMessage('Please sign in to edit your profile.');const stored=user?.user_metadata?.jobos_search_profile;if(stored&&typeof stored==='object')setProfile(Object.fromEntries(Object.keys(empty).map(k=>[k,typeof stored[k]==='string'?stored[k]:''])) as Profile);setLoading(false);}).catch(()=>{if(active){setLoading(false);setMessage('Could not load your profile. Reload to retry.');}});const {data:{subscription}}=db.auth.onAuthStateChange(event=>{if(event==='SIGNED_OUT'){setSignedIn(false);setProfile(empty);}});return()=>{active=false;subscription.unsubscribe();};},[]);
+ async function save(){setBusy(true);setMessage('');try{const {error}=await createClient().auth.updateUser({data:{jobos_search_profile:profile}});if(error)throw error;setMessage('Profile saved to your account.');}catch{setMessage('Could not save. Please retry.');}finally{setBusy(false);}}
+ return <Card><h2 className="font-semibold">Job search profile · 求职画像</h2><p className="mt-2 text-xs leading-5 text-muted-foreground">Your self-reported background, saved to your account. This profile does not yet change job collection or ranking. Only include skills you can demonstrate.</p>{loading?<p className="mt-4" role="status">Loading profile…</p>:!signedIn?<p className="mt-4">Sign in to edit your profile.</p>:<><Button className="mt-4" variant="outline" onClick={()=>{setProfile(suggested);setMessage('Suggested profile filled. Review and save.');}}>Use suggested actuarial / statistics profile</Button><div className="mt-4 space-y-4">{(Object.keys(labels) as (keyof Profile)[]).map(k=><label className="block text-sm" key={k}>{labels[k]}<textarea maxLength={2000} rows={2} className="mt-2 block w-full rounded border p-3" value={profile[k]} onChange={e=>setProfile(v=>({...v,[k]:e.target.value}))}/></label>)}</div><Button className="mt-4" disabled={busy} onClick={()=>void save()}>{busy?'Saving…':'Save profile'}</Button></>}{message&&<p role="status" className="mt-3 text-sm">{message}</p>}</Card>;
+}

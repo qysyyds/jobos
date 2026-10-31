@@ -1,0 +1,24 @@
+import Link from 'next/link';
+import {Card} from '@/components/ui/card';
+import {PageHeading} from '@/components/page-heading';
+const areas=[
+ ['Credit risk','Credit Risk · Credit Analytics · Portfolio Risk','Default probabilities, scorecards and portfolio monitoring. Statistics, SQL and Python can transfer directly.','Check credit knowledge, student level and term dates.'],
+ ['Insurance analytics','Pricing Analytics · Claims Analytics · Underwriting Analytics','Pricing, claims patterns and risk selection combine insurance knowledge with statistical analysis.','Check whether actuarial exams are required or preferred.'],
+ ['Pension operations','Pension Administration · Pension Outsourcing · Retirement Analyst','Benefit calculations, data quality and retirement-plan analysis can use financial mathematics and Excel.','Distinguish administration, consulting and investment responsibilities.'],
+ ['Catastrophe modelling','Catastrophe Modeling · Exposure Analytics · Accumulation Risk','Model extreme losses and geographic risk; some internships accept statistics and mathematics.','Some positions require postgraduate study, meteorology or GIS.'],
+ ['Credit ratings','Ratings Analytical · Credit Research','Evaluate debt and financial risk; some programs explicitly accept mathematics and statistics.','Financial-statement analysis may be needed.'],
+ ['Investment risk','Investment Risk · Asset Liability Management · Total Fund Management','Risk measurement, scenarios and portfolio analysis use quantitative skills.','Programming tests and finance prerequisites vary by team.'],
+ ['Health and public research','Healthcare Analytics · Statistical Assistant · Research Assistant','Analyse claims, health costs, surveys and research data.','Check degree level, research requirements and government work eligibility.'],
+ ['AI workflows','AI Applications · Business Process Automation · Business Systems Intern','Apply coding and AI tools to data preparation, internal applications and repeatable business processes.','Show working projects, validation and debugging ability; tool use alone does not establish engineering eligibility.'],
+];
+const channels=[
+ ['SOA / CAS job boards','https://www.beanactuary.org/jobs-and-internships/finding-a-job/','Professional actuarial job-board entry points; check internship filters.'],
+ ['Statistics Canada','https://www.statcan.gc.ca/en/job-opportunities','Student programs and research routes; a talent pool is not an individual vacancy.'],
+ ['CPP Investments internships','https://www.cppinvestments.com/careers/early-careers/internships/','Quantitative investing and technology/data programs; check current vacancies.'],
+ ['University of Michigan–Dearborn internship list','https://umdearborn.edu/casl/departments/mathematics-and-statistics/math-stats-advising/actuarial-mathematics-mathematics-statistics-and-data-analysis-casl-internships-job','US actuarial/statistics leads, including historical entries. Verify availability on the employer site.'],
+ ['Waterloo actuarial career examples','https://uwaterloo.ca/math/undergraduate-studies/programs/actuarial-science','Explore career vocabulary beyond actuarial titles; examples are not live vacancies.'],
+];
+export default function Page(){return <><PageHeading eyebrow="Broaden your search" title="Opportunity map · 机会发现" description="Find relevant roles whose titles may not say actuarial or statistics. These are search directions, not eligibility guarantees."/>
+<Card className="mb-6"><h2 className="font-semibold">Plan your work terms</h2><p className="mt-3 text-sm leading-6">Search Winter 2027 (January–April), Summer 2027 (May–August), and January-start eight-month placements separately. Two four-month roles may form an eight-month term if your school approves. Unknown dates need confirmation.</p><Link href="/discover" className="mt-3 inline-block text-sm text-primary">Browse your current catalog →</Link></Card>
+<div className="grid gap-4 md:grid-cols-2">{areas.map(([name,keywords,why,check])=><Card key={name}><h2 className="font-semibold">{name}</h2><p className="mt-3 text-sm font-medium text-primary">{keywords}</p><p className="mt-3 text-sm leading-6">{why}</p><p className="mt-3 text-xs leading-5 text-muted-foreground">Before applying: {check}</p></Card>)}</div>
+<h2 className="mb-4 mt-8 text-xl font-semibold">Discover employers beyond the current catalog</h2><p className="mb-4 text-sm text-muted-foreground">External research channels · not automatically imported or counted as pending jobs. Reviewed October 30, 2026.</p><div className="space-y-3">{channels.map(([name,url,description])=><Card key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary">{name} ↗</a><p className="mt-2 text-sm leading-6">{description}</p></Card>)}</div></>;}

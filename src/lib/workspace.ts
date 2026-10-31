@@ -6,12 +6,21 @@ export type Saved = {job_id:string};
 export type State = {job_id:string; ignored_at:string|null};
 export type TrackedApplication = {id:string; job_id:string; status:Status; notes:string; applied_at:string|null};
 export type History = {id:string; application_id:string; type:string; from_status:Status|null; to_status:Status|null; note:string|null; occurred_at:string};
+async function loadCatalog(){
+ const db=createClient();const jobs:CatalogJob[]=[];
+ for(let offset=0;;offset+=500){
+  const result=await db.from('jobs').select('*').order('ingested_at',{ascending:false}).order('id').range(offset,offset+499);
+  if(result.error)throw new Error(result.error.message);
+  jobs.push(...result.data as CatalogJob[]);
+  if(result.data.length<500)return {data:jobs,error:null};
+ }
+}
 export async function loadWorkspace() {
   const db=createClient();
   const {data:{user},error:authError}=await db.auth.getUser();
   if(authError || !user) throw new Error('Please sign in to open your workspace.');
   const results=await Promise.all([
-    db.from('jobs').select('*').order('ingested_at',{ascending:false}),
+    loadCatalog(),
     db.from('companies').select('id,name,industry'),
     db.from('saved_jobs').select('job_id').eq('user_id',user.id),
     db.from('user_job_states').select('job_id,ignored_at').eq('user_id',user.id),

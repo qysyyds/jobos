@@ -47,3 +47,23 @@ Insurance expansion verified: 87 real catalog jobs, including 9 Actuarial, acros
 Added seven pension/investment/retirement sources using the existing Workday adapter, bounded parallel source reads, relevant internship filters and transparent relevance reasons. `Pension employers` and `Actuarial / statistics internships` can be combined in Discover. Direct trusted sync is prepared as `pnpm jobs:sync` but needs a local server-only Supabase key and live-write verification; no schedule is enabled. See `scripts/ingestion/README.md` and `OPEN_SOURCE_OPTIONS.md` for actual implementation versus candidate open-source components.
 
 Pension-source acceptance completed: 45 new related roles, including 9 related internships; 132 real jobs overall. Combined pension-employer/study-internship filters were verified in the signed-in browser. 22 ingestion tests and the production build passed.
+
+
+## Browsing and opportunity exploration
+
+Discover and Saved show 10 jobs per page with previous/next and page selection.
+Discover defaults to pending-only: active, unexpired, non-sample jobs not ignored
+or marked applied. Counts distinguish total pending, pending after filters and
+matching results. Changing filters resets page one; shrinking results clamps the
+page. Catalog reads use ordered 500-row batches rather than silently stopping at
+the default API row limit. Listings may still be stale; check employer availability.
+
+Opportunities is an editorial career map with research channels, not an automated
+recommendation engine or a new ingestion adapter. Settings has an editable search
+profile saved in the signed-in user's Supabase auth metadata. Suggested contents
+are a template requiring review/save, not verified qualifications. Profiles do not
+yet affect ranking or collection. No credential or database migration is needed.
+
+Validation: TypeScript and production build passed. Opportunity page visually
+reviewed locally. Signed-in pagination/filter and profile-save acceptance remains
+to be performed after login; no claim of production deployment or AI matching.
