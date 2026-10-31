@@ -57,3 +57,12 @@ test('explicit qualification warnings do not turn skill mentions into eligibilit
  assert.deepEqual(qualificationSignals({title:'Ratings Analytical Intern',description:'Undergraduate students in their penultimate year of study only.'}),['Undergraduate penultimate year only']);
  assert.deepEqual(qualificationSignals({title:'Analyst Intern',description:'Work with PhD researchers; pension benefits.'}),[]);
 });
+
+
+test('new Canadian employer sources retain both relevance and student gates',()=>{
+ const c={name:'BMO',website:'https://www.bmo.com',provider:'workday',board:'bmo/wd3/Campus',scope:'canada-employers',studentOnly:true,relevantOnly:true};
+ const make=title=>normalizeJob(c,{location:'Toronto, Canada'},{jobId:'B123',title,description:'',jobUrl:'https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto/Role_B123',employmentType:'Full time'},'2026-10-30T00:00:00Z');
+ assert.ok(make('Data Analyst Co-op'));
+ assert.equal(make('Human Resources Co-op'),null);
+ assert.equal(make('Risk Analyst'),null);
+});

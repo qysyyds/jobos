@@ -23,7 +23,7 @@ export function normalizeJob(company,raw,job,now){
  if(url.protocol!=='https:'||!trusted)return null;
  const title=String(job.title).trim();
  if(company.studentOnly&&!isStudent(job.title,job.employmentType))return null;
- if(['pension-statistics','opportunity-discovery'].includes(company.scope)&&!studyReasons({title,description:job.description}).length)return null;
+ if((company.relevantOnly||['pension-statistics','opportunity-discovery'].includes(company.scope))&&!studyReasons({title,description:job.description}).length)return null;
  const category=/pension|retirement|defined benefit|retraite/i.test(title)?'Pension':/actuar|actuaire/i.test(title)?'Actuarial':/risk|risque|safety/i.test(title)?'Risk':/data|machine learning|research/i.test(title)?'Data':/financ|capital|investment|pricing|tarification|reserving|ratings|credit research/i.test(title)?'Finance':'Other';
  const workplaceRaw=String(raw.workplaceType||raw.locationType||'').toLowerCase();
  const workplace=['hybrid','remote','onsite'].includes(workplaceRaw)?workplaceRaw:raw.isRemote===true?'remote':'unknown';

@@ -178,5 +178,49 @@
     "scope": "opportunity-discovery",
     "industry": "Credit ratings and analytics",
     "studentOnly": true
+  },
+  {
+    "name": "BMO",
+    "website": "https://www.bmo.com",
+    "careerUrl": "https://bmo.wd3.myworkdayjobs.com/Campus",
+    "provider": "workday",
+    "board": "bmo/wd3/Campus",
+    "scope": "canada-employers",
+    "industry": "Banking",
+    "studentOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "CIBC",
+    "website": "https://www.cibc.com",
+    "careerUrl": "https://cibc.wd3.myworkdayjobs.com/campus",
+    "provider": "workday",
+    "board": "cibc/wd3/campus",
+    "scope": "canada-employers",
+    "industry": "Banking",
+    "studentOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Desjardins",
+    "website": "https://www.desjardins.com",
+    "careerUrl": "https://desjardins.wd10.myworkdayjobs.com/Desjardins",
+    "provider": "workday",
+    "board": "desjardins/wd10/Desjardins",
+    "scope": "canada-employers",
+    "industry": "Insurance and banking",
+    "studentOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Allstate",
+    "website": "https://www.allstate.ca",
+    "careerUrl": "https://allstate.wd5.myworkdayjobs.com/allstate_careers",
+    "provider": "workday",
+    "board": "allstate/wd5/allstate_careers",
+    "scope": "canada-employers",
+    "industry": "Insurance",
+    "studentOnly": true,
+    "relevantOnly": true
   }
 ]

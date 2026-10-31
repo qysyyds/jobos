@@ -67,3 +67,15 @@ yet affect ranking or collection. No credential or database migration is needed.
 Validation: TypeScript and production build passed. Opportunity page visually
 reviewed locally. Signed-in pagination/filter and profile-save acceptance remains
 to be performed after login; no claim of production deployment or AI matching.
+
+
+## Canadian employer directory
+
+Open Employers (`/employers`) for 288 potential employer/brand/public-sector
+entries with sector/keyword/coverage filters, counts, 20-per-page navigation and
+filtered CSV export. It is a research directory, not 288 live openings or an
+exhaustive national census. Core actuarial employers cite the CIA directory;
+adjacent candidates cite official websites. Each entry distinguishes configured
+sync from directory-only coverage and shows website/career link-check status.
+Government student programs link separately to FSWEP, school co-op and RAP.
+See `scripts/employers/README.md` for provenance and live-sync validation.
