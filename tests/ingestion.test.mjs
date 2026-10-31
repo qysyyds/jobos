@@ -112,3 +112,21 @@ test('checkpoint validation compares instants across PostgreSQL timestamp format
  assert.equal(sourceCheckpointsMatch([{...row,last_error:'failed'}],[{company}],'2026-10-31T00:42:50.070Z'),false);
  assert.equal(sourceCheckpointsMatch([row],[{company}],'2026-10-31T00:43:00.000Z'),false);
 });
+
+
+import {greenhouseLink} from '../scripts/ingestion/pipeline.mjs';
+test('Greenhouse canonical links retain board and job identity for custom-domain boards',()=>{
+ assert.equal(greenhouseLink('stripe',8194287),'https://job-boards.greenhouse.io/stripe/jobs/8194287');
+ assert.throws(()=>greenhouseLink('stripe/../../other','8194287'));
+ assert.throws(()=>greenhouseLink('stripe','javascript:alert(1)'));
+ const sources=[{provider:'greenhouse',board:'a',scope:'new'},{provider:'workday',board:'b',scope:'new'}];
+ assert.deepEqual(selectSources(sources,['--scope','new','--provider','greenhouse']),[sources[0]]);
+});
+
+
+test('degree and duration signals distinguish explicit constraints from generic titles',async()=>{
+ const {qualificationSignals}=await import('../src/lib/study-focus.mjs');
+ assert.ok(qualificationSignals({title:"Master's Machine Learning Engineer, Intern"}).some(s=>s.includes("master's-level")));
+ assert.ok(qualificationSignals({title:'Engineering Intern (16 Months)'}).some(s=>s.includes('16 months')));
+ assert.deepEqual(qualificationSignals({title:'Master Data Analyst Intern'}),[]);
+});

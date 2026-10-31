@@ -81,3 +81,19 @@ runners in parallel, with isolated output paths and independent source failures.
 The six-hour schedule and read-only repository token permissions remain.
 `node scripts/employers/discover-boards.mjs` can rerun official-page discovery;
 it writes only ignored audit files and does not auto-enable sources.
+
+
+### Canonical Greenhouse link correction
+
+A follow-up live check found that custom domains (notably Stripe) were rejected
+by the previous apply-link allowlist. Greenhouse entries now use the standard
+employer-board + numeric posting-ID URL. Its employer redirect was live-verified
+on Stripe Data Analyst Intern; arbitrary external hosts are still not allowed.
+The affected 61 new Greenhouse boards were fully refetched and replay-verified:
+10 additional internships were written (164→174 including samples). This makes
+18 accepted internship rows from this expansion overall, not 18 personally eligible
+roles. Explicit PhD, master's-title and over-eight-month signals are shown.
+
+The first cloud full-registry acceptance succeeded on all ten shards in 3m46s:
+https://github.com/qysyyds/jobos/actions/runs/41152610216 (commit 1d841ac).
+32 tests, TypeScript and production build passed after the correction.

@@ -4,7 +4,7 @@ import {resolve} from 'node:path';
 import {selectSources,ingestionDir} from './selection.mjs';
 import {fetchWorkday} from './workday.mjs';
 import {fetchSmartRecruiters} from './smartrecruiters.mjs';
-import {normalizeJob,sourceSQL} from './pipeline.mjs';
+import {normalizeJob,sourceSQL,greenhouseLink} from './pipeline.mjs';
 const registry=JSON.parse(await readFile(new URL('./companies.json',import.meta.url),'utf8'));
 const companies=selectSources(registry,process.argv.slice(2));
 if(!companies.length)throw new Error('No company sources selected');
@@ -18,7 +18,7 @@ async function collect(company){
    const result=await fetchSmartRecruiters(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
   }else{
    const {jobs:raw}=await ats.fetchBoard(company.provider,company.board,{timeoutMs:15000,maxRetries:2});fetched=raw.length;
-   entries=raw.map(r=>({raw:r,normalized:ats.normalize(company.provider,[r],company.name)[0]}));
+   entries=raw.map(r=>{const normalized=ats.normalize(company.provider,[r],company.name)[0];if(normalized&&company.provider==='greenhouse'){const url=greenhouseLink(company.board,r.id);normalized.applyUrl=url;normalized.jobUrl=url;}return {raw:r,normalized};});
   }
   const unique=new Map();
   for(const {raw,normalized,endDate} of entries){if(!normalized)continue;const j=normalizeJob(company,raw,normalized,now);if(j){if(endDate)j.deadlineAt=endDate+'T23:59:59Z';unique.set(j.externalId,j);}}

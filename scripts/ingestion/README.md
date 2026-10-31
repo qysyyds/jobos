@@ -148,3 +148,11 @@ reviewed payload, `jobs:verify-sync --reuse-first --scope canada-scale` validate
 two writes of the same payload instead of refetching every board. The one-hour
 freshness guard still applies. Checkpoint comparison uses timestamp instants,
 accepting PostgreSQL's +00:00 and JavaScript's Z as the same time.
+
+
+Greenhouse custom-domain application URLs are converted to the verified board's
+canonical numeric posting URL before normalization. This fixes dropped Stripe,
+Lyft and other roles without broadly accepting arbitrary application domains.
+Use `--provider greenhouse` to validate/refetch only the affected provider.
+The follow-up 61-board write/replay acceptance added 10 rows; 18 internships have
+been added in this 200-employer expansion overall. No existing records were deleted.

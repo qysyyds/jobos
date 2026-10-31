@@ -8,6 +8,7 @@ export function canadianLocation(raw){
  return locations.filter(x=>typeof x==='string').join(' / ');
 }
 export function isCanada(location){return /\b(canada|canadian|CAN|ontario|quebec|québec|british columbia|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|prince edward island|yukon|nunavut|northwest territories|toronto|waterloo|kitchener|ottawa|vancouver|montr[eé]al|calgary|edmonton|winnipeg|halifax|victoria|mississauga|markham|burnaby)\b/i.test(location);}
+export function greenhouseLink(board,id){if(!/^[a-zA-Z0-9_-]+$/.test(board)||!/^\d+$/.test(String(id)))throw new Error('Invalid Greenhouse board or ID');return `https://job-boards.greenhouse.io/${board}/jobs/${id}`;}
 export const fold = value => String(value).normalize('NFD').replace(/\p{Diacritic}/gu,'');
 export function isStudent(title,type){return /\b(intern(ship)?|co[ -]?op|student|new grad(uate)?|graduate program|stagiaire|stage|étudiant[e]?|etudiant[e]?)\b/i.test(fold(`${title} ${type}`));}
 export function targetRole(title,type){return isStudent(title,type)||(/\b(analyst[e]?|actuari[a-z]*|actuaire|data scientist|pricing|tarification|reserving|pension|retirement|quantitative|statistic[a-z]*|retraite)\b/i.test(fold(title))&&! /\b(senior|sr\.?|manager|director|staff|lead|principal[e]?|head|chief|directeur|directrice|gestionnaire|chef|conseiller|conseillère|expert)\b/i.test(fold(title)));}

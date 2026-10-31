@@ -21,6 +21,7 @@ export function qualificationSignals(job){
  const title=fold(job.title),description=fold(job.description);
  const notes=[];
  if(/\bph\.?d\b/.test(title)||/currently pursuing a ph\.?d/.test(description))notes.push('PhD required — not an undergraduate match');
+ if(/\b(master['’]s|masters|msc)\b/.test(title))notes.push("Title specifies a master's-level role — check degree requirement");
  if(/undergraduate students in their penultimate year of study only/.test(description))notes.push('Undergraduate penultimate year only');
  if(/\bwinter\s*2027\b/.test(title))notes.push('Title lists Winter 2027 — confirm exact dates');
  if(/\bsummer\s*2027\b/.test(title))notes.push('Title lists Summer 2027 — confirm exact dates');

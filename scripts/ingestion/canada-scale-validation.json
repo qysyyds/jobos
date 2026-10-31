@@ -5,7 +5,7 @@
   "directoryEmployersConnected": 42,
   "additionalCanadaEmployers": 158,
   "verifiedAt": "2026-10-31T00:49:57.609Z",
-  "acceptedInternships": 8,
+  "acceptedInternships": 18,
   "sources": [
     {
       "name": "RSM Canada",
@@ -578,7 +578,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/faire/jobs"
     },
     {
@@ -1964,7 +1964,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/applovin/jobs"
     },
     {
@@ -1992,7 +1992,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/affirm/jobs"
     },
     {
@@ -2006,7 +2006,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs"
     },
     {
@@ -2020,7 +2020,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs"
     },
     {
@@ -2034,7 +2034,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/asana/jobs"
     },
     {
@@ -2048,7 +2048,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
     },
     {
@@ -2058,11 +2058,11 @@
       "careerUrl": "https://boards.greenhouse.io/stripe",
       "fromExistingDirectory": false,
       "fetchedListings": 746,
-      "acceptedInternships": 0,
+      "acceptedInternships": 4,
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs"
     },
     {
@@ -2076,7 +2076,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/bitgo/jobs"
     },
     {
@@ -2090,7 +2090,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/braze/jobs"
     },
     {
@@ -2104,7 +2104,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/carta/jobs"
     },
     {
@@ -2118,7 +2118,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/brex/jobs"
     },
     {
@@ -2128,11 +2128,11 @@
       "careerUrl": "https://boards.greenhouse.io/block",
       "fromExistingDirectory": false,
       "fetchedListings": 204,
-      "acceptedInternships": 0,
+      "acceptedInternships": 1,
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/block/jobs"
     },
     {
@@ -2146,7 +2146,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/coursera/jobs"
     },
     {
@@ -2160,7 +2160,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/coalition/jobs"
     },
     {
@@ -2174,7 +2174,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/cribl/jobs"
     },
     {
@@ -2188,7 +2188,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs"
     },
     {
@@ -2202,7 +2202,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs"
     },
     {
@@ -2216,7 +2216,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/dropbox/jobs"
     },
     {
@@ -2230,7 +2230,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/fivetran/jobs"
     },
     {
@@ -2244,7 +2244,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs"
     },
     {
@@ -2258,7 +2258,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/greenhouse/jobs"
     },
     {
@@ -2272,7 +2272,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/gusto/jobs"
     },
     {
@@ -2286,7 +2286,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs"
     },
     {
@@ -2300,7 +2300,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/flexport/jobs"
     },
     {
@@ -2314,7 +2314,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/ixllearning/jobs"
     },
     {
@@ -2328,7 +2328,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs"
     },
     {
@@ -2342,7 +2342,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/lattice/jobs"
     },
     {
@@ -2356,7 +2356,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/mercury/jobs"
     },
     {
@@ -2370,7 +2370,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/justworks/jobs"
     },
     {
@@ -2384,7 +2384,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/instacart/jobs"
     },
     {
@@ -2394,11 +2394,11 @@
       "careerUrl": "https://boards.greenhouse.io/lyft",
       "fromExistingDirectory": false,
       "fetchedListings": 168,
-      "acceptedInternships": 0,
+      "acceptedInternships": 3,
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/lyft/jobs"
     },
     {
@@ -2412,7 +2412,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/narvar/jobs"
     },
     {
@@ -2426,7 +2426,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/pagerduty/jobs"
     },
     {
@@ -2440,7 +2440,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/mozilla/jobs"
     },
     {
@@ -2454,7 +2454,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/peloton/jobs"
     },
     {
@@ -2468,7 +2468,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs"
     },
     {
@@ -2482,7 +2482,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/roku/jobs"
     },
     {
@@ -2496,7 +2496,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs"
     },
     {
@@ -2510,7 +2510,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/robinhood/jobs"
     },
     {
@@ -2520,11 +2520,11 @@
       "careerUrl": "https://boards.greenhouse.io/pinterest",
       "fromExistingDirectory": false,
       "fetchedListings": 170,
-      "acceptedInternships": 0,
+      "acceptedInternships": 1,
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/pinterest/jobs"
     },
     {
@@ -2538,7 +2538,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs"
     },
     {
@@ -2552,7 +2552,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/samsara/jobs"
     },
     {
@@ -2566,7 +2566,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/tanium/jobs"
     },
     {
@@ -2580,7 +2580,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs"
     },
     {
@@ -2594,7 +2594,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/upwork/jobs"
     },
     {
@@ -2608,7 +2608,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/toast/jobs"
     },
     {
@@ -2622,7 +2622,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/via/jobs"
     },
     {
@@ -2636,7 +2636,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/verkada/jobs"
     },
     {
@@ -2650,7 +2650,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs"
     },
     {
@@ -2664,7 +2664,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/lucidmotors/jobs"
     },
     {
@@ -2674,11 +2674,11 @@
       "careerUrl": "https://boards.greenhouse.io/epicgames",
       "fromExistingDirectory": false,
       "fetchedListings": 137,
-      "acceptedInternships": 0,
+      "acceptedInternships": 1,
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/epicgames/jobs"
     },
     {
@@ -2692,7 +2692,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/rocketlab/jobs"
     },
     {
@@ -2706,7 +2706,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/okta/jobs"
     },
     {
@@ -2720,7 +2720,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs"
     },
     {
@@ -2734,7 +2734,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/lightmatter/jobs"
     },
     {
@@ -2748,7 +2748,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/asteralabs/jobs"
     },
     {
@@ -2762,7 +2762,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/tenstorrent/jobs"
     },
     {
@@ -2776,7 +2776,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/khanacademy/jobs"
     },
     {
@@ -2790,7 +2790,7 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/udacity/jobs"
     },
     {
@@ -2804,8 +2804,21 @@
       "fullReadVerified": true,
       "databaseWriteVerified": true,
       "replayVerified": true,
-      "verifiedAt": "2026-10-31T00:49:57.609Z",
+      "verifiedAt": "2026-10-31T01:00:27.650Z",
       "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/point72/jobs"
     }
-  ]
+  ],
+  "greenhouseCanonicalLinkFix": {
+    "verifiedSourceCount": 61,
+    "verifiedAt": "2026-10-31T01:00:27.650Z",
+    "newJobs": 10,
+    "replayVerified": true
+  },
+  "cloudRun": {
+    "url": "https://github.com/qysyyds/jobos/actions/runs/41152610216",
+    "commit": "1d841ac",
+    "status": "success",
+    "successfulShards": 10,
+    "durationSeconds": 226
+  }
 }
