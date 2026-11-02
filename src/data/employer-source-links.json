@@ -1,0 +1,6 @@
+[
+  {"employerId":"telus-health","provider":"workday","board":"lifeworks/wd3/External","evidenceUrl":"https://lifeworks.wd3.myworkdayjobs.com/External","note":"TELUS Health uses the existing LifeWorks feed; no new board was added."},
+  {"employerId":"mercer","provider":"workday","board":"mmc/wd1/MMC","evidenceUrl":"https://careers.marsh.com/global/en/people-and-investments","note":"Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Mercer-only feed."},
+  {"employerId":"guy-carpenter","provider":"workday","board":"mmc/wd1/MMC","evidenceUrl":"https://www.guycarp.com/careers.html","note":"Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Guy Carpenter-only feed."},
+  {"employerId":"oliver-wyman","provider":"workday","board":"mmc/wd1/MMC","evidenceUrl":"https://careers.marsh.com/global/en/oliver-wyman-search","note":"Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Oliver Wyman-only feed."}
+]

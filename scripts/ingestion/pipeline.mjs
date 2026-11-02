@@ -19,6 +19,9 @@ export function normalizeJob(company,raw,job,now){
  let url;try{url=new URL(job.applyUrl||job.jobUrl);}catch{return null;}
  let trusted=false;
  if(company.provider==='workday'){const [tenant,pod,site]=company.board.split('/');trusted=url.hostname===`${tenant}.${pod}.myworkdayjobs.com`&&url.pathname.startsWith(`/${site}/job/`);}
+ else if(company.provider==='html-ats'){trusted=url.hostname===company.board&&(company.htmlMode==='wtw'?/^\/jobs\/[^/]+$/.test(url.pathname):/^\/en\/job\//.test(url.pathname));}
+ else if(company.provider==='sap-unify'){trusted=url.hostname===company.board&&/^\/job-invite\/\d+\/$/.test(url.pathname);}
+ else if(company.provider==='ukg'){const [host,tenant,board]=company.board.split('/');trusted=url.hostname===host&&url.pathname===`/${tenant}/JobBoard/${board}/OpportunityDetail`&&/^[a-f0-9-]{36}$/.test(url.searchParams.get('opportunityId')||'');}
  else if(company.provider==='oracle'){const [host,site]=company.board.split('/');trusted=url.hostname===host&&url.pathname.startsWith(`/hcmUI/CandidateExperience/en/sites/${site}/job/`);}
  else if(company.provider==='greenhouse'){trusted=['job-boards.greenhouse.io','boards.greenhouse.io'].includes(url.hostname)&&url.pathname.startsWith(`/${company.board}/jobs/`);}
  else if(company.provider==='successfactors'){trusted=url.hostname===company.board&&/^\/(?:[a-zA-Z0-9_-]+\/)?job\//.test(url.pathname);}

@@ -73,7 +73,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.deloitte.com/ca/en/careers.html",
+    "careerUrl": "https://careers.deloitte.ca/",
     "id": "deloitte",
     "linkCheck": {
       "status": "reachable",
@@ -83,10 +83,10 @@
     },
     "careerLinkOrigin": "Corrected official recruiting entry; check pending",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:26:49.434Z",
-      "resolvedUrl": "https://www.deloitte.com/ca/en/careers/deloitte-life.html"
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://careers.deloitte.ca/"
     }
   },
   {
@@ -233,7 +233,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://www.guycarp.com/careers.html",
     "id": "guy-carpenter",
     "linkCheck": {
       "status": "reachable",
@@ -316,7 +316,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://lussier.co/en/we-truly-live-it",
+    "careerUrl": "https://recruiting.ultipro.ca/LUS5000LUSS/JobBoard/5d0e2256-f73a-4048-8d8a-ade8785a52f1/",
     "id": "lussier",
     "linkCheck": {
       "status": "reachable",
@@ -326,10 +326,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:43.182Z",
-      "resolvedUrl": "https://lussier.co/en/we-truly-live-it"
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://recruiting.ultipro.ca/LUS5000LUSS/JobBoard/5d0e2256-f73a-4048-8d8a-ade8785a52f1/"
     }
   },
   {
@@ -393,7 +393,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://careers.marsh.com/global/en/people-and-investments",
     "id": "mercer",
     "linkCheck": {
       "status": "reachable",
@@ -674,7 +674,7 @@
     "roles": "Retirement actuarial consulting; pension administration; health and benefits analytics",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://lifeworks.wd3.myworkdayjobs.com/External",
     "id": "telus-health",
     "linkCheck": {
       "status": "blocked",
@@ -757,13 +757,19 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://careers.wtwco.com/jobs/search",
     "id": "wtw",
     "linkCheck": {
       "status": "blocked",
       "http": 429,
       "checkedAt": "2026-10-31T00:22:17.339Z",
       "resolvedUrl": "https://www.willistowerswatson.com/en-CA"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://careers.wtwco.com/jobs/search"
     }
   },
   {
@@ -2265,9 +2271,9 @@
     },
     "careerLinkOrigin": "Official replacement link; destination check pending",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:48.490Z",
+      "checkedAt": "2026-11-02T01:26:26.083Z",
       "resolvedUrl": "https://jobs.bombardier.com/"
     }
   },
@@ -7556,13 +7562,19 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://fsra.wd3.myworkdayjobs.com/FSRA_Careers",
     "id": "fsra",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:44.071Z",
       "resolvedUrl": "https://www.fsrao.ca/"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://fsra.wd3.myworkdayjobs.com/FSRA_Careers"
     }
   },
   {
@@ -7834,7 +7846,7 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.icbc.com/about-icbc/careers",
+    "careerUrl": "https://careers.icbc.com/",
     "id": "icbc",
     "linkCheck": {
       "status": "reachable",
@@ -7844,10 +7856,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:00.486Z",
-      "resolvedUrl": "https://www.icbc.com/about-icbc/careers"
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://careers.icbc.com/"
     }
   },
   {
@@ -9210,7 +9222,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.cooperators.ca/en/about-us/careers",
+    "careerUrl": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/",
     "id": "co-operators",
     "linkCheck": {
       "status": "reachable",
@@ -9220,10 +9232,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:08.128Z",
-      "resolvedUrl": "https://www.cooperators.ca/en/about-us/careers"
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/"
     }
   },
   {
@@ -9709,13 +9721,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://careers.munichre.com/en/munichre-search-results",
     "id": "munich-re",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:23:02.071Z",
       "resolvedUrl": "https://www.munichre.com/en.html"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://careers.munichre.com/en/munichre-search-results"
     }
   },
   {
@@ -9728,13 +9746,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://northbridgefinancial.wd3.myworkdayjobs.com/NBFC",
     "id": "northbridge",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:23:02.203Z",
       "resolvedUrl": "https://www.northbridgeinsurance.ca/"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://northbridgefinancial.wd3.myworkdayjobs.com/NBFC"
     }
   },
   {
@@ -9820,13 +9844,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://pacificlife.wd1.myworkdayjobs.com/PacificLifeReCareers",
     "id": "pacific-life-re",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:23:02.915Z",
       "resolvedUrl": "https://www.pacificlifere.com/"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://pacificlife.wd1.myworkdayjobs.com/PacificLifeReCareers"
     }
   },
   {
@@ -10007,7 +10037,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.scor.com/en/careers",
+    "careerUrl": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
     "id": "scor",
     "linkCheck": {
       "status": "reachable",
@@ -10017,10 +10047,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:17.047Z",
-      "resolvedUrl": "https://www.scor.com/en/careers"
+      "checkedAt": "2026-11-02T01:26:26.083Z",
+      "resolvedUrl": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"
     }
   },
   {

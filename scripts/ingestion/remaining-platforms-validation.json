@@ -1,0 +1,15 @@
+{
+  "verifiedSourceCount": 6,
+  "sourceCheckpointsVerified": true,
+  "beforeSources": 250,
+  "afterSources": 250,
+  "reusedFirstPayload": false,
+  "verifiedAt": "2026-11-02T01:18:50.425Z",
+  "beforeJobs": 182,
+  "afterJobs": 182,
+  "newJobs": 0,
+  "existingIdsAndFirstIngestedPreserved": true,
+  "identicalReplayStable": true,
+  "personalRecordCountsUnchanged": true,
+  "uniqueFingerprints": true
+}

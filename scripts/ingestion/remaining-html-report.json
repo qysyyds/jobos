@@ -1,0 +1,22 @@
+[
+  {
+    "company": "WTW",
+    "board": "careers.wtwco.com",
+    "provider": "html-ats",
+    "fetched": 556,
+    "closed": 0,
+    "accepted": 1,
+    "checkedAt": "2026-11-02T01:19:10.913Z",
+    "error": null
+  },
+  {
+    "company": "Munich Re",
+    "board": "careers.munichre.com",
+    "provider": "html-ats",
+    "fetched": 1600,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:19:10.913Z",
+    "error": null
+  }
+]

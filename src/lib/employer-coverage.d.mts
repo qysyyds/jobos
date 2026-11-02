@@ -1,0 +1,1 @@
+export function employerSources<T extends {name:string;provider:string;board:string}>(employer:{id:string;name:string;aliases:string[]},sources:T[],links?:{employerId:string;provider:string;board:string}[]):T[];

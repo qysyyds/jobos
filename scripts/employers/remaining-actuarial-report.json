@@ -1,0 +1,1736 @@
+{
+  "checkedAt": "2026-11-02T01:26:26.083Z",
+  "originalTaskCount": 46,
+  "existingRegistryPreserved": true,
+  "newVerifiedFeeds": 11,
+  "newJobCount": 1,
+  "nameCorrections": 1,
+  "existingSharedFeeds": 3,
+  "remainingUnintegrated": 31,
+  "originalCohortCovered": 97,
+  "actuarialCohortCovered": 54,
+  "sourceCheckpoints": [
+    {
+      "provider": "workday",
+      "board_key": "pacificlife/wd1/PacificLifeReCareers",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "workday",
+      "board_key": "northbridgefinancial/wd3/NBFC",
+      "last_success_at": "2026-11-02T01:15:37.979+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "successfactors",
+      "board_key": "careers.icbc.com",
+      "last_success_at": "2026-11-02T01:15:37.979+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "oracle",
+      "board_key": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
+      "last_success_at": "2026-11-02T01:21:16.858+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "html-ats",
+      "board_key": "careers.wtwco.com",
+      "last_success_at": "2026-11-02T01:19:10.913+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "html-ats",
+      "board_key": "careers.munichre.com",
+      "last_success_at": "2026-11-02T01:19:10.913+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "sap-unify",
+      "board_key": "careers.deloitte.ca",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "ukg",
+      "board_key": "recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "sap-unify",
+      "board_key": "jobs.bombardier.com",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "ukg",
+      "board_key": "recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "workday",
+      "board_key": "fsra/wd3/FSRA_Careers",
+      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_error": null
+    }
+  ],
+  "results": [
+    {
+      "id": "actuarial-solutions-inc",
+      "name": "Actuarial Solutions Inc.",
+      "status": "no_listing_identified",
+      "note": "Official site is readable; no identifiable current vacancy list was located in the audited pages.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://actuarialsolutionsinc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://actuarialsolutionsinc.com/2026/09/29/longer-careers-later-retirement-and-the-next-generation/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.npr.org/2026/08/07/nx-s1-5918646/forced-mandatory-retirement-baby-boomers-mid-career-workers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "greenhouse"
+          ]
+        },
+        {
+          "url": "https://actuarialsolutionsinc.com/tag/career-development/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://actuarialsolutionsinc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "axxima-inc",
+      "name": "Axxima Inc.",
+      "status": "no_listing_identified",
+      "note": "Official site is readable; no identifiable current vacancy list was located in the audited pages.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.axxima.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "sap-unify",
+          "board": "careers.deloitte.ca"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.deloitte.com/ca/en/careers/deloitte-life.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.deloitte.com/ca/en/careers/deloitte-life.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.deloitte.com/ca/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/alumni.html?icid=top_alumni",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.deloitte.com/ca/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "dion-strategic-consulting-group-inc",
+      "name": "Dion Strategic Consulting Group Inc.",
+      "status": "custom_adapter_needed",
+      "note": "Official careers page has a Current openings section; a complete machine-readable list and role-detail parser are not verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://dionstrategic.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://dionstrategic.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "eckler",
+      "name": "Eckler",
+      "status": "public_api_unavailable",
+      "note": "ADP official client identified; direct public API requests returned HTTP 404. A reliable listing/detail route remains unverified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.eckler.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.eckler.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.eckler.ca/fr/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.eckler.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.eckler.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guy-carpenter",
+      "name": "Guy Carpenter",
+      "status": "existing_shared_feed",
+      "note": "Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Guy Carpenter-only feed.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "mmc/wd1/MMC"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.guycarp.com/home.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.guycarp.com/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.guycarp.com/careers/our-culture.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.guycarp.com/careers/our-people.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.guycarp.com/home.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "jscp",
+      "name": "JSCP",
+      "status": "redirected_brand_needs_review",
+      "note": "Official JSCP URL redirects to Valani Global. Separate-employer coverage is not credited without an identifiable recruitment feed.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://valaniglobal.com/services/property-casualty/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://valaniglobal.com/nazir-valani-actuarial-career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://valaniglobal.com/nazir-valani-actuarial-career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "lussier",
+      "name": "Lussier",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "ukg",
+          "board": "recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://lussier.co/en/we-truly-live-it",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://lussier.co/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://lussier.co/fr/carrieres",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://recruiting.ultipro.ca/LUS5000LUSS/JobBoard/5d0e2256-f73a-4048-8d8a-ade8785a52f1/?q=&o=postedDateDesc",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://lussier.co/en/business/labour-and-employment-law",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "mercer",
+      "name": "Mercer",
+      "status": "existing_shared_feed",
+      "note": "Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Mercer-only feed.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "mmc/wd1/MMC"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.mercer.com/en-ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.mercer.com/en-ca/solutions/talent-and-rewards/job-architecture/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.mercer.com/en-ca/insights/talent-and-transformation/skill-based-talent-management/rebuilding-reward-and-career-frameworks-based-on-skills/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.marsh.com/global/en/people-and-investments",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "phenom"
+          ]
+        },
+        {
+          "url": "https://www.mercer.com/en-ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "mondelis",
+      "name": "Mondelis",
+      "status": "evergreen_program_only",
+      "note": "Official Waterloo Co-op Student page says students are hired every semester, but provides no current term, dated requisition or application deadline. Not imported as a confirmed current vacancy.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://mondelis.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://mondelis.com/actuary-careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://mondelis.com/actuary-careers/actuarial-consultant/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://mondelis.com/actuary-careers/pension-administration-specialist/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://mondelis.com/actuary-careers/waterloo-co-op-student/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "normandin-beaudry",
+      "name": "Normandin Beaudry",
+      "status": "access_failed",
+      "note": "Official entry returned HTTP 403 in this audit. Alternative permitted recruiting endpoint remains to be located.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.normandin-beaudry.ca/en/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "oliver-wyman",
+      "name": "Oliver Wyman",
+      "status": "existing_shared_feed",
+      "note": "Covered through the existing shared MMC group feed. Group postings retain the shared employer label; this is not a separate Oliver Wyman-only feed.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "mmc/wd1/MMC"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.oliverwyman.com/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.oliverwyman.com/index.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.marsh.com/global/en/oliver-wyman-search",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "myworkdayjobs",
+            "phenom"
+          ]
+        },
+        {
+          "url": "https://www.oliverwyman.com/index.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.oliverwyman.com/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "pbi-actuarial-consultants",
+      "name": "PBI Actuarial Consultants",
+      "status": "custom_adapter_needed",
+      "note": "Official Current Opportunities section is readable. A reliable job-detail parser remains to be implemented.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://pbiactuarial.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://pbiactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://pbiactuarial.ca/fr/carrieres/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://pbiactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://pbiactuarial.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "sai-actuarial-services",
+      "name": "SAI Actuarial Services",
+      "status": "custom_adapter_needed",
+      "note": "English and French career pages differ; French pages link individual roles. Complete bilingual listing/detail extraction remains unverified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://saiinc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://saiinc.ca/en/careers/career-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://saiinc.ca/en/careers/apply-a-job",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://saiinc.ca/en/careers/career-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://saiinc.ca/carrieres/offres-d-emploi",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "segal",
+      "name": "Segal",
+      "status": "custom_adapter_needed",
+      "note": "Official Taleo careersection identified; Taleo listing/detail adapter is not implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.segalco.ca/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo"
+          ]
+        },
+        {
+          "url": "https://www.segalco.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.segalco.ca/services/performance-rewards",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://segalco.taleo.net/careersection/segalextwqm1011/jobsearch.ftl",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo"
+          ]
+        },
+        {
+          "url": "https://www.segalco.ca/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tt-actuarial-inc",
+      "name": "TT Actuarial Inc.",
+      "status": "no_listing_identified",
+      "note": "Official site is readable; no identifiable current vacancy list was located in the audited pages.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://ttactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://ttactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://ttactuarial.ca/products-services/executive-pension-plans-for-non-connected-employees/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "valani-global",
+      "name": "Valani Global",
+      "status": "no_listing_identified",
+      "note": "Official site is readable; audited career-related links lead to editorial content rather than a vacancy list.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://valaniglobal.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://valaniglobal.com/nazir-valani-actuarial-career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://valaniglobal.com/nazir-valani-actuarial-career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "westcoast-actuaries",
+      "name": "Westcoast Actuaries",
+      "status": "custom_adapter_needed",
+      "note": "Official careers page embeds current position descriptions inline. A dedicated section parser is needed; do not use the entire careers page as one fake job.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.westcoast-actuaries.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.westcoast-actuaries.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.westcoast-actuaries.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.westcoast-actuaries.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wtw",
+      "name": "WTW",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "html-ats",
+          "board": "careers.wtwco.com"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.willistowerswatson.com/en-CA",
+          "http": 429,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "national-bank",
+      "name": "National Bank",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.nbc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://emplois.bnc.ca/en_CA/careers/banklife",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://emplois.bnc.ca/en_CA/careers/searchjobs",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://emplois.bnc.ca/en_CA/careers/studentsandintership",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.nbc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "air-canada",
+      "name": "Air Canada",
+      "status": "access_failed",
+      "note": "Original official entry returned HTTP 403. Recruiting portal is not yet verified; no claim that every official path is blocked.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home.html",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bce",
+      "name": "BCE",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.bce.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bce.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bombardier",
+      "name": "Bombardier",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "sap-unify",
+          "board": "jobs.bombardier.com"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://jobs.bombardier.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        },
+        {
+          "url": "https://jobs.bombardier.com/content/Veterans-and-military-careers-at-Bombardier/?locale=en_US",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        },
+        {
+          "url": "https://bombardier.com/en/careers/career-events",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://jobs.bombardier.com/content/Career-Events/?locale=en_US",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        },
+        {
+          "url": "https://jobs.bombardier.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moody-s",
+      "name": "Moody’s",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.ggy.com/Careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ggy.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.moodys.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        },
+        {
+          "url": "https://www.ggy.com/Careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.moodys.com/en/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autorit-des-march-s-financiers",
+      "name": "Autorité des marchés financiers",
+      "status": "access_failed",
+      "note": "Original official entry returned HTTP 403. Recruiting portal is not yet verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://lautorite.qc.ca/en/general-public",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canada-revenue-agency",
+      "name": "Canada Revenue Agency",
+      "status": "custom_adapter_needed",
+      "note": "Official CRA careers search identified. Student talent registration is distinct from a specific open vacancy and must not be imported as one.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/corporate/careers-cra.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/services/jobs.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/corporate/careers-cra/browse-job-types/definitions-job-seekers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/corporate/careers-cra.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "cnesst",
+      "name": "CNESST",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/work-schedule-and-termination-employment/work-schedule/standard-work-week",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/work-schedule-and-termination-employment/work-schedule/presence-work-breaks-and-weekly-rest-period",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/work-schedule-and-termination-employment/work-schedule/worker-training",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/work-schedule-and-termination-employment/work-schedule/right-refuse-work",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "fsra",
+      "name": "FSRA",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "fsra/wd3/FSRA_Careers"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.fsrao.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "icbc",
+      "name": "ICBC",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "successfactors",
+          "board": "careers.icbc.com"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.icbc.com/about-icbc/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.icbc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.icbc.com/about-icbc/careers/why-work-with-us/our-competitive-benefits",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.icbc.com/about-icbc/careers/why-work-with-us/a-collaborative-work-environment",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.icbc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "osfi",
+      "name": "OSFI",
+      "status": "custom_adapter_needed",
+      "note": "Official GC Jobs department-filtered search identified; requires public-sector listing/detail parsing. School-only co-op postings may not be public.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en/careers/explore-career-opportunities-osfi",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "retraite-qu-bec",
+      "name": "Retraite Québec",
+      "status": "access_failed",
+      "note": "Original official entry returned HTTP 403. HTTPS recruiting alternatives still need verification.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "http://www.retraitequebec.gouv.qc.ca/en/Pages/accueil.aspx",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "assumption",
+      "name": "Assumption",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.assumption.ca/en/individuals/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.assumption.ca/en/Home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.assomption.ca/fr/individus/a-propos-de-nous/carrieres",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.assumption.ca/en/individuals/about-us/careers/job-postings",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.assumption.ca/en/individuals/about-us/careers/job-postings",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "berkshire-hathaway-specialty-insurance",
+      "name": "Berkshire Hathaway Specialty Insurance",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.bhspecialty.com/career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bhspecialty.com/can/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bhspecialty.com/career-values/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bhspecialty.com/career-culture/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bhspecialty.com/career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "blue-cross",
+      "name": "Blue Cross",
+      "status": "partial_group_coverage",
+      "note": "Ontario Blue Cross and Medavie Blue Cross already have separate verified feeds. The directory umbrella includes other provincial organizations; it is not credited as fully integrated.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.bluecross.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bluecross.ca/fr/careers/",
+          "http": 500,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.careers.ab.bluecross.ca/?utm_source=bluecross.ca&utm_medium=referral&utm_campaign=content-handoff",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "co-operators",
+      "name": "Co-operators",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "ukg",
+          "board": "recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.cooperators.ca/en/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.cooperators.ca/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.cooperators.ca/en/about-us/careers/career-paths",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.cooperators.ca/en/about-us/careers/featured-offices",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.cooperators.ca/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "empire-life",
+      "name": "Empire Life",
+      "status": "public_api_unavailable",
+      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.empire.ca/about-us/career-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.empire.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.empire.ca/fr/about-us/career-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.empire.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1813b5f5-505e-4c90-9c6f-49f292293ac6&ccId=19000101_000001&lang=en_CA",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equitable-life-of-canada",
+      "name": "Equitable Life of Canada",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://equitable.ca/home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://equitable.ca/home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ivari",
+      "name": "ivari",
+      "status": "public_api_unavailable",
+      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://ivari.ca/about-ivari/about-us/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://ivari.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://ivari.ca/fr/a-propos-divari/notre-compagnie/carrieres/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d7ac3e-a852-4453-9167-99329c9e7ced&ccId=19000101_000001&lang=en_CA",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://ivari.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "munich-re",
+      "name": "Munich Re",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "html-ats",
+          "board": "careers.munichre.com"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.munichre.com/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.munichre.com/en/munichre",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.munichre.com/de/munichre",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.munichre.com/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.munichre.com/en/saved-jobs",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "northbridge",
+      "name": "Northbridge",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "northbridgefinancial/wd3/NBFC"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.northbridgeinsurance.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://careers.nbfc.com/ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "phenom"
+          ]
+        },
+        {
+          "url": "https://careers.nbfc.com/ca/en/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "phenom"
+          ]
+        },
+        {
+          "url": "https://careers.nbfc.com/ca/en/federated-insurance",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "phenom"
+          ]
+        },
+        {
+          "url": "https://www.northbridgeinsurance.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "optimum-group",
+      "name": "Optimum Group",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.optimumfinancier.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://carrieres.optimumfinancier.com/en/available-positions",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.optimumfinancier.com/en/culture",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://carrieres.optimumfinancier.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.optimumfinancier.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "pacific-life-re",
+      "name": "Pacific Life Re",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "pacificlife/wd1/PacificLifeReCareers"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.pacificlifere.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.pacificlifere.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "scor",
+      "name": "SCOR",
+      "status": "new_feed_verified",
+      "note": "Live public reads, real writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "oracle",
+          "board": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.scor.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud"
+          ]
+        },
+        {
+          "url": "https://www.scor.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud"
+          ]
+        },
+        {
+          "url": "https://www.scor.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud"
+          ]
+        },
+        {
+          "url": "https://www.scor.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud"
+          ]
+        },
+        {
+          "url": "https://www.scor.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telus-health",
+      "name": "TELUS Health",
+      "status": "existing_name_corrected",
+      "note": "TELUS Health uses the existing LifeWorks feed; no new board was added.",
+      "sources": [
+        {
+          "provider": "workday",
+          "board": "lifeworks/wd3/External"
+        }
+      ],
+      "pages": [
+        {
+          "url": "https://www.telus.com/en/health/employers",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.telus.com/en/health/employers",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "uv-insurance",
+      "name": "UV Insurance",
+      "status": "public_api_unavailable",
+      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.uvassurance.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.uvassurance.ca/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.uvassurance.ca/carrieres",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.uvassurance.ca/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.uvassurance.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ig-wealth-management",
+      "name": "IG Wealth Management",
+      "status": "custom_adapter_needed",
+      "note": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified.",
+      "sources": [],
+      "pages": [
+        {
+          "url": "https://www.ig.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ig.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ig.ca/fr/carrieres",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ig.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ig.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "company": "Deloitte",
+    "board": "careers.deloitte.ca",
+    "provider": "sap-unify",
+    "fetched": 390,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  },
+  {
+    "company": "Bombardier",
+    "board": "jobs.bombardier.com",
+    "provider": "sap-unify",
+    "fetched": 693,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  },
+  {
+    "company": "Lussier",
+    "board": "recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1",
+    "provider": "ukg",
+    "fetched": 29,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  },
+  {
+    "company": "Co-operators",
+    "board": "recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3",
+    "provider": "ukg",
+    "fetched": 76,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  },
+  {
+    "company": "FSRA",
+    "board": "fsra/wd3/FSRA_Careers",
+    "provider": "workday",
+    "fetched": 8,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  },
+  {
+    "company": "Pacific Life Re",
+    "board": "pacificlife/wd1/PacificLifeReCareers",
+    "provider": "workday",
+    "fetched": 6,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:16:38.980Z",
+    "error": null
+  }
+]

@@ -2,6 +2,9 @@ import ats from 'ats-jobs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {selectSources,ingestionDir} from './selection.mjs';
+import {fetchHtmlAts} from './html-ats.mjs';
+import {fetchSapUnify} from './sap-unify.mjs';
+import {fetchUkg} from './ukg.mjs';
 import {fetchOracle} from './oracle.mjs';
 import {fetchWorkday} from './workday.mjs';
 import {fetchSuccessFactors} from './successfactors.mjs';
@@ -15,7 +18,13 @@ const now=new Date().toISOString(),results=[];
 async function collect(company){
  try{
   let entries,fetched,closed=0;
-  if(company.provider==='oracle'){
+  if(company.provider==='html-ats'){
+   const result=await fetchHtmlAts(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='sap-unify'){
+   const result=await fetchSapUnify(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='ukg'){
+   const result=await fetchUkg(company);entries=result.entries;fetched=result.fetched;closed=result.closed;
+  }else if(company.provider==='oracle'){
    const result=await fetchOracle(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;
   }else if(company.provider==='workday'){
    const result=await fetchWorkday(company,now);entries=result.entries;fetched=result.fetched;closed=result.closed;

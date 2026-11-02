@@ -185,3 +185,40 @@ test('Oracle details retain genuine dates, Canadian location, safe site links an
  assert.throws(()=>oracleDetail(c,{Id:'456'},d,'2026-11-01T00:00:00Z'),/identity/);assert.equal(oracleDetail(c,{Id:'123'},{...d,ExternalPostedEndDate:'2026-10-01T00:00:00Z'},'2026-11-01T00:00:00Z'),null);
  const normalized=normalizeJob(c,e.raw,e.normalized,'2026-11-01T00:00:00Z');assert.ok(normalized);assert.equal(normalizeJob(c,e.raw,{...e.normalized,applyUrl:'https://evil.test/job/123'},'2026-11-01T00:00:00Z'),null);
 });
+
+import {collectUnifyPages} from '../scripts/ingestion/sap-unify.mjs';
+import {collectUkgPages,parseUkgDetail,ukgBoard} from '../scripts/ingestion/ukg.mjs';
+import {parseHtmlAtsList,parsePostingJson} from '../scripts/ingestion/html-ats.mjs';
+import {employerSources} from '../src/lib/employer-coverage.mjs';
+test('SAP Unify follows advertised index rows, deduplicates requisitions and rejects repeated pages',async()=>{
+ const row=id=>({response:{id,unifiedStandardTitle:'Actuarial Intern'}});const result=await collectUnifyPages(async p=>({totalJobs:3,jobSearchResult:p?[row('1')]:[row('1'),row('2')]}));assert.equal(result.length,2);
+ await assert.rejects(()=>collectUnifyPages(async()=>({totalJobs:5,jobSearchResult:[row('1')]})),/repeated/);
+});
+test('UKG validates pagination, board identity and parses data without executing scripts',async()=>{
+ const j={Id:'0aa94807-4af1-4b01-a165-7ee0f2ad2c1e',Title:'Actuarial Intern',Description:'x); malicious(); ({'};
+ assert.deepEqual(parseUkgDetail('new US.Opportunity.CandidateOpportunityDetail('+JSON.stringify(j)+');evil();'),j);
+ assert.throws(()=>parseUkgDetail('new US.Opportunity.CandidateOpportunityDetail({malicious:run()});'),/JSON/);
+ assert.throws(()=>ukgBoard('evil.test/COO5000COOP/'+j.Id),/Invalid/);
+ await assert.rejects(()=>collectUkgPages(async()=>({totalCount:2,opportunities:[j]})),/repeated/);
+});
+test('HTML ATS requires real list counts and same-host job URLs',()=>{
+ const html='<div class="table-counts">Displaying 1 - 1 of 1 in total</div><a id="link_job_title_1" href="/jobs/actuarial-intern">Actuarial Intern</a>';
+ assert.equal(parseHtmlAtsList(html,'https://careers.wtwco.com','wtw').jobs.length,1);
+ assert.throws(()=>parseHtmlAtsList(html.replace('/jobs/actuarial-intern','https://evil.test/jobs/a'),'https://careers.wtwco.com','wtw'),/Untrusted/);
+ assert.throws(()=>parseHtmlAtsList('<h1>Maintenance</h1>','https://careers.wtwco.com','wtw'),/count missing/);
+});
+test('Structured job details require location and preserve dates while excluding expired jobs',()=>{
+ const posting={"@type":"JobPosting",title:'Actuarial Intern',description:'<p>Actuarial science</p>',datePosted:'2026-11-01',jobLocation:{address:{addressLocality:'Toronto',addressCountry:'CA'}}};
+ const html=d=>'<script type="application/ld+json">'+JSON.stringify({'@graph':[d]})+'</script>';
+ const r=parsePostingJson(html(posting),'https://careers.wtwco.com/jobs/a','2026-11-01T00:00:00Z');assert.match(r.raw.location,/Canada/);assert.equal(r.raw.publishedAt,'2026-11-01');
+ assert.throws(()=>parsePostingJson(html({...posting,jobLocation:null}),'https://careers.wtwco.com/jobs/a','2026-11-01T00:00:00Z'),/location/);
+ assert.equal(parsePostingJson(html({...posting,validThrough:'2026-10-01'}),'https://careers.wtwco.com/jobs/a','2026-11-01T00:00:00Z'),null);
+});
+test('Employer shared-board mapping uses explicit identity and never fuzzy employer names',()=>{
+ const e={id:'mercer',name:'Mercer',aliases:[]},sources=[{name:'Marsh',provider:'workday',board:'mmc/wd1/MMC'}],links=[{employerId:'mercer',provider:'workday',board:'mmc/wd1/MMC'}];assert.equal(employerSources(e,sources).length,0);assert.equal(employerSources(e,sources,links).length,1);assert.equal(employerSources({...e,id:'other'},sources,links).length,0);
+});
+
+test('Oracle Canada finder is opt-in and preserves previous source requests',async()=>{
+ const {fetchOracle}=await import('../scripts/ingestion/oracle.mjs');const calls=[];const fetchData=async url=>{calls.push(url);return {items:[{TotalJobsCount:0,requisitionList:[]}]};};const base={board:'fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001'};
+ await fetchOracle(base,'2026-11-01',fetchData);assert.doesNotMatch(calls[0],/,location=/);await fetchOracle({...base,searchLocation:'Canada'},'2026-11-01',fetchData);assert.match(calls[1],/,location=Canada/);
+});

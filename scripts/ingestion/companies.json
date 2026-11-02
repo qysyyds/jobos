@@ -3535,5 +3535,129 @@
     "studentOnly": true,
     "internshipsOnly": true,
     "relevantOnly": true
+  },
+  {
+    "name": "Deloitte",
+    "website": "https://www.deloitte.com/ca/en.html",
+    "careerUrl": "https://careers.deloitte.ca/",
+    "provider": "sap-unify",
+    "board": "careers.deloitte.ca",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Bombardier",
+    "website": "https://bombardier.com/",
+    "careerUrl": "https://jobs.bombardier.com/",
+    "provider": "sap-unify",
+    "board": "jobs.bombardier.com",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Lussier",
+    "website": "https://lussier.co/",
+    "careerUrl": "https://recruiting.ultipro.ca/LUS5000LUSS/JobBoard/5d0e2256-f73a-4048-8d8a-ade8785a52f1/",
+    "provider": "ukg",
+    "board": "recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Co-operators",
+    "website": "https://www.cooperators.ca/",
+    "careerUrl": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/",
+    "provider": "ukg",
+    "board": "recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "FSRA",
+    "website": "https://www.fsrao.ca/",
+    "careerUrl": "https://fsra.wd3.myworkdayjobs.com/FSRA_Careers",
+    "provider": "workday",
+    "board": "fsra/wd3/FSRA_Careers",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Pacific Life Re",
+    "website": "https://www.pacificlifere.com/",
+    "careerUrl": "https://pacificlife.wd1.myworkdayjobs.com/PacificLifeReCareers",
+    "provider": "workday",
+    "board": "pacificlife/wd1/PacificLifeReCareers",
+    "scope": "actuarial-remaining-platforms",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Northbridge",
+    "website": "https://www.nbins.com/",
+    "careerUrl": "https://northbridgefinancial.wd3.myworkdayjobs.com/NBFC",
+    "provider": "workday",
+    "board": "northbridgefinancial/wd3/NBFC",
+    "scope": "actuarial-remaining-secondary",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "ICBC",
+    "website": "https://www.icbc.com/",
+    "careerUrl": "https://careers.icbc.com/",
+    "provider": "successfactors",
+    "board": "careers.icbc.com",
+    "scope": "actuarial-remaining-secondary",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "WTW",
+    "website": "https://www.wtwco.com/en-ca",
+    "careerUrl": "https://careers.wtwco.com/jobs/search",
+    "provider": "html-ats",
+    "board": "careers.wtwco.com",
+    "htmlMode": "wtw",
+    "scope": "actuarial-remaining-html",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Munich Re",
+    "website": "https://www.munichre.com/",
+    "careerUrl": "https://careers.munichre.com/en/munichre-search-results",
+    "provider": "html-ats",
+    "board": "careers.munichre.com",
+    "htmlMode": "radancy",
+    "scope": "actuarial-remaining-html",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "SCOR",
+    "website": "https://www.scor.com/en/",
+    "careerUrl": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+    "provider": "oracle",
+    "board": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
+    "searchLocation": "Canada",
+    "scope": "actuarial-remaining-scor",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]

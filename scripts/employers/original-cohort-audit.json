@@ -2,10 +2,10 @@
   "checkedAt": "2026-11-02T00:50:21.193Z",
   "note": "Entry point audit only; HTTP 200 does not establish a working ingestion feed.",
   "total": 288,
-  "configured": 82,
-  "accessibleNeedsVerification": 176,
+  "configured": 97,
+  "accessibleNeedsVerification": 164,
   "entryAccessFailed": 30,
-  "actuarialConfigured": 39,
+  "actuarialConfigured": 54,
   "results": [
     {
       "id": "actuarial-solutions-inc",
@@ -20,7 +20,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
     },
     {
       "id": "aon",
@@ -45,14 +46,17 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
     },
     {
       "id": "deloitte",
       "name": "Deloitte",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "sap-unify:careers.deloitte.ca"
+      ],
       "pages": [
         {
           "url": "https://www.deloitte.com/ca/en/careers/deloitte-life.html",
@@ -87,7 +91,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official careers page has a Current openings section; a complete machine-readable list and role-detail parser are not verified."
     },
     {
       "id": "eckler",
@@ -110,7 +115,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "ADP official client identified; direct public API requests returned HTTP 404. A reliable listing/detail route remains unverified."
     },
     {
       "id": "ellement",
@@ -159,8 +165,10 @@
       "id": "guy-carpenter",
       "name": "Guy Carpenter",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:mmc/wd1/MMC"
+      ],
       "pages": [
         {
           "url": "https://www.guycarp.com/home.html",
@@ -183,7 +191,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official JSCP URL redirects to Valani Global. Separate-employer coverage is not credited without an identifiable recruitment feed."
     },
     {
       "id": "kpmg",
@@ -212,8 +221,10 @@
       "id": "lussier",
       "name": "Lussier",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "ukg:recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1"
+      ],
       "pages": [
         {
           "url": "https://lussier.co/en/we-truly-live-it",
@@ -235,8 +246,10 @@
       "id": "mercer",
       "name": "Mercer",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:mmc/wd1/MMC"
+      ],
       "pages": [
         {
           "url": "https://www.mercer.com/en-ca/",
@@ -259,7 +272,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official Waterloo Co-op Student page says students are hired every semester, but provides no current term, dated requisition or application deadline. Not imported as a confirmed current vacancy."
     },
     {
       "id": "normandin-beaudry",
@@ -274,14 +288,17 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official entry returned HTTP 403 in this audit. Alternative permitted recruiting endpoint remains to be located."
     },
     {
       "id": "oliver-wyman",
       "name": "Oliver Wyman",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:mmc/wd1/MMC"
+      ],
       "pages": [
         {
           "url": "https://www.oliverwyman.com/careers.html",
@@ -316,7 +333,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official Current Opportunities section is readable. A reliable job-detail parser remains to be implemented."
     },
     {
       "id": "pwc",
@@ -361,7 +379,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "English and French career pages differ; French pages link individual roles. Complete bilingual listing/detail extraction remains unverified."
     },
     {
       "id": "segal",
@@ -384,7 +403,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official Taleo careersection identified; Taleo listing/detail adapter is not implemented or verified."
     },
     {
       "id": "tt-actuarial-inc",
@@ -399,7 +419,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
     },
     {
       "id": "valani-global",
@@ -414,7 +435,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official site is readable; audited career-related links lead to editorial content rather than a vacancy list."
     },
     {
       "id": "westcoast-actuaries",
@@ -435,14 +457,17 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official careers page embeds current position descriptions inline. A dedicated section parser is needed; do not use the entire careers page as one fake job."
     },
     {
       "id": "wtw",
       "name": "WTW",
       "actuarialEmployerEvidence": true,
-      "status": "entry-access-failed",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "html-ats:careers.wtwco.com"
+      ],
       "pages": [
         {
           "url": "https://www.willistowerswatson.com/en-CA",
@@ -485,7 +510,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "rbc",
@@ -530,7 +556,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Original official entry returned HTTP 403. Recruiting portal is not yet verified; no claim that every official path is blocked."
     },
     {
       "id": "bce",
@@ -545,14 +572,17 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "bombardier",
       "name": "Bombardier",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "sap-unify:jobs.bombardier.com"
+      ],
       "pages": [
         {
           "url": "https://jobs.bombardier.com/",
@@ -583,7 +613,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "autorit-des-march-s-financiers",
@@ -598,7 +629,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Original official entry returned HTTP 403. Recruiting portal is not yet verified."
     },
     {
       "id": "canada-revenue-agency",
@@ -619,7 +651,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official CRA careers search identified. Student talent registration is distinct from a specific open vacancy and must not be imported as one."
     },
     {
       "id": "cmhc",
@@ -644,7 +677,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "export-development-canada",
@@ -660,8 +694,10 @@
       "id": "fsra",
       "name": "FSRA",
       "actuarialEmployerEvidence": true,
-      "status": "entry-access-failed",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:fsra/wd3/FSRA_Careers"
+      ],
       "pages": [
         {
           "url": "https://www.fsrao.ca/",
@@ -675,8 +711,10 @@
       "id": "icbc",
       "name": "ICBC",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "successfactors:careers.icbc.com"
+      ],
       "pages": [
         {
           "url": "https://www.icbc.com/about-icbc/careers",
@@ -711,7 +749,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official GC Jobs department-filtered search identified; requires public-sector listing/detail parsing. School-only co-op postings may not be public."
     },
     {
       "id": "retraite-qu-bec",
@@ -726,7 +765,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Original official entry returned HTTP 403. HTTPS recruiting alternatives still need verification."
     },
     {
       "id": "wcb-alberta",
@@ -792,7 +832,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "aviva-canada",
@@ -833,7 +874,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "blue-cross",
@@ -854,7 +896,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Ontario Blue Cross and Medavie Blue Cross already have separate verified feeds. The directory umbrella includes other provincial organizations; it is not credited as fully integrated."
     },
     {
       "id": "canada-life",
@@ -896,8 +939,10 @@
       "id": "co-operators",
       "name": "Co-operators",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "ukg:recruiting.ultipro.com/COO5000COOP/163383cc-cbae-4201-956e-c5e437bbfeb3"
+      ],
       "pages": [
         {
           "url": "https://www.cooperators.ca/en/about-us/careers",
@@ -957,7 +1002,8 @@
             "adp.com"
           ]
         }
-      ]
+      ],
+      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
     },
     {
       "id": "equitable-life-of-canada",
@@ -972,7 +1018,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "foresters-financial",
@@ -1035,7 +1082,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
     },
     {
       "id": "manulife",
@@ -1051,8 +1099,10 @@
       "id": "munich-re",
       "name": "Munich Re",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "html-ats:careers.munichre.com"
+      ],
       "pages": [
         {
           "url": "https://www.munichre.com/en.html",
@@ -1066,8 +1116,10 @@
       "id": "northbridge",
       "name": "Northbridge",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:northbridgefinancial/wd3/NBFC"
+      ],
       "pages": [
         {
           "url": "https://www.northbridgeinsurance.ca/",
@@ -1090,14 +1142,17 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "pacific-life-re",
       "name": "Pacific Life Re",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:pacificlife/wd1/PacificLifeReCareers"
+      ],
       "pages": [
         {
           "url": "https://www.pacificlifere.com/",
@@ -1131,8 +1186,10 @@
       "id": "scor",
       "name": "SCOR",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001"
+      ],
       "pages": [
         {
           "url": "https://www.scor.com/en/careers",
@@ -1150,8 +1207,7 @@
             "oraclecloud.com"
           ]
         }
-      ],
-      "integrationBlocker": "Oracle advertises 194 results but returns only 193 unique records; completeness unverified. Excluded from configured registry."
+      ]
     },
     {
       "id": "sun-life",
@@ -1178,8 +1234,10 @@
       "id": "telus-health",
       "name": "TELUS Health",
       "actuarialEmployerEvidence": true,
-      "status": "entry-access-failed",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:lifeworks/wd3/External"
+      ],
       "pages": [
         {
           "url": "https://www.telus.com/en/health/employers",
@@ -1220,7 +1278,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
     },
     {
       "id": "wawanesa-insurance",
@@ -1281,7 +1340,8 @@
           "error": null,
           "platforms": []
         }
-      ]
+      ],
+      "integrationBlocker": "Official custom recruitment surface identified; a complete listing/detail adapter is not yet implemented or verified."
     },
     {
       "id": "omers",
