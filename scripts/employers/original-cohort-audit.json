@@ -2,10 +2,10 @@
   "checkedAt": "2026-11-02T00:50:21.193Z",
   "note": "Entry point audit only; HTTP 200 does not establish a working ingestion feed.",
   "total": 288,
-  "configured": 78,
-  "accessibleNeedsVerification": 180,
+  "configured": 82,
+  "accessibleNeedsVerification": 176,
   "entryAccessFailed": 30,
-  "actuarialConfigured": 35,
+  "actuarialConfigured": 39,
   "results": [
     {
       "id": "actuarial-solutions-inc",
@@ -742,8 +742,10 @@
       "id": "wsib",
       "name": "WSIB",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "oracle:wsib-iaepup.fa.ocs.oraclecloud.com/CX_1001"
+      ],
       "pages": [
         {
           "url": "https://www.wsib.ca/en/careers",
@@ -858,8 +860,10 @@
       "id": "canada-life",
       "name": "Canada Life",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "successfactors:jobs.canadalife.com"
+      ],
       "pages": [
         {
           "url": "https://www.canadalife.com/",
@@ -873,8 +877,10 @@
       "id": "chubb",
       "name": "Chubb",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001"
+      ],
       "pages": [
         {
           "url": "https://www.chubb.com/ca-en/",
@@ -915,8 +921,10 @@
       "id": "definity",
       "name": "Definity",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "oracle:hdks.fa.ca2.oraclecloud.com/CX_1"
+      ],
       "pages": [
         {
           "url": "https://www.economical.com/en/home",
@@ -1142,7 +1150,8 @@
             "oraclecloud.com"
           ]
         }
-      ]
+      ],
+      "integrationBlocker": "Oracle advertises 194 results but returns only 193 unique records; completeness unverified. Excluded from configured registry."
     },
     {
       "id": "sun-life",

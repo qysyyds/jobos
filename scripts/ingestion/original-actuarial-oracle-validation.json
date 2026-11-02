@@ -1,0 +1,87 @@
+{
+  "sources": [
+    {
+      "company": "Chubb",
+      "board": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
+      "provider": "oracle",
+      "fetched": 749,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "error": null
+    },
+    {
+      "company": "WSIB",
+      "board": "wsib-iaepup.fa.ocs.oraclecloud.com/CX_1001",
+      "provider": "oracle",
+      "fetched": 8,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "error": null
+    },
+    {
+      "company": "Definity",
+      "board": "hdks.fa.ca2.oraclecloud.com/CX_1",
+      "provider": "oracle",
+      "fetched": 57,
+      "closed": 0,
+      "accepted": 4,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "error": null
+    },
+    {
+      "company": "Canada Life",
+      "board": "jobs.canadalife.com",
+      "provider": "successfactors",
+      "fetched": 84,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "error": null
+    }
+  ],
+  "verification": {
+    "verifiedSourceCount": 4,
+    "sourceCheckpointsVerified": true,
+    "beforeSources": 242,
+    "afterSources": 242,
+    "reusedFirstPayload": false,
+    "verifiedAt": "2026-11-02T01:02:49.595Z",
+    "beforeJobs": 182,
+    "afterJobs": 182,
+    "newJobs": 0,
+    "existingIdsAndFirstIngestedPreserved": true,
+    "identicalReplayStable": true,
+    "personalRecordCountsUnchanged": true,
+    "uniqueFingerprints": true
+  },
+  "existingRegistryPreserved": true,
+  "catalogJobs": [
+    {
+      "id": "27c67a03-9f44-45c2-80f1-b95c19175df7",
+      "title": "Actuarial Analyst - Summer 2027 Co-op/Intern",
+      "ingested_at": "2026-11-02T01:01:18.379+00:00",
+      "apply_url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9445"
+    },
+    {
+      "id": "50030ccc-4757-4745-86b9-5843bc2e49ae",
+      "title": "Direct Channel Operations - Winter 2027 Co-op/Intern",
+      "ingested_at": "2026-11-02T01:01:18.379+00:00",
+      "apply_url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9470"
+    },
+    {
+      "id": "bfd1d7d3-f5dd-4fb6-87de-d50da694452a",
+      "title": "Corporate Underwriting – Winter 2027 Co-op/Intern",
+      "ingested_at": "2026-11-02T01:01:18.379+00:00",
+      "apply_url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9425"
+    },
+    {
+      "id": "d8ed7432-d8b3-4147-877f-71689664911a",
+      "title": "Actuarial Analyst - Winter 2027 Co-op/Intern",
+      "ingested_at": "2026-11-02T01:01:18.379+00:00",
+      "apply_url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8861"
+    }
+  ],
+  "note": "Four Definity jobs were first inserted by the earlier partial attempt; the final four-source fresh fetch and identical replay verified all four. SCOR is excluded from registry due advertised 194 jobs but only 193 unique returned, and retains its failed audit checkpoint."
+}

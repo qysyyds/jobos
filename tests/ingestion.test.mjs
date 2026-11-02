@@ -170,3 +170,18 @@ test('SAP brand-prefixed paths stay on the verified employer host',()=>{
  assert.equal(parseSuccessFactorsList(html,'https://jobs.scotiabank.com/search/').jobs[0].id,'123');
  assert.throws(()=>parseSuccessFactorsList(html.replace('/Tangerine/job/Toronto/123/','https://evil.test/Tangerine/job/Toronto/123/'),'https://jobs.scotiabank.com/search/'),/Untrusted/);
 });
+
+import {oracleBoard,collectOraclePages,oracleDetail} from '../scripts/ingestion/oracle.mjs';
+test('Oracle pagination follows actual server page sizes and rejects incomplete/repeated results',async()=>{
+ const rows=Array.from({length:5},(_,i)=>({Id:String(i+1),Title:'Actuarial Intern'}));const offsets=[];
+ const jobs=await collectOraclePages(async offset=>{offsets.push(offset);return {items:[{TotalJobsCount:5,requisitionList:rows.slice(offset,offset+2)}]};});assert.equal(jobs.length,5);assert.deepEqual(offsets,[0,2,4]);
+ await assert.rejects(()=>collectOraclePages(async()=>({items:[{TotalJobsCount:5,requisitionList:rows.slice(0,2)}]})),/repeated/);
+ await assert.rejects(()=>collectOraclePages(async offset=>({items:[{TotalJobsCount:5,requisitionList:offset?[]:rows.slice(0,2)}]})),/incomplete/);
+});
+test('Oracle details retain genuine dates, Canadian location, safe site links and reject mismatched IDs',()=>{
+ const c={name:'Definity',provider:'oracle',board:'hdks.fa.ca2.oraclecloud.com/CX_1'};const d={Id:'123',Title:'Actuarial Intern',ExternalDescriptionStr:'<p>Pricing models</p>',PrimaryLocation:'Toronto',PrimaryLocationCountry:'CA',ExternalPostedStartDate:'2026-10-30T12:00:00Z'};
+ assert.equal(oracleBoard(c.board).site,'CX_1');assert.throws(()=>oracleBoard('evil.test/CX_1'),/Invalid/);
+ const e=oracleDetail(c,{Id:'123'},d,'2026-11-01T00:00:00Z');assert.match(e.raw.location,/Canada/);assert.equal(e.raw.publishedAt,d.ExternalPostedStartDate);assert.equal(e.normalized.jobUrl,'https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/123');assert.doesNotMatch(e.normalized.description,/<p>/);
+ assert.throws(()=>oracleDetail(c,{Id:'456'},d,'2026-11-01T00:00:00Z'),/identity/);assert.equal(oracleDetail(c,{Id:'123'},{...d,ExternalPostedEndDate:'2026-10-01T00:00:00Z'},'2026-11-01T00:00:00Z'),null);
+ const normalized=normalizeJob(c,e.raw,e.normalized,'2026-11-01T00:00:00Z');assert.ok(normalized);assert.equal(normalizeJob(c,e.raw,{...e.normalized,applyUrl:'https://evil.test/job/123'},'2026-11-01T00:00:00Z'),null);
+});

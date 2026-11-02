@@ -8282,7 +8282,7 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.wsib.ca/en/careers",
+    "careerUrl": "https://wsib-iaepup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
     "id": "wsib",
     "linkCheck": {
       "status": "reachable",
@@ -8294,8 +8294,8 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:03.554Z",
-      "resolvedUrl": "https://www.wsib.ca/en/careers"
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "resolvedUrl": "https://wsib-iaepup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"
     }
   },
   {
@@ -9129,13 +9129,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://jobs.canadalife.com/",
     "id": "canada-life",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:22:56.759Z",
       "resolvedUrl": "https://www.canadalife.com/"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "resolvedUrl": "https://jobs.canadalife.com/"
     }
   },
   {
@@ -9150,13 +9156,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
     "id": "chubb",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:22:56.716Z",
       "resolvedUrl": "https://www.chubb.com/ca-en/"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "resolvedUrl": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001"
     }
   },
   {
@@ -9226,13 +9238,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
     "id": "definity",
     "linkCheck": {
       "status": "reachable",
       "http": 200,
       "checkedAt": "2026-10-31T00:22:56.725Z",
       "resolvedUrl": "https://www.economical.com/en/home"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:02:25.920Z",
+      "resolvedUrl": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
     }
   },
   {

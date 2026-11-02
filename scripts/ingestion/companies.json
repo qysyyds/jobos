@@ -3491,5 +3491,49 @@
     "studentOnly": true,
     "internshipsOnly": true,
     "relevantOnly": true
+  },
+  {
+    "name": "Chubb",
+    "website": "https://www.chubb.com/ca-en/",
+    "careerUrl": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+    "provider": "oracle",
+    "board": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
+    "scope": "original-actuarial-oracle",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "WSIB",
+    "website": "https://www.wsib.ca/en",
+    "careerUrl": "https://wsib-iaepup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+    "provider": "oracle",
+    "board": "wsib-iaepup.fa.ocs.oraclecloud.com/CX_1001",
+    "scope": "original-actuarial-oracle",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Definity",
+    "website": "https://www.definityfinancial.com/",
+    "careerUrl": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+    "provider": "oracle",
+    "board": "hdks.fa.ca2.oraclecloud.com/CX_1",
+    "scope": "original-actuarial-oracle",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Canada Life",
+    "website": "https://www.canadalife.com/",
+    "careerUrl": "https://jobs.canadalife.com/",
+    "provider": "successfactors",
+    "board": "jobs.canadalife.com",
+    "scope": "original-actuarial-oracle",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]
