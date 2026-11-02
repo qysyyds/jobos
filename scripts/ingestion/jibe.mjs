@@ -17,7 +17,7 @@ export async function collectJibePages(fetchPage){
 }
 export function jibeIsPublic(j){return !(j.meta_data?.icims?.jps_is_public===false||j.searchable===false||j.applyable===false||(j.internal===true&&j.meta_data?.icims?.jps_is_public!==true));}
 export async function fetchJibe(company){
- if(!/^jobs\.[a-z0-9.-]+$/.test(company.board))throw new Error('Invalid iCIMS/Jibe board host');
+ if(!/^(?:jobs|careers)\.[a-z0-9.-]+$/.test(company.board))throw new Error('Invalid iCIMS/Jibe board host');
  const root=`https://${company.board}`;
  const list=await collectJibePages(async page=>{const r=await fetch(`${root}/api/jobs?page=${page}&limit=100&country=Canada`,{headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error(`iCIMS/Jibe HTTP ${r.status}`);return r.json();});
  const entries=[];let closed=0;

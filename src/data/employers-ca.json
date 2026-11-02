@@ -179,7 +179,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.ey.com/en_ca/careers",
+    "careerUrl": "https://careers.ey.com/ey/search/?optionsFacetsDD_country=CA",
     "id": "ey",
     "linkCheck": {
       "status": "reachable",
@@ -191,8 +191,8 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:43.183Z",
-      "resolvedUrl": "https://www.ey.com/en_ca/careers"
+      "checkedAt": "2026-11-02T00:51:39.625Z",
+      "resolvedUrl": "https://careers.ey.com/ey/search/?optionsFacetsDD_country=CA"
     }
   },
   {
@@ -290,7 +290,7 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://kpmg.com/ca/en/careers.html",
+    "careerUrl": "https://careers.kpmg.ca/students/jobs",
     "id": "kpmg",
     "linkCheck": {
       "status": "reachable",
@@ -302,8 +302,8 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:43.297Z",
-      "resolvedUrl": "https://kpmg.com/ca/en/careers.html"
+      "checkedAt": "2026-11-02T00:51:39.626Z",
+      "resolvedUrl": "https://careers.kpmg.ca/students/jobs"
     }
   },
   {
@@ -1427,7 +1427,7 @@
     "roles": "Credit risk; model validation; fraud analytics; forecasting; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.scotiabank.com/careers/en/careers.html",
+    "careerUrl": "https://jobs.scotiabank.com/",
     "id": "scotiabank",
     "linkCheck": {
       "status": "reachable",
@@ -1439,8 +1439,8 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:47.318Z",
-      "resolvedUrl": "https://www.scotiabank.com/careers/en/careers.html"
+      "checkedAt": "2026-11-02T00:51:39.627Z",
+      "resolvedUrl": "https://jobs.scotiabank.com/"
     }
   },
   {

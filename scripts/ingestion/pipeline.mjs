@@ -20,7 +20,7 @@ export function normalizeJob(company,raw,job,now){
  let trusted=false;
  if(company.provider==='workday'){const [tenant,pod,site]=company.board.split('/');trusted=url.hostname===`${tenant}.${pod}.myworkdayjobs.com`&&url.pathname.startsWith(`/${site}/job/`);}
  else if(company.provider==='greenhouse'){trusted=['job-boards.greenhouse.io','boards.greenhouse.io'].includes(url.hostname)&&url.pathname.startsWith(`/${company.board}/jobs/`);}
- else if(company.provider==='successfactors'){trusted=url.hostname===company.board&&url.pathname.startsWith('/job/');}
+ else if(company.provider==='successfactors'){trusted=url.hostname===company.board&&/^\/(?:[a-zA-Z0-9_-]+\/)?job\//.test(url.pathname);}
  else if(company.provider==='jibe'){trusted=url.hostname===company.board&&url.pathname.startsWith('/jobs/');}
  else if(company.provider==='smartrecruiters'){trusted=url.hostname==='jobs.smartrecruiters.com'&&url.pathname.toLowerCase().startsWith(`/${company.board.toLowerCase()}/`);}
  else if(company.provider==='workable'){trusted=(url.hostname==='apply.workable.com'&&url.pathname.startsWith(`/${company.board}/`))||url.hostname===`${company.board}.workable.com`;}

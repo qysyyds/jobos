@@ -11,7 +11,7 @@ export function parseSuccessFactorsList(html,url){
  const total=Number(match[1].replaceAll(',','')),jobs=new Map();
  for(const a of elements(table,n=>n.name==='a'&&(n.attribs.class||'').split(/\s+/).includes('jobTitle-link'))){
   const u=new URL(a.attribs.href,base);const id=/\/(\d+)\/?$/.exec(u.pathname)?.[1];
-  if(u.protocol!=='https:'||u.origin!==base.origin||!u.pathname.startsWith('/job/')||!id)throw new Error('Untrusted SuccessFactors job link');
+  if(u.protocol!=='https:'||u.origin!==base.origin||!/^\/(?:[a-zA-Z0-9_-]+\/)?job\//.test(u.pathname)||!id)throw new Error('Untrusted SuccessFactors job link');
   jobs.set(id,{id,title:text(a),url:u.href});
  }
  const offset=Number(base.searchParams.get('startrow')||0);
@@ -34,7 +34,7 @@ export function parseSuccessFactorsDetail(html,list){
 async function get(url){const r=await fetch(url,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error(`SuccessFactors HTTP ${r.status}`);return r.text();}
 export async function fetchSuccessFactors(company){
  if(!/^[a-z0-9.-]+$/.test(company.board))throw new Error('Invalid SuccessFactors host');
- const origin=`https://${company.board}`;let url=`${origin}/search/?q=&startrow=0`,expected=null;const seenPages=new Set(),jobs=new Map();
+ const origin=`https://${company.board}`;const search=new URL(company.searchPath||'/search/?q=&startrow=0',origin);if(search.origin!==origin||!/^\/(?:[a-zA-Z0-9_-]+\/)?search\/$/.test(search.pathname))throw new Error('Untrusted SuccessFactors search path');let url=search.href,expected=null;const seenPages=new Set(),jobs=new Map();
  for(let page=0;url;page++){
   if(page>=100||seenPages.has(url))throw new Error('SuccessFactors repeated page or pagination cap');seenPages.add(url);
   const d=parseSuccessFactorsList(await get(url),url);if(expected===null)expected=d.total;

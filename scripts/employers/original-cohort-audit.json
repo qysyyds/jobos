@@ -1,0 +1,4607 @@
+{
+  "checkedAt": "2026-11-02T00:50:21.193Z",
+  "note": "Entry point audit only; HTTP 200 does not establish a working ingestion feed.",
+  "total": 288,
+  "configured": 78,
+  "accessibleNeedsVerification": 180,
+  "entryAccessFailed": 30,
+  "actuarialConfigured": 35,
+  "results": [
+    {
+      "id": "actuarial-solutions-inc",
+      "name": "Actuarial Solutions Inc.",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://actuarialsolutionsinc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "aon",
+      "name": "Aon",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "jibe:jobs.aon.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "axxima-inc",
+      "name": "Axxima Inc.",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.axxima.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.deloitte.com/ca/en/careers/deloitte-life.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.deloitte.com/ca/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "dion-strategic-consulting-group-inc",
+      "name": "Dion Strategic Consulting Group Inc.",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://dionstrategic.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://dionstrategic.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "eckler",
+      "name": "Eckler",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.eckler.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.eckler.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ellement",
+      "name": "Ellement",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workable:ellement"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ey",
+      "name": "EY",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:careers.ey.com"
+      ],
+      "pages": [
+        {
+          "url": "https://www.ey.com/en_ca/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ey.com/en_ca",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "gallagher",
+      "name": "Gallagher",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "jibe:jobs.ajg.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "guy-carpenter",
+      "name": "Guy Carpenter",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.guycarp.com/home.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "jscp",
+      "name": "JSCP",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://valaniglobal.com/services/property-casualty/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "kpmg",
+      "name": "KPMG",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "jibe:careers.kpmg.ca"
+      ],
+      "pages": [
+        {
+          "url": "https://kpmg.com/ca/en/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://kpmg.com/ca/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "lussier",
+      "name": "Lussier",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://lussier.co/en/we-truly-live-it",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://lussier.co/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "mercer",
+      "name": "Mercer",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.mercer.com/en-ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "mondelis",
+      "name": "Mondelis",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://mondelis.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "normandin-beaudry",
+      "name": "Normandin Beaudry",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.normandin-beaudry.ca/en/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "oliver-wyman",
+      "name": "Oliver Wyman",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.oliverwyman.com/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.oliverwyman.com/index.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "pbi-actuarial-consultants",
+      "name": "PBI Actuarial Consultants",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://pbiactuarial.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://pbiactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "pwc",
+      "name": "PwC",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:pwc/wd3/Global_Campus_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "robertson-eadie-associates",
+      "name": "Robertson, Eadie & Associates",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:peoplecorporation/wd10/People_Corporation"
+      ],
+      "pages": []
+    },
+    {
+      "id": "rsm-canada",
+      "name": "RSM Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:rsm/wd1/RSMCareers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "sai-actuarial-services",
+      "name": "SAI Actuarial Services",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://saiinc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "segal",
+      "name": "Segal",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.segalco.ca/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo.net"
+          ]
+        },
+        {
+          "url": "https://www.segalco.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "tt-actuarial-inc",
+      "name": "TT Actuarial Inc.",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://ttactuarial.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "valani-global",
+      "name": "Valani Global",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://valaniglobal.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "westcoast-actuaries",
+      "name": "Westcoast Actuaries",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.westcoast-actuaries.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.westcoast-actuaries.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wtw",
+      "name": "WTW",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.willistowerswatson.com/en-CA",
+          "http": 429,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bmo",
+      "name": "BMO",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:bmo/wd3/Campus"
+      ],
+      "pages": []
+    },
+    {
+      "id": "desjardins",
+      "name": "Desjardins",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:desjardins/wd10/Desjardins"
+      ],
+      "pages": []
+    },
+    {
+      "id": "national-bank",
+      "name": "National Bank",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.nbc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "rbc",
+      "name": "RBC",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:rbc/wd3/RBCEARLYTALENT1"
+      ],
+      "pages": []
+    },
+    {
+      "id": "scotiabank",
+      "name": "Scotiabank",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:jobs.scotiabank.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "td",
+      "name": "TD",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:td/wd3/TD_Bank_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "air-canada",
+      "name": "Air Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home.html",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bce",
+      "name": "BCE",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bce.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bombardier",
+      "name": "Bombardier",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs.bombardier.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moody-s",
+      "name": "Moody’s",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ggy.com/Careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ggy.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "autorit-des-march-s-financiers",
+      "name": "Autorité des marchés financiers",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://lautorite.qc.ca/en/general-public",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canada-revenue-agency",
+      "name": "Canada Revenue Agency",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/revenue-agency/corporate/careers-cra.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/revenue-agency.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "cmhc",
+      "name": "CMHC",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:careers.cmhc-schl.gc.ca"
+      ],
+      "pages": []
+    },
+    {
+      "id": "cnesst",
+      "name": "CNESST",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cnesst.gouv.qc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "export-development-canada",
+      "name": "Export Development Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workable:export-development-canada"
+      ],
+      "pages": []
+    },
+    {
+      "id": "fsra",
+      "name": "FSRA",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.fsrao.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "icbc",
+      "name": "ICBC",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.icbc.com/about-icbc/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.icbc.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "osfi",
+      "name": "OSFI",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osfi-bsif.gc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "retraite-qu-bec",
+      "name": "Retraite Québec",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "http://www.retraitequebec.gouv.qc.ca/en/Pages/accueil.aspx",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wcb-alberta",
+      "name": "WCB-Alberta",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:wcbalberta/wd10/wcbalbertacareers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "wsib",
+      "name": "WSIB",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.wsib.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        },
+        {
+          "url": "https://www.wsib.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "allstate",
+      "name": "Allstate",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:allstate/wd5/allstate_careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "assumption",
+      "name": "Assumption",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.assumption.ca/en/individuals/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.assumption.ca/en/Home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "aviva-canada",
+      "name": "Aviva Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:aviva/wd1/External"
+      ],
+      "pages": []
+    },
+    {
+      "id": "beneva",
+      "name": "Beneva",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:beneva/wd10/BenevaSite_carriere"
+      ],
+      "pages": []
+    },
+    {
+      "id": "berkshire-hathaway-specialty-insurance",
+      "name": "Berkshire Hathaway Specialty Insurance",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bhspecialty.com/career/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bhspecialty.com/can/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "blue-cross",
+      "name": "Blue Cross",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bluecross.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canada-life",
+      "name": "Canada Life",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canadalife.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "chubb",
+      "name": "Chubb",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.chubb.com/ca-en/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "co-operators",
+      "name": "Co-operators",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cooperators.ca/en/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.cooperators.ca/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definity",
+      "name": "Definity",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.economical.com/en/home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "empire-life",
+      "name": "Empire Life",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.empire.ca/about-us/career-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.empire.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equitable-life-of-canada",
+      "name": "Equitable Life of Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://equitable.ca/home",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "foresters-financial",
+      "name": "Foresters Financial",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:foresters/wd3/ForestersFinancialCareers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "gore-mutual",
+      "name": "Gore Mutual",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "greenhouse:goremutualinsurance"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ia-financial-group",
+      "name": "iA Financial Group",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:ia/wd3/Professional"
+      ],
+      "pages": []
+    },
+    {
+      "id": "intact",
+      "name": "Intact",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:intactfc/wd3/intactfc"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ivari",
+      "name": "ivari",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://ivari.ca/about-ivari/about-us/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://ivari.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "manulife",
+      "name": "Manulife",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:manulife/wd3/MFCJH_Jobs"
+      ],
+      "pages": []
+    },
+    {
+      "id": "munich-re",
+      "name": "Munich Re",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.munichre.com/en.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "northbridge",
+      "name": "Northbridge",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.northbridgeinsurance.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "optimum-group",
+      "name": "Optimum Group",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.optimumfinancier.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "pacific-life-re",
+      "name": "Pacific Life Re",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.pacificlifere.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "partnerre",
+      "name": "PartnerRe",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:careers.partnerre.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "rga",
+      "name": "RGA",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:rgare/wd1/Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "scor",
+      "name": "SCOR",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.scor.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        },
+        {
+          "url": "https://www.scor.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sun-life",
+      "name": "Sun Life",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:sunlife/wd3/Experienced-Jobs",
+        "workday:sunlife/wd3/Campus"
+      ],
+      "pages": []
+    },
+    {
+      "id": "swiss-re",
+      "name": "Swiss Re",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:careers.swissre.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "telus-health",
+      "name": "TELUS Health",
+      "actuarialEmployerEvidence": true,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.telus.com/en/health/employers",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "travelers-canada",
+      "name": "Travelers Canada",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:travelers/wd5/External"
+      ],
+      "pages": []
+    },
+    {
+      "id": "uv-insurance",
+      "name": "UV Insurance",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.uvassurance.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        },
+        {
+          "url": "https://www.uvassurance.ca/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wawanesa-insurance",
+      "name": "Wawanesa Insurance",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:jobs.wawanesa.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "zurich",
+      "name": "Zurich",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "successfactors:www.careers.zurich.com"
+      ],
+      "pages": []
+    },
+    {
+      "id": "cdpq",
+      "name": "CDPQ",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:cdpq/wd10/CDPQ"
+      ],
+      "pages": []
+    },
+    {
+      "id": "hoopp",
+      "name": "HOOPP",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:hoopp/wd10/HOOPP"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ig-wealth-management",
+      "name": "IG Wealth Management",
+      "actuarialEmployerEvidence": true,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ig.ca/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ig.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "omers",
+      "name": "OMERS",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:omers/wd3/OMERS_External"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ontario-teachers-pension-plan",
+      "name": "Ontario Teachers’ Pension Plan",
+      "actuarialEmployerEvidence": true,
+      "status": "configured",
+      "boards": [
+        "workday:otppb/wd3/OntarioTeachers_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "accenture-canada",
+      "name": "Accenture Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:accenture/wd103/AccentureCareers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "bdo-canada",
+      "name": "BDO Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bdo.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "capco-canada",
+      "name": "Capco Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.capco.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "cgi-canada",
+      "name": "CGI Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cgi.com/canada/en-ca/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cgi.com/canada/en-ca",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "grant-thornton-canada-doane-grant-thornton",
+      "name": "Grant Thornton Canada / Doane Grant Thornton",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.doanegrantthornton.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo.net"
+          ]
+        },
+        {
+          "url": "https://www.doanegrantthornton.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "hub-international",
+      "name": "HUB International",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hubinternational.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "marsh",
+      "name": "Marsh",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://careers.marsh.com/global/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "phenompeople"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milliman",
+      "name": "Milliman",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.milliman.com/en/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mnp",
+      "name": "MNP",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.mnp.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "nfp-canada",
+      "name": "NFP Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://nfpcanadaenglish-careers-aon.icims.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.nfp.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alterna-savings",
+      "name": "Alterna Savings",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.alterna.ca/en/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.alterna.ca/en/personal",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "atb-financial",
+      "name": "ATB Financial",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.atb.com/company/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "borrowell",
+      "name": "Borrowell",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workable:borrowell"
+      ],
+      "pages": []
+    },
+    {
+      "id": "central-1",
+      "name": "Central 1",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:central1resources/wd10/Central1"
+      ],
+      "pages": []
+    },
+    {
+      "id": "cibc",
+      "name": "CIBC",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:cibc/wd3/campus"
+      ],
+      "pages": []
+    },
+    {
+      "id": "coast-capital",
+      "name": "Coast Capital",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.coastcapitalsavings.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "conexus-credit-union",
+      "name": "Conexus Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.conexus.ca/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.conexus.ca/personal",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duca",
+      "name": "DUCA",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.duca.com/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.duca.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "eq-bank-equitable-bank",
+      "name": "EQ Bank / Equitable Bank",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.eqbank.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "fairstone-bank",
+      "name": "Fairstone Bank",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.fairstonebank.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "first-national-financial",
+      "name": "First National Financial",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.firstnational.ca/about/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.firstnational.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "firstontario-credit-union",
+      "name": "FirstOntario Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.firstontario.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "innovation-federal-credit-union",
+      "name": "Innovation Federal Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.innovationcu.ca/about-us/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.innovationcu.ca/personal.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "interac",
+      "name": "Interac",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:interac/wd3/Interac"
+      ],
+      "pages": []
+    },
+    {
+      "id": "koho",
+      "name": "KOHO",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "ashby:koho"
+      ],
+      "pages": []
+    },
+    {
+      "id": "laurentian-bank",
+      "name": "Laurentian Bank",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.laurentianbank.ca/",
+          "http": null,
+          "error": "TypeError",
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "libro-credit-union",
+      "name": "Libro Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.libro.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.libro.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "mcan-financial",
+      "name": "MCAN Financial",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://mcanfinancial.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "meridian-credit-union",
+      "name": "Meridian Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.meridiancu.ca/about-meridian/careers-at-meridian",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.meridiancu.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "moneris",
+      "name": "Moneris",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:moneris/wd3/Moneris"
+      ],
+      "pages": []
+    },
+    {
+      "id": "neo-financial",
+      "name": "Neo Financial",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "ashby:neofinancial"
+      ],
+      "pages": []
+    },
+    {
+      "id": "questrade",
+      "name": "Questrade",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.questrade.com/careers",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "servus-credit-union",
+      "name": "Servus Credit Union",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://servus.ca/about/our-story/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://servus.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "vancity",
+      "name": "Vancity",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.vancity.com/",
+          "http": 429,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wealthsimple",
+      "name": "Wealthsimple",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "ashby:wealthsimple"
+      ],
+      "pages": []
+    },
+    {
+      "id": "amazon-canada",
+      "name": "Amazon Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.amazon.jobs/en/search?category_type=studentprograms&country%5B%5D=CAN",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bc-hydro",
+      "name": "BC Hydro",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bchydro.com/work-with-us.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bchydro.com/index.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canadian-national-railway",
+      "name": "Canadian National Railway",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cn.ca/en/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cn.ca/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canadian-pacific-kansas-city",
+      "name": "Canadian Pacific Kansas City",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cpkcr.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canadian-tire",
+      "name": "Canadian Tire",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://corp.canadiantire.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "clio",
+      "name": "Clio",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.clio.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "ashby:cohere"
+      ],
+      "pages": []
+    },
+    {
+      "id": "d2l",
+      "name": "D2L",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.d2l.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.d2l.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "electronic-arts-canada",
+      "name": "Electronic Arts Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ea.com/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "enbridge",
+      "name": "Enbridge",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.enbridge.com/work-with-enbridge/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.enbridge.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "environics-analytics",
+      "name": "Environics Analytics",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://environicsanalytics.com/about/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://environicsanalytics.com/en-ca",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "equifax-canada",
+      "name": "Equifax Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.equifax.ca/personal/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "faire",
+      "name": "Faire",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "greenhouse:faire"
+      ],
+      "pages": []
+    },
+    {
+      "id": "fico",
+      "name": "FICO",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.fico.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "geotab",
+      "name": "Geotab",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.geotab.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "google-canada",
+      "name": "Google Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.google.com/about/careers/applications/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "hootsuite",
+      "name": "Hootsuite",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hootsuite.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "hopper",
+      "name": "Hopper",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "ashby:hopper"
+      ],
+      "pages": []
+    },
+    {
+      "id": "manitoba-hydro",
+      "name": "Manitoba Hydro",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hydro.mb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "hydro-one",
+      "name": "Hydro One",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hydroone.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "hydro-quebec",
+      "name": "Hydro Quebec",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hydroquebec.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ipsos-canada",
+      "name": "Ipsos Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ipsos.com/en-ca/opportunities-ipsos",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        },
+        {
+          "url": "https://www.ipsos.com/en-ca",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "kantar-canada",
+      "name": "Kantar Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.kantar.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "kinaxis",
+      "name": "Kinaxis",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.kinaxis.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.kinaxis.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "leger",
+      "name": "Leger",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://leger360.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "lightspeed",
+      "name": "Lightspeed",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.lightspeedhq.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.lightspeedhq.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "loblaw-companies",
+      "name": "Loblaw Companies",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.loblaw.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "lseg-canada",
+      "name": "LSEG Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:lseg/wd3/Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "metro",
+      "name": "Metro",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://corpo.metro.ca/fr/accueil.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "microsoft-canada",
+      "name": "Microsoft Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://careers.microsoft.com/v2/global/en/home.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "morningstar-dbrs",
+      "name": "Morningstar DBRS",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:morningstar/wd5/MorningstarDBRS"
+      ],
+      "pages": []
+    },
+    {
+      "id": "msci",
+      "name": "MSCI",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://careers.msci.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.msci.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "nav-canada",
+      "name": "NAV CANADA",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.navcanada.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "nielseniq",
+      "name": "NielsenIQ",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://nielseniq.com/global/en/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "smartrecruiters.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numerator",
+      "name": "Numerator",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.numerator.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.numerator.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ontario-power-generation",
+      "name": "Ontario Power Generation",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.opg.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "opentext",
+      "name": "OpenText",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.opentext.com/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pointclickcare",
+      "name": "PointClickCare",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "lever:pointclickcare"
+      ],
+      "pages": []
+    },
+    {
+      "id": "rogers-communications",
+      "name": "Rogers Communications",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.rogers.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "s-p-global",
+      "name": "S&P Global",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:spgi/wd5/SPGI_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "sas-canada",
+      "name": "SAS Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sas.com/en_ca/navigation/header/global-header/navigation/about-us/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.sas.com/en_ca/home.html",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.shopify.com/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "sobeys-empire-company",
+      "name": "Sobeys / Empire Company",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.empireco.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "telus",
+      "name": "TELUS",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.telus.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "telus-health-lifeworks",
+      "name": "TELUS Health (LifeWorks)",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:lifeworks/wd3/External"
+      ],
+      "pages": []
+    },
+    {
+      "id": "thomson-reuters",
+      "name": "Thomson Reuters",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:thomsonreuters/wd5/External_Career_Site"
+      ],
+      "pages": []
+    },
+    {
+      "id": "transunion-canada",
+      "name": "TransUnion Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:transunion/wd5/TransUnion"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ubisoft-canada",
+      "name": "Ubisoft Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ubisoft.com/en-us/company/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "waabi",
+      "name": "Waabi",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "lever:waabi"
+      ],
+      "pages": []
+    },
+    {
+      "id": "agriculture-and-agri-food-canada",
+      "name": "Agriculture and Agri-Food Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://agriculture.canada.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "alberta-public-service",
+      "name": "Alberta Public Service",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.alberta.ca/internships-and-student-employment",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "alberta-securities-commission",
+      "name": "Alberta Securities Commission",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.asc.ca/en/about-the-asc/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.asc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bank-of-canada",
+      "name": "Bank of Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bankofcanada.ca/careers/students/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bc-public-service",
+      "name": "BC Public Service",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "british-columbia-securities-commission",
+      "name": "British Columbia Securities Commission",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bcsc.bc.ca/about/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo.net"
+          ]
+        },
+        {
+          "url": "https://www.bcsc.bc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "business-development-bank-of-canada",
+      "name": "Business Development Bank of Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:bdc/wd10/BDC_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "canada-deposit-insurance-corporation",
+      "name": "Canada Deposit Insurance Corporation",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cdic.ca/about/working-with-cdic/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cdic.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canadian-food-inspection-agency",
+      "name": "Canadian Food Inspection Agency",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://inspection.canada.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "canadian-institute-for-health-information",
+      "name": "Canadian Institute for Health Information",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.cihi.ca/en/about-cihi/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.cihi.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "city-of-calgary",
+      "name": "City of Calgary",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.calgary.ca/careers.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "city-of-edmonton",
+      "name": "City of Edmonton",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.edmonton.ca/city_government/jobs",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "taleo.net"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-of-montreal",
+      "name": "City of Montreal",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://montreal.ca/articles/offres-demploi-2944",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://montreal.ca/carrieres",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "city-of-ottawa",
+      "name": "City of Ottawa",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs-emplois.ottawa.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-of-toronto",
+      "name": "City of Toronto",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs.toronto.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-of-vancouver",
+      "name": "City of Vancouver",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs.vancouver.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city-of-winnipeg",
+      "name": "City of Winnipeg",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://legacy.winnipeg.ca/hr/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "department-of-finance-canada",
+      "name": "Department of Finance Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/department-finance/corporate/jobs.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/department-finance.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "employment-and-social-development-canada",
+      "name": "Employment and Social Development Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/employment-social-development/campaigns/recruitment.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/employment-social-development.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "environment-and-climate-change-canada",
+      "name": "Environment and Climate Change Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/corporate/jobs.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "farm-credit-canada",
+      "name": "Farm Credit Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:fccfac/wd3/careers-carrieres"
+      ],
+      "pages": []
+    },
+    {
+      "id": "government-of-manitoba",
+      "name": "Government of Manitoba",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.gov.mb.ca/govjobs/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-new-brunswick",
+      "name": "Government of New Brunswick",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ere.gnb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-newfoundland-and-labrador",
+      "name": "Government of Newfoundland and Labrador",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hiring.gov.nl.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.gov.nl.ca/exec/tbs/working-with-us/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-northwest-territories",
+      "name": "Government of Northwest Territories",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.gov.nt.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-nova-scotia",
+      "name": "Government of Nova Scotia",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs.novascotia.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "successfactors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government-of-nunavut",
+      "name": "Government of Nunavut",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.gov.nu.ca/en/employment-training-and-career-development",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-prince-edward-island",
+      "name": "Government of Prince Edward Island",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.princeedwardisland.ca/en/topic/jobs",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-quebec",
+      "name": "Government of Quebec",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.quebec.ca/emploi",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-saskatchewan",
+      "name": "Government of Saskatchewan",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.saskatchewan.ca/Residents/Jobs-Working-and-Training/careers-in-the-saskatchewan-public-service/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "government-of-yukon",
+      "name": "Government of Yukon",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://yukon.ca/en/employment",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "health-canada",
+      "name": "Health Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/health-canada/corporate/about-health-canada/activities-responsibilities/careers-health-canada.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/health-canada.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "national-research-council-canada",
+      "name": "National Research Council Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://nrc.canada.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "natural-resources-canada",
+      "name": "Natural Resources Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://natural-resources.canada.ca/science-data/science-research/research-centres/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://natural-resources.canada.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ontario-public-service",
+      "name": "Ontario Public Service",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.gojobs.gov.on.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ontario-securities-commission",
+      "name": "Ontario Securities Commission",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.osc.ca/en/about-us/careers-osc",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.osc.ca/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "public-health-agency-of-canada",
+      "name": "Public Health Agency of Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/services/jobs.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/public-health.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "region-of-peel",
+      "name": "Region of Peel",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://peelregion.ca/about/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "region-of-waterloo",
+      "name": "Region of Waterloo",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.regionofwaterloo.ca/careers-and-engagement/career-opportunities/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "saskatchewan-workers-compensation-board",
+      "name": "Saskatchewan Workers’ Compensation Board",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.wcbsask.com/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "oraclecloud.com"
+          ]
+        },
+        {
+          "url": "https://www.wcbsask.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "statistics-canada",
+      "name": "Statistics Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.statcan.gc.ca/en/job-opportunities",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "treasury-board-of-canada-secretariat",
+      "name": "Treasury Board of Canada Secretariat",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/corporate/understanding-application-process.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.canada.ca/en/treasury-board-secretariat.html",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wcb-manitoba",
+      "name": "WCB Manitoba",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.wcb.mb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "wcb-nova-scotia",
+      "name": "WCB Nova Scotia",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.wcb.ns.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "workplacenl",
+      "name": "WorkplaceNL",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://workplacenl.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "worksafebc",
+      "name": "WorkSafeBC",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.worksafebc.com/en/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "worksafenb",
+      "name": "WorkSafeNB",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.worksafenb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "york-region",
+      "name": "York Region",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.york.ca/york-region/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "alberta-health-services",
+      "name": "Alberta Health Services",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.albertahealthservices.ca/default.aspx",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.albertahealthservices.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bc-cancer",
+      "name": "BC Cancer",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.bccancer.bc.ca/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.bccancer.bc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "camh",
+      "name": "CAMH",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.camh.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "fortrea-canada",
+      "name": "Fortrea Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.fortrea.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "fraser-health",
+      "name": "Fraser Health",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.fraserhealth.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ices",
+      "name": "ICES",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ices.on.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.ices.on.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "icon-canada",
+      "name": "ICON Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:icon/wd3/broadbean_external"
+      ],
+      "pages": []
+    },
+    {
+      "id": "iqvia-canada",
+      "name": "IQVIA Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://jobs.iqvia.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "myworkdayjobs.com",
+            "successfactors"
+          ]
+        },
+        {
+          "url": "https://www.iqvia.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ontario-health",
+      "name": "Ontario Health",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:oh/wd3/OH"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ontario-institute-for-cancer-research",
+      "name": "Ontario Institute for Cancer Research",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://oicr.on.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://oicr.on.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "parexel-canada",
+      "name": "Parexel Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.parexel.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "provincial-health-services-authority",
+      "name": "Provincial Health Services Authority",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.phsa.ca/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.phsa.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "public-health-ontario",
+      "name": "Public Health Ontario",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:publichealthontario/wd10/PHOCareerSite"
+      ],
+      "pages": []
+    },
+    {
+      "id": "sickkids",
+      "name": "SickKids",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sickkids.ca/en/search/?from404=true",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "sinai-health",
+      "name": "Sinai Health",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sinaihealth.ca/careers-at-sinai-health",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        },
+        {
+          "url": "https://www.sinaihealth.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "sunnybrook",
+      "name": "Sunnybrook",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://sunnybrook.ca/join-our-team/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://sunnybrook.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "unity-health-toronto",
+      "name": "Unity Health Toronto",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://unityhealth.to/",
+          "http": null,
+          "error": "TypeError",
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "university-health-network",
+      "name": "University Health Network",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.uhn.ca/corporate/Careers/pages/default.aspx",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.uhn.ca/corporate/Careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "vancouver-coastal-health",
+      "name": "Vancouver Coastal Health",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.vch.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "aig-canada",
+      "name": "AIG Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:aig/wd1/aig"
+      ],
+      "pages": []
+    },
+    {
+      "id": "alberta-blue-cross",
+      "name": "Alberta Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.ab.bluecross.ca/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "arch-insurance-canada",
+      "name": "Arch Insurance Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:archgroup/wd1/careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "axa-xl-canada",
+      "name": "AXA XL Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://axaxl.com/about-us/careers-at-axa-xl",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://axaxl.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "berkley-canada",
+      "name": "Berkley Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.berkleycanada.com/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.berkleycanada.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "caa-club-group",
+      "name": "CAA Club Group",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.caaclubgroup.ca/",
+          "http": null,
+          "error": "TypeError",
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "caa-quebec",
+      "name": "CAA Quebec",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:caaquebec/wd3/CarrieresCAA-Quebec"
+      ],
+      "pages": []
+    },
+    {
+      "id": "canada-guaranty",
+      "name": "Canada Guaranty",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.canadaguaranty.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "adp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cna-canada",
+      "name": "CNA Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:cna/wd1/CNA_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "everest-canada",
+      "name": "Everest Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.everestglobal.com/us-en/career-opportunities/overview",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.everestglobal.com/us-en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "greenshield",
+      "name": "GreenShield",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.greenshield.ca/en-ca/about/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.greenshield.ca/en-ca",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "groupe-promutuel",
+      "name": "Groupe Promutuel",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:promutuel/wd3/promutuel_carrieres"
+      ],
+      "pages": []
+    },
+    {
+      "id": "hannover-re-canada",
+      "name": "Hannover Re Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.hannover-re.com/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "humania-assurance",
+      "name": "Humania Assurance",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.humania.ca/carriere/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.humania.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "liberty-mutual-canada",
+      "name": "Liberty Mutual Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.libertymutualcanada.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "manitoba-blue-cross",
+      "name": "Manitoba Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www2.mb.bluecross.ca/about-us/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        },
+        {
+          "url": "https://www2.mb.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "manitoba-public-insurance",
+      "name": "Manitoba Public Insurance",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.mpi.mb.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "icims.com"
+          ]
+        },
+        {
+          "url": "https://www.mpi.mb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "medavie-blue-cross",
+      "name": "Medavie Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:medaviehs/wd10/Medavie_External"
+      ],
+      "pages": []
+    },
+    {
+      "id": "ontario-blue-cross",
+      "name": "Ontario Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:canassurance/wd10/Croix_Bleue_Career_Site"
+      ],
+      "pages": []
+    },
+    {
+      "id": "pacific-blue-cross",
+      "name": "Pacific Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.pac.bluecross.ca/company/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.pac.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "peace-hills-insurance",
+      "name": "Peace Hills Insurance",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.peacehillsinsurance.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.peacehillsinsurance.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "portage-mutual",
+      "name": "Portage Mutual",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:portagemutual/wd10/External_Site"
+      ],
+      "pages": []
+    },
+    {
+      "id": "sagen",
+      "name": "Sagen",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sagen.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "saskatchewan-blue-cross",
+      "name": "Saskatchewan Blue Cross",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sk.bluecross.ca/about-us/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.sk.bluecross.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "saskatchewan-government-insurance-sgi",
+      "name": "Saskatchewan Government Insurance (SGI)",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://sgi.sk.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "sovereign-insurance",
+      "name": "Sovereign Insurance",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.sovereigninsurance.ca/partner-with-us/careers-at-sovereign",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "ultipro"
+          ]
+        },
+        {
+          "url": "https://www.sovereigninsurance.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "trisura",
+      "name": "Trisura",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.trisura.com/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        },
+        {
+          "url": "https://www.trisura.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "trupanion",
+      "name": "Trupanion",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.trupanion.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "addenda-capital",
+      "name": "Addenda Capital",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://addendacapital.com/en/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://addendacapital.com/en",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "agf-investments",
+      "name": "AGF Investments",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:agf/wd3/AGF_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "aimco",
+      "name": "AIMCo",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:aimco/wd10/AIMCoCareers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "alberta-pensions-services",
+      "name": "Alberta Pensions Services",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.apsc.ca/page/careers",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        },
+        {
+          "url": "https://www.apsc.ca/page/corp-home",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-pension-corporation",
+      "name": "BC Pension Corporation",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.pensionsbc.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "bci",
+      "name": "BCI",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:bci/wd10/BCI_Careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "brookfield",
+      "name": "Brookfield",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:brookfield/wd5/brookfield"
+      ],
+      "pages": []
+    },
+    {
+      "id": "caat-pension-plan",
+      "name": "CAAT Pension Plan",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.caatpension.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ci-financial",
+      "name": "CI Financial",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:ci/wd3/CI_FINANCIAL_EXTERNAL_CAREER-SITE"
+      ],
+      "pages": []
+    },
+    {
+      "id": "connor-clark-lunn-financial-group",
+      "name": "Connor Clark & Lunn Financial Group",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://cclfg.cclgroup.com/careers/working-at-ccl/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://cclfg.cclgroup.com/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "cpp-investments",
+      "name": "CPP Investments",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:cppib/wd10/cppinvestments"
+      ],
+      "pages": []
+    },
+    {
+      "id": "fidelity-canada",
+      "name": "Fidelity Canada",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:fil/wd3/fidelitycanada"
+      ],
+      "pages": []
+    },
+    {
+      "id": "fiera-capital",
+      "name": "Fiera Capital",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:fieracapital/wd3/Career"
+      ],
+      "pages": []
+    },
+    {
+      "id": "imco",
+      "name": "IMCO",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:imcoinvest/wd3/IMCO"
+      ],
+      "pages": []
+    },
+    {
+      "id": "mackenzie-investments",
+      "name": "Mackenzie Investments",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.mackenzieinvestments.com/",
+          "http": 403,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "nova-scotia-pension-services-corporation",
+      "name": "Nova Scotia Pension Services Corporation",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.novascotiapension.ca/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.novascotiapension.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "ontario-pension-board",
+      "name": "Ontario Pension Board",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.opb.ca/about-opb/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.opb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "optrust",
+      "name": "OPTrust",
+      "actuarialEmployerEvidence": false,
+      "status": "entry-access-failed",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.optrust.com/",
+          "http": null,
+          "error": "TypeError",
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "psp-investments",
+      "name": "PSP Investments",
+      "actuarialEmployerEvidence": false,
+      "status": "configured",
+      "boards": [
+        "workday:investpsp/wd3/psp_careers"
+      ],
+      "pages": []
+    },
+    {
+      "id": "rpia",
+      "name": "RPIA",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://rpia.ca/our-firm/careers",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://rpia.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "teachers-pension-plan-corporation-newfoundland-and-labrador",
+      "name": "Teachers’ Pension Plan Corporation Newfoundland and Labrador",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.tppcnl.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.tppcnl.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "teachers-retirement-allowances-fund-manitoba",
+      "name": "Teachers’ Retirement Allowances Fund Manitoba",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://www.traf.mb.ca/about-us/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://www.traf.mb.ca/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    },
+    {
+      "id": "university-pension-plan",
+      "name": "University Pension Plan",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://myupp.ca/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": [
+            "dayforce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vestcor",
+      "name": "Vestcor",
+      "actuarialEmployerEvidence": false,
+      "status": "needs-adapter-or-feed-verification",
+      "boards": [],
+      "pages": [
+        {
+          "url": "https://vestcor.org/en/about-us/careers/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        },
+        {
+          "url": "https://vestcor.org/en/",
+          "http": 200,
+          "error": null,
+          "platforms": []
+        }
+      ]
+    }
+  ]
+}

@@ -97,3 +97,7 @@ roles. Explicit PhD, master's-title and over-eight-month signals are shown.
 The first cloud full-registry acceptance succeeded on all ten shards in 3m46s:
 https://github.com/qysyyds/jobos/actions/runs/41152610216 (commit 1d841ac).
 32 tests, TypeScript and production build passed after the correction.
+
+## Full original-cohort entry audit (November 1, 2026, Toronto)
+
+Run `node scripts/employers/audit-original.mjs` to check all 288 original entries, prioritizing CIA-evidenced actuarial employers. This is a public entry-point audit, not a feed acceptance test. Detailed career links are saved under ignored work/employer-audit; sanitized status is in original-cohort-audit.json. Current registry: 78/288 original employers, including 35/85 CIA-evidenced employers. 180 remaining employers have at least one accessible entry page; 30 entry checks failed (not proof ingestion is impossible). Scotiabank, EY and KPMG passed live writes/replay with zero current matching internships. Existing source configurations were preserved. Deloitte/Bombardier use SAP Unify and need a separate listing adapter; ADP, UKG, Oracle and Taleo remain distinct integration work.

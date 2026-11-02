@@ -3457,5 +3457,39 @@
     "studentOnly": true,
     "internshipsOnly": true,
     "relevantOnly": true
+  },
+  {
+    "name": "Scotiabank",
+    "website": "https://www.scotiabank.com/",
+    "careerUrl": "https://jobs.scotiabank.com/",
+    "provider": "successfactors",
+    "board": "jobs.scotiabank.com",
+    "scope": "original-actuarial-bulk",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "EY",
+    "website": "https://www.ey.com/en_ca",
+    "careerUrl": "https://careers.ey.com/ey/search/?optionsFacetsDD_country=CA",
+    "provider": "successfactors",
+    "board": "careers.ey.com",
+    "searchPath": "/ey/search/?q=&optionsFacetsDD_country=CA&startrow=0",
+    "scope": "original-actuarial-ey",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "KPMG",
+    "website": "https://kpmg.com/ca/en.html",
+    "careerUrl": "https://careers.kpmg.ca/students/jobs",
+    "provider": "jibe",
+    "board": "careers.kpmg.ca",
+    "scope": "original-actuarial-kpmg",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]

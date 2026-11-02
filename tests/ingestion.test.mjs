@@ -164,3 +164,9 @@ test('existing Workday sources keep their original unfiltered search; new focuse
  });
  assert.deepEqual(searches,['actuarial','pension']);assert.equal(result.fetched,1);assert.equal(details,1);
 });
+
+test('SAP brand-prefixed paths stay on the verified employer host',()=>{
+ const html='<table id="searchresults" aria-label="Results 1 to 1 of 1"><a class="jobTitle-link" href="/Tangerine/job/Toronto/123/">Risk Intern</a></table>';
+ assert.equal(parseSuccessFactorsList(html,'https://jobs.scotiabank.com/search/').jobs[0].id,'123');
+ assert.throws(()=>parseSuccessFactorsList(html.replace('/Tangerine/job/Toronto/123/','https://evil.test/Tangerine/job/Toronto/123/'),'https://jobs.scotiabank.com/search/'),/Untrusted/);
+});
