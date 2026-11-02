@@ -9301,7 +9301,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.empire.ca/about-us/career-opportunities",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1813b5f5-505e-4c90-9c6f-49f292293ac6&ccId=19000101_000001&lang=en_CA",
     "id": "empire-life",
     "linkCheck": {
       "status": "reachable",
@@ -9311,10 +9311,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:07.871Z",
-      "resolvedUrl": "https://www.empire.ca/about-us/career-opportunities"
+      "checkedAt": "2026-11-02T01:35:12.670Z",
+      "resolvedUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1813b5f5-505e-4c90-9c6f-49f292293ac6&ccId=19000101_000001&lang=en_CA"
     }
   },
   {
@@ -9573,7 +9573,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://ivari.ca/about-ivari/about-us/careers/",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d7ac3e-a852-4453-9167-99329c9e7ced&ccId=19000101_000001&lang=en_CA",
     "id": "ivari",
     "linkCheck": {
       "status": "reachable",
@@ -9583,10 +9583,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:10.656Z",
-      "resolvedUrl": "https://ivari.ca/about-ivari/about-us/careers/"
+      "checkedAt": "2026-11-02T01:35:12.670Z",
+      "resolvedUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d7ac3e-a852-4453-9167-99329c9e7ced&ccId=19000101_000001&lang=en_CA"
     }
   },
   {
@@ -10211,7 +10211,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.uvassurance.ca/en/careers",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8490e9be-ab98-497a-8fe6-389917643673&ccId=19000101_000001&lang=en_CA",
     "id": "uv-insurance",
     "linkCheck": {
       "status": "reachable",
@@ -10221,10 +10221,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:16.519Z",
-      "resolvedUrl": "https://www.uvassurance.ca/en/careers"
+      "checkedAt": "2026-11-02T01:35:12.670Z",
+      "resolvedUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8490e9be-ab98-497a-8fe6-389917643673&ccId=19000101_000001&lang=en_CA"
     }
   },
   {

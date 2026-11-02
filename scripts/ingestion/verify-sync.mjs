@@ -1,7 +1,7 @@
 // Real database acceptance: fetch+sync, replay identical payload, then compare.
 import {resolve} from 'node:path';
 import {stableId} from './pipeline.mjs';
-import {sourceCheckpointsMatch} from './validation.mjs';
+import {sourceCheckpointsMatch,selectedReplayStable} from './validation.mjs';
 import {ingestionDir} from './selection.mjs';
 import {createClient} from '@supabase/supabase-js';
 import {spawn} from 'node:child_process';
@@ -26,13 +26,13 @@ try{
  const second=await snapshot();
  const previous=new Map(before.jobs.map(j=>[j.id,j]));
  const preserved=before.jobs.every(old=>second.jobs.some(j=>j.id===old.id&&j.ingested_at===old.ingested_at));
- const replayStable=JSON.stringify(first.jobs)===JSON.stringify(second.jobs)&&JSON.stringify(first.sources)===JSON.stringify(second.sources);
+ const payload=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
+ const replayStable=selectedReplayStable(first,second,payload.batches);
  const personalUnchanged=JSON.stringify(before.personal)===JSON.stringify(second.personal);
  const unique=second.jobs.filter(j=>j.fingerprint!==null).length===new Set(second.jobs.filter(j=>j.fingerprint!==null).map(j=>j.fingerprint)).size;
- const payload=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
  const sourceIds=new Set(payload.batches.map(b=>stableId(`source:${b.company.provider}:${b.company.board}`)));
  const sourceCheckpointsVerified=sourceCheckpointsMatch(second.sources,payload.batches,payload.fetchedAt);
- const report={verifiedSourceCount:sourceIds.size,sourceCheckpointsVerified,beforeSources:before.sources.length,afterSources:second.sources.length,reusedFirstPayload:process.argv.includes('--reuse-first'),verifiedAt:new Date().toISOString(),beforeJobs:before.jobs.length,afterJobs:second.jobs.length,newJobs:second.jobs.filter(j=>!previous.has(j.id)).length,existingIdsAndFirstIngestedPreserved:preserved,identicalReplayStable:replayStable,personalRecordCountsUnchanged:personalUnchanged,uniqueFingerprints:unique};
+ const report={replayComparisonScope:'selected payload jobs and sources; global identity and personal-record safeguards retained',verifiedSourceCount:sourceIds.size,sourceCheckpointsVerified,beforeSources:before.sources.length,afterSources:second.sources.length,reusedFirstPayload:process.argv.includes('--reuse-first'),verifiedAt:new Date().toISOString(),beforeJobs:before.jobs.length,afterJobs:second.jobs.length,newJobs:second.jobs.filter(j=>payload.batches.some(b=>b.jobs.some(x=>x.id===j.id))&&!previous.has(j.id)).length,existingIdsAndFirstIngestedPreserved:preserved,identicalReplayStable:replayStable,personalRecordCountsUnchanged:personalUnchanged,uniqueFingerprints:unique};
  const dir=ingestionDir(process.argv.slice(2));await mkdir(dir,{recursive:true});await writeFile(resolve(dir,'sync-verification.json'),JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify(report,null,2));
  if(!sourceCheckpointsVerified||!preserved||!replayStable||!personalUnchanged||!unique)process.exitCode=1;

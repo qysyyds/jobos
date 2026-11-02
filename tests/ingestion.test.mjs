@@ -222,3 +222,17 @@ test('Oracle Canada finder is opt-in and preserves previous source requests',asy
  const {fetchOracle}=await import('../scripts/ingestion/oracle.mjs');const calls=[];const fetchData=async url=>{calls.push(url);return {items:[{TotalJobsCount:0,requisitionList:[]}]};};const base={board:'fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001'};
  await fetchOracle(base,'2026-11-01',fetchData);assert.doesNotMatch(calls[0],/,location=/);await fetchOracle({...base,searchLocation:'Canada'},'2026-11-01',fetchData);assert.match(calls[1],/,location=Canada/);
 });
+
+import {collectAdpPages,adpBoard,adpDetail} from '../scripts/ingestion/adp.mjs';
+test('ADP handles server page caps and fails on repeated/incomplete listings',async()=>{
+ const jobs=Array.from({length:5},(_,i)=>({itemID:String(i),requisitionTitle:'Actuarial Intern'})),calls=[];const result=await collectAdpPages(async skip=>{calls.push(skip);return {meta:{totalNumber:5},jobRequisitions:jobs.slice(skip,skip+2)};});assert.equal(result.length,5);assert.deepEqual(calls,[0,2,4]);await assert.rejects(()=>collectAdpPages(async()=>({meta:{totalNumber:5},jobRequisitions:jobs.slice(0,2)})),/repeated/);
+});
+test('ADP verifies detail and tenant identity, ignores server date, and rejects internal jobs',()=>{
+ const c={provider:'adp',board:'1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001'},d={itemID:'123_1',requisitionTitle:'Actuarial Intern',requisitionDescription:'<p>Actuarial science</p>',requisitionLocations:[{address:{cityName:'Toronto',countrySubdivisionLevel1:{codeValue:'ON'}}}],customFieldGroup:{dateFields:[{nameCode:{codeValue:'CurrentServerDateTime'},dateValue:'2026-11-01'}],stringFields:[{nameCode:{codeValue:'ExternalJobID'},stringValue:'456'}]}};
+ const e=adpDetail(c,{itemID:'123_1'},d);assert.equal(e.raw.publishedAt,null);assert.ok(normalizeJob(c,e.raw,e.normalized,'2026-11-01'));assert.equal(normalizeJob({...c,board:'aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa/19000101_000001'},e.raw,e.normalized,'2026-11-01'),null);assert.throws(()=>adpDetail(c,{itemID:'other'},d),/identity/);assert.throws(()=>adpBoard('bad/id'),/Invalid/);
+ assert.equal(adpDetail(c,{itemID:'123_1'},{...d,customFieldGroup:{...d.customFieldGroup,indicatorFields:[{nameCode:{codeValue:'InternalPostingFlag'},indicatorValue:true}]}}),null);
+});
+
+test('Replay comparison tolerates unrelated concurrent source refreshes but detects selected changes',async()=>{
+ const {selectedReplayStable}=await import('../scripts/ingestion/validation.mjs');const {stableId}=await import('../scripts/ingestion/pipeline.mjs');const company={provider:'adp',board:'a'},id=stableId('source:adp:a'),batches=[{company,jobs:[{id:'job'}]}],first={jobs:[{id:'job',fingerprint:'same',ingested_at:'original'}],sources:[{id,last_success_at:'same',last_error:null},{id:'other',last_success_at:'old'}]},second={jobs:[...first.jobs,{id:'unrelated-new'}],sources:[first.sources[0],{id:'other',last_success_at:'refreshed'}]};assert.equal(selectedReplayStable(first,second,batches),true);assert.equal(selectedReplayStable(first,{...second,jobs:[{...first.jobs[0],fingerprint:'changed'}]},batches),false);assert.equal(selectedReplayStable(first,{...second,sources:[]},batches),false);
+});

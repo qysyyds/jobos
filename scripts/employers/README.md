@@ -105,3 +105,5 @@ Run `node scripts/employers/audit-original.mjs` to check all 288 original entrie
 ## Remaining 46 actuarial entries
 
 `audit-actuarial-remaining.mjs` preserves a five-page-per-employer public-entry audit under ignored work/actuarial-remaining. The sanitized `remaining-actuarial-report.json` distinguishes 11 newly verified feeds, one name mismatch, three shared-feed brands and 31 unresolved integrations. Names are matched by exact identity or explicit `src/data/employer-source-links.json`, never fuzzy similarity. Frozen original-cohort membership is unchanged. Shared coverage does not count as an additional independent board. Current original coverage is 97/288; CIA-evidenced coverage 54/85 (three shared MMC brands included).
+
+ADP follow-up: final totals supersede the earlier batch snapshot above. 14 new feeds + one name correction + three shared mappings resolve 18 of the original 46 entries. 28 remain unintegrated. Current coverage: 100/288 original entries, 57/85 CIA-evidenced entries (three shared MMC brands included). The per-employer report and exported CSV distinguish custom development work from proven access failures.

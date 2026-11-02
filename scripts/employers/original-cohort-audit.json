@@ -2,10 +2,10 @@
   "checkedAt": "2026-11-02T00:50:21.193Z",
   "note": "Entry point audit only; HTTP 200 does not establish a working ingestion feed.",
   "total": 288,
-  "configured": 97,
-  "accessibleNeedsVerification": 164,
+  "configured": 100,
+  "accessibleNeedsVerification": 161,
   "entryAccessFailed": 30,
-  "actuarialConfigured": 54,
+  "actuarialConfigured": 57,
   "results": [
     {
       "id": "actuarial-solutions-inc",
@@ -983,8 +983,10 @@
       "id": "empire-life",
       "name": "Empire Life",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "adp:1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001"
+      ],
       "pages": [
         {
           "url": "https://www.empire.ca/about-us/career-opportunities",
@@ -1002,8 +1004,7 @@
             "adp.com"
           ]
         }
-      ],
-      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
+      ]
     },
     {
       "id": "equitable-life-of-canada",
@@ -1065,8 +1066,10 @@
       "id": "ivari",
       "name": "ivari",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "adp:05d7ac3e-a852-4453-9167-99329c9e7ced/19000101_000001"
+      ],
       "pages": [
         {
           "url": "https://ivari.ca/about-ivari/about-us/careers/",
@@ -1082,8 +1085,7 @@
           "error": null,
           "platforms": []
         }
-      ],
-      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
+      ]
     },
     {
       "id": "manulife",
@@ -1261,8 +1263,10 @@
       "id": "uv-insurance",
       "name": "UV Insurance",
       "actuarialEmployerEvidence": true,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "adp:8490e9be-ab98-497a-8fe6-389917643673/19000101_000001"
+      ],
       "pages": [
         {
           "url": "https://www.uvassurance.ca/en/careers",
@@ -1278,8 +1282,7 @@
           "error": null,
           "platforms": []
         }
-      ],
-      "integrationBlocker": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified."
+      ]
     },
     {
       "id": "wawanesa-insurance",

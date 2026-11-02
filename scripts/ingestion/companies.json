@@ -3659,5 +3659,38 @@
     "studentOnly": true,
     "internshipsOnly": true,
     "relevantOnly": true
+  },
+  {
+    "name": "Empire Life",
+    "website": "https://www.empire.ca/",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1813b5f5-505e-4c90-9c6f-49f292293ac6&ccId=19000101_000001&lang=en_CA",
+    "provider": "adp",
+    "board": "1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001",
+    "scope": "actuarial-remaining-adp",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "ivari",
+    "website": "https://ivari.ca/",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05d7ac3e-a852-4453-9167-99329c9e7ced&ccId=19000101_000001&lang=en_CA",
+    "provider": "adp",
+    "board": "05d7ac3e-a852-4453-9167-99329c9e7ced/19000101_000001",
+    "scope": "actuarial-remaining-adp",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "UV Insurance",
+    "website": "https://www.uvassurance.ca/",
+    "careerUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8490e9be-ab98-497a-8fe6-389917643673&ccId=19000101_000001&lang=en_CA",
+    "provider": "adp",
+    "board": "8490e9be-ab98-497a-8fe6-389917643673/19000101_000001",
+    "scope": "actuarial-remaining-adp",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]

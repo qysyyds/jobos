@@ -1,0 +1,32 @@
+[
+  {
+    "company": "Empire Life",
+    "board": "1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001",
+    "provider": "adp",
+    "fetched": 48,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:32:28.537Z",
+    "error": null
+  },
+  {
+    "company": "ivari",
+    "board": "05d7ac3e-a852-4453-9167-99329c9e7ced/19000101_000001",
+    "provider": "adp",
+    "fetched": 14,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:32:28.537Z",
+    "error": null
+  },
+  {
+    "company": "UV Insurance",
+    "board": "8490e9be-ab98-497a-8fe6-389917643673/19000101_000001",
+    "provider": "adp",
+    "fetched": 2,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:32:28.537Z",
+    "error": null
+  }
+]

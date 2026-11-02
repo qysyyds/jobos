@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-11-02T01:26:26.083Z",
+  "checkedAt": "2026-11-02T01:35:12.670Z",
   "originalTaskCount": 46,
   "existingRegistryPreserved": true,
-  "newVerifiedFeeds": 11,
+  "newVerifiedFeeds": 14,
   "newJobCount": 1,
   "nameCorrections": 1,
   "existingSharedFeeds": 3,
-  "remainingUnintegrated": 31,
-  "originalCohortCovered": 97,
-  "actuarialCohortCovered": 54,
+  "remainingUnintegrated": 28,
+  "originalCohortCovered": 100,
+  "actuarialCohortCovered": 57,
   "sourceCheckpoints": [
     {
       "provider": "workday",
       "board_key": "pacificlife/wd1/PacificLifeReCareers",
-      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_success_at": "2026-11-02T01:30:35.867+00:00",
       "last_error": null
     },
     {
@@ -31,37 +31,43 @@
     {
       "provider": "oracle",
       "board_key": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
-      "last_success_at": "2026-11-02T01:21:16.858+00:00",
+      "last_success_at": "2026-11-02T01:30:35.867+00:00",
       "last_error": null
     },
     {
       "provider": "html-ats",
       "board_key": "careers.wtwco.com",
-      "last_success_at": "2026-11-02T01:19:10.913+00:00",
+      "last_success_at": "2026-11-02T01:32:20.062+00:00",
       "last_error": null
     },
     {
       "provider": "html-ats",
       "board_key": "careers.munichre.com",
-      "last_success_at": "2026-11-02T01:19:10.913+00:00",
+      "last_success_at": "2026-11-02T01:30:35.58+00:00",
       "last_error": null
     },
     {
-      "provider": "sap-unify",
-      "board_key": "careers.deloitte.ca",
-      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "provider": "adp",
+      "board_key": "1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001",
+      "last_success_at": "2026-11-02T01:32:28.537+00:00",
       "last_error": null
     },
     {
       "provider": "ukg",
       "board_key": "recruiting.ultipro.ca/LUS5000LUSS/5d0e2256-f73a-4048-8d8a-ade8785a52f1",
-      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_success_at": "2026-11-02T01:30:35.867+00:00",
       "last_error": null
     },
     {
       "provider": "sap-unify",
-      "board_key": "jobs.bombardier.com",
-      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "board_key": "careers.deloitte.ca",
+      "last_success_at": "2026-11-02T01:30:35.58+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "adp",
+      "board_key": "05d7ac3e-a852-4453-9167-99329c9e7ced/19000101_000001",
+      "last_success_at": "2026-11-02T01:32:28.537+00:00",
       "last_error": null
     },
     {
@@ -71,9 +77,21 @@
       "last_error": null
     },
     {
+      "provider": "adp",
+      "board_key": "8490e9be-ab98-497a-8fe6-389917643673/19000101_000001",
+      "last_success_at": "2026-11-02T01:32:28.537+00:00",
+      "last_error": null
+    },
+    {
+      "provider": "sap-unify",
+      "board_key": "jobs.bombardier.com",
+      "last_success_at": "2026-11-02T01:31:56.407+00:00",
+      "last_error": null
+    },
+    {
       "provider": "workday",
       "board_key": "fsra/wd3/FSRA_Careers",
-      "last_success_at": "2026-11-02T01:16:38.98+00:00",
+      "last_success_at": "2026-11-02T01:31:34.213+00:00",
       "last_error": null
     }
   ],
@@ -138,7 +156,7 @@
       "id": "deloitte",
       "name": "Deloitte",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "sap-unify",
@@ -319,7 +337,7 @@
       "id": "lussier",
       "name": "Lussier",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "ukg",
@@ -726,7 +744,7 @@
       "id": "wtw",
       "name": "WTW",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "html-ats",
@@ -821,7 +839,7 @@
       "id": "bombardier",
       "name": "Bombardier",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "sap-unify",
@@ -1009,7 +1027,7 @@
       "id": "fsra",
       "name": "FSRA",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "workday",
@@ -1029,7 +1047,7 @@
       "id": "icbc",
       "name": "ICBC",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "successfactors",
@@ -1244,7 +1262,7 @@
       "id": "co-operators",
       "name": "Co-operators",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "ukg",
@@ -1297,9 +1315,14 @@
     {
       "id": "empire-life",
       "name": "Empire Life",
-      "status": "public_api_unavailable",
-      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
-      "sources": [],
+      "status": "new_feed_verified",
+      "note": "Live public list reads, real database writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "adp",
+          "board": "1813b5f5-505e-4c90-9c6f-49f292293ac6/19000101_000001"
+        }
+      ],
       "pages": [
         {
           "url": "https://www.empire.ca/about-us/career-opportunities",
@@ -1367,9 +1390,14 @@
     {
       "id": "ivari",
       "name": "ivari",
-      "status": "public_api_unavailable",
-      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
-      "sources": [],
+      "status": "new_feed_verified",
+      "note": "Live public list reads, real database writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "adp",
+          "board": "05d7ac3e-a852-4453-9167-99329c9e7ced/19000101_000001"
+        }
+      ],
       "pages": [
         {
           "url": "https://ivari.ca/about-ivari/about-us/careers/",
@@ -1413,7 +1441,7 @@
       "id": "munich-re",
       "name": "Munich Re",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "html-ats",
@@ -1457,7 +1485,7 @@
       "id": "northbridge",
       "name": "Northbridge",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "workday",
@@ -1546,7 +1574,7 @@
       "id": "pacific-life-re",
       "name": "Pacific Life Re",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "workday",
@@ -1572,7 +1600,7 @@
       "id": "scor",
       "name": "SCOR",
       "status": "new_feed_verified",
-      "note": "Live public reads, real writes and identical replay verified.",
+      "note": "Live public list reads, real database writes and identical replay verified.",
       "sources": [
         {
           "provider": "oracle",
@@ -1651,9 +1679,14 @@
     {
       "id": "uv-insurance",
       "name": "UV Insurance",
-      "status": "public_api_unavailable",
-      "note": "ADP recruitment center identified; same public API route currently returns 404. No direct feed has been verified.",
-      "sources": [],
+      "status": "new_feed_verified",
+      "note": "Live public list reads, real database writes and identical replay verified.",
+      "sources": [
+        {
+          "provider": "adp",
+          "board": "8490e9be-ab98-497a-8fe6-389917643673/19000101_000001"
+        }
+      ],
       "pages": [
         {
           "url": "https://www.uvassurance.ca/en/careers",

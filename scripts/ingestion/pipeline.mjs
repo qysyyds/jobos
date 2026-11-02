@@ -19,6 +19,7 @@ export function normalizeJob(company,raw,job,now){
  let url;try{url=new URL(job.applyUrl||job.jobUrl);}catch{return null;}
  let trusted=false;
  if(company.provider==='workday'){const [tenant,pod,site]=company.board.split('/');trusted=url.hostname===`${tenant}.${pod}.myworkdayjobs.com`&&url.pathname.startsWith(`/${site}/job/`);}
+ else if(company.provider==='adp'){const [cid,ccId]=company.board.split('/');trusted=url.hostname==='workforcenow.adp.com'&&url.pathname==='/mascsr/default/mdf/recruitment/recruitment.html'&&url.searchParams.get('cid')===cid&&url.searchParams.get('ccId')===ccId&&/^\d+$/.test(url.searchParams.get('jobId')||'');}
  else if(company.provider==='html-ats'){trusted=url.hostname===company.board&&(company.htmlMode==='wtw'?/^\/jobs\/[^/]+$/.test(url.pathname):/^\/en\/job\//.test(url.pathname));}
  else if(company.provider==='sap-unify'){trusted=url.hostname===company.board&&/^\/job-invite\/\d+\/$/.test(url.pathname);}
  else if(company.provider==='ukg'){const [host,tenant,board]=company.board.split('/');trusted=url.hostname===host&&url.pathname===`/${tenant}/JobBoard/${board}/OpportunityDetail`&&/^[a-f0-9-]{36}$/.test(url.searchParams.get('opportunityId')||'');}
