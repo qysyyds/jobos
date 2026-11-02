@@ -1,0 +1,12 @@
+[
+  {
+    "company": "Autorité des marchés financiers",
+    "board": "lautorite/wd10/AMF",
+    "provider": "workday",
+    "fetched": 5,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:42:23.416Z",
+    "error": null
+  }
+]

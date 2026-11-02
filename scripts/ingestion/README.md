@@ -203,3 +203,11 @@ Individual ADP checks confirmed that Eckler's 404 could not be generalized to ot
 Final totals for this task: **14 new verified source configurations; one existing-name correction; three existing shared-group brands; 28 of the original 46 remain unintegrated.** Overall original coverage is 100/288; CIA-evidenced coverage 57/85, including three shared MMC brands. This does not fulfill complete 85/85 integration. The 28 remaining entries include 16 still needing custom adapter development and are not all external access blockers.
 
 Replay now compares only the selected payload's job/source snapshots, since unrelated cloud refreshes otherwise produce false failures. All pre-existing job IDs/first-ingested times, personal record counts and global fingerprint uniqueness are still checked. A concurrency regression test verifies that selected changes still fail comparison.
+
+## Other-twelve entry recheck (no new adapter development)
+
+User deferred the original sixteen custom-adapter tasks. Rechecking the other twelve found three working existing-adapter registrations: AMF (Workday, 5 fetched/0 accepted), Alberta Blue Cross (Workday, 23/0), Saskatchewan Blue Cross (UKG, 6/0). All passed real writes/replay. Existing source entries were preserved. No new collector code was added.
+
+AMF increases CIA-evidenced coverage from 57 to 58/85. The two provincial Blue Cross entries increase original-cohort coverage to 103/288, but do not mark the Blue Cross umbrella complete. Ontario/Medavie remain intact; Manitoba Dayforce and other provincial surfaces are separate coverage. Zero new matching jobs were inserted in this recheck.
+
+`other-twelve-recheck.json` records all twelve outcomes. Air Canada's recruiting site and Retraite Quebec's correct careers/student pages are accessible but need unsupported adapters; deferred. Normandin Beaudry has an official indexed Toronto internship for Winter/Summer/Fall 2027, retained as a manual link rather than claiming automated synchronization. Eckler's ADP route remains 404. The original sixteen deferred tasks were not developed.

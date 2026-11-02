@@ -1,0 +1,22 @@
+[
+  {
+    "company": "Alberta Blue Cross",
+    "board": "abbluecross/wd3/careers",
+    "provider": "workday",
+    "fetched": 23,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:41:18.211Z",
+    "error": null
+  },
+  {
+    "company": "Saskatchewan Blue Cross",
+    "board": "recruiting.ultipro.ca/SAS5000SKBC/ca16fca0-a89e-40d6-a159-7538bb324182",
+    "provider": "ukg",
+    "fetched": 6,
+    "closed": 0,
+    "accepted": 0,
+    "checkedAt": "2026-11-02T01:41:18.211Z",
+    "error": null
+  }
+]

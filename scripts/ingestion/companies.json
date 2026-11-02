@@ -3692,5 +3692,38 @@
     "studentOnly": true,
     "internshipsOnly": true,
     "relevantOnly": true
+  },
+  {
+    "name": "Alberta Blue Cross",
+    "website": "https://www.ab.bluecross.ca/",
+    "careerUrl": "https://abbluecross.wd3.myworkdayjobs.com/careers",
+    "provider": "workday",
+    "board": "abbluecross/wd3/careers",
+    "scope": "actuarial-entry-recheck",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Saskatchewan Blue Cross",
+    "website": "https://www.sk.bluecross.ca/",
+    "careerUrl": "https://recruiting.ultipro.ca/SAS5000SKBC/JobBoard/ca16fca0-a89e-40d6-a159-7538bb324182/",
+    "provider": "ukg",
+    "board": "recruiting.ultipro.ca/SAS5000SKBC/ca16fca0-a89e-40d6-a159-7538bb324182",
+    "scope": "actuarial-entry-recheck",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "Autorité des marchés financiers",
+    "website": "https://lautorite.qc.ca/",
+    "careerUrl": "https://lautorite.wd10.myworkdayjobs.com/AMF",
+    "provider": "workday",
+    "board": "lautorite/wd10/AMF",
+    "scope": "actuarial-entry-recheck-amf",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]

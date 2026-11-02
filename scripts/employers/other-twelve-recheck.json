@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-11-02T01:44:08.911Z",
+  "scope": "Use existing adapters only; original sixteen custom-adapter tasks left untouched.",
+  "newSources": 3,
+  "newMatchingJobs": 0,
+  "ciaCohortIncrease": 1,
+  "results": [
+    {
+      "id": "actuarial-solutions-inc",
+      "status": "no_listing_identified",
+      "note": "Official homepage rechecked; the only career-related navigation points to a retirement editorial article, not a vacancy board.",
+      "url": "https://actuarialsolutionsinc.com/",
+      "http": 200
+    },
+    {
+      "id": "axxima-inc",
+      "status": "no_listing_identified",
+      "note": "Official homepage rechecked. No vacancy list or supported ATS link identified in its navigation.",
+      "url": "https://www.axxima.ca/",
+      "http": 200
+    },
+    {
+      "id": "eckler",
+      "status": "public_api_unavailable",
+      "note": "Current official careers page still links the same ADP tenant. Existing ADP collector retried and returned HTTP 404; no working alternative feed verified.",
+      "url": "https://www.eckler.ca/careers/",
+      "http": 200
+    },
+    {
+      "id": "jscp",
+      "status": "redirected_brand_needs_review",
+      "note": "Official JSCP URL still redirects to Valani Global P&C service page. Valani official About page confirms JSCP acquisition in 2023. No separate recruitment feed verified; not credited as a second connected employer.",
+      "url": "https://valaniglobal.com/services/property-casualty/",
+      "http": 200,
+      "evidenceUrl": "https://valaniglobal.com/about/"
+    },
+    {
+      "id": "mondelis",
+      "status": "evergreen_program_only",
+      "note": "Official Waterloo Co-op page still says students are hired every semester. No current term or dated requisition established; not imported as an active vacancy.",
+      "url": "https://mondelis.com/actuary-careers/waterloo-co-op-student/",
+      "http": 200
+    },
+    {
+      "id": "normandin-beaudry",
+      "status": "custom_adapter_needed",
+      "note": "Official indexed listing and job detail found. Direct collector access still returns 403 and no existing supported ATS is linked. Specific Toronto Savings, Health and Benefits internship advertises Winter, Summer, Fall 2027; manual official link retained. No custom collector developed.",
+      "url": "https://www.normandin-beaudry.ca/en/job-opportunities/",
+      "http": 403,
+      "manualOpportunityUrl": "https://www.normandin-beaudry.ca/en/emplois/internship-savings-health-and-benefits/",
+      "manualOpportunityTitle": "Savings, Health and Benefits internship — Toronto — Winter, Summer, Fall 2027",
+      "deferredByUser": true
+    },
+    {
+      "id": "valani-global",
+      "status": "no_listing_identified",
+      "note": "Official homepage rechecked; career-related link remains an editorial interview. No supported public vacancy feed identified.",
+      "url": "https://valaniglobal.com/",
+      "http": 200
+    },
+    {
+      "id": "tt-actuarial-inc",
+      "status": "no_listing_identified",
+      "note": "Official homepage rechecked; no vacancy list or supported ATS link found in navigation.",
+      "url": "https://ttactuarial.ca/",
+      "http": 200
+    },
+    {
+      "id": "air-canada",
+      "status": "custom_adapter_needed",
+      "note": "Official Phenom recruiting search is accessible, unlike the old corporate URL. No existing supported ATS board identified; new Phenom collector would be needed and is deferred per user preference.",
+      "url": "https://careers.aircanada.com/ca/en/search-results",
+      "http": 200,
+      "deferredByUser": true
+    },
+    {
+      "id": "autorit-des-march-s-financiers",
+      "status": "new_feed_verified",
+      "note": "Official AMF careers page links lautorite.wd10.myworkdayjobs.com/AMF. Existing Workday adapter read 5 listings, accepted 0 internships; real writes and replay passed.",
+      "url": "https://lautorite.wd10.myworkdayjobs.com/AMF",
+      "http": 200,
+      "evidenceUrl": "https://lautorite.qc.ca/carrieres"
+    },
+    {
+      "id": "retraite-qu-bec",
+      "status": "custom_adapter_needed",
+      "note": "Correct official recruitment and student pages are accessible. Jobs link to Quebec government recruiting platform; no existing supported adapter available. Dedicated collector deferred; not marked universally access-blocked.",
+      "url": "https://www.retraitequebec.gouv.qc.ca/fr/carriere/offres-emploi",
+      "http": 200,
+      "studentUrl": "https://www.retraitequebec.gouv.qc.ca/fr/carriere/stages-et-emplois-etudiants",
+      "deferredByUser": true
+    },
+    {
+      "id": "blue-cross",
+      "status": "partial_group_coverage",
+      "note": "Existing Ontario and Medavie feeds retained. Added and verified Alberta (Workday: 23 listings / 0 internships) and Saskatchewan (UKG: 6 / 0). Manitoba uses Dayforce; Pacific has a separate custom surface. Umbrella remains partial and does not increment the CIA-evidenced coverage count.",
+      "url": "https://www.bluecross.ca/careers/",
+      "http": 200,
+      "additionalVerifiedEmployers": [
+        "Alberta Blue Cross",
+        "Saskatchewan Blue Cross"
+      ]
+    }
+  ]
+}

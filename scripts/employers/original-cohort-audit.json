@@ -2,10 +2,10 @@
   "checkedAt": "2026-11-02T00:50:21.193Z",
   "note": "Entry point audit only; HTTP 200 does not establish a working ingestion feed.",
   "total": 288,
-  "configured": 100,
-  "accessibleNeedsVerification": 161,
+  "configured": 103,
+  "accessibleNeedsVerification": 160,
   "entryAccessFailed": 30,
-  "actuarialConfigured": 57,
+  "actuarialConfigured": 58,
   "results": [
     {
       "id": "actuarial-solutions-inc",
@@ -21,7 +21,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
+      "integrationBlocker": "Official homepage rechecked; the only career-related navigation points to a retirement editorial article, not a vacancy board."
     },
     {
       "id": "aon",
@@ -47,7 +47,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
+      "integrationBlocker": "Official homepage rechecked. No vacancy list or supported ATS link identified in its navigation."
     },
     {
       "id": "deloitte",
@@ -116,7 +116,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "ADP official client identified; direct public API requests returned HTTP 404. A reliable listing/detail route remains unverified."
+      "integrationBlocker": "Current official careers page still links the same ADP tenant. Existing ADP collector retried and returned HTTP 404; no working alternative feed verified."
     },
     {
       "id": "ellement",
@@ -192,7 +192,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official JSCP URL redirects to Valani Global. Separate-employer coverage is not credited without an identifiable recruitment feed."
+      "integrationBlocker": "Official JSCP URL still redirects to Valani Global P&C service page. Valani official About page confirms JSCP acquisition in 2023. No separate recruitment feed verified; not credited as a second connected employer."
     },
     {
       "id": "kpmg",
@@ -273,7 +273,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official Waterloo Co-op Student page says students are hired every semester, but provides no current term, dated requisition or application deadline. Not imported as a confirmed current vacancy."
+      "integrationBlocker": "Official Waterloo Co-op page still says students are hired every semester. No current term or dated requisition established; not imported as an active vacancy."
     },
     {
       "id": "normandin-beaudry",
@@ -289,7 +289,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official entry returned HTTP 403 in this audit. Alternative permitted recruiting endpoint remains to be located."
+      "integrationBlocker": "Official indexed listing and job detail found. Direct collector access still returns 403 and no existing supported ATS is linked. Specific Toronto Savings, Health and Benefits internship advertises Winter, Summer, Fall 2027; manual official link retained. No custom collector developed."
     },
     {
       "id": "oliver-wyman",
@@ -420,7 +420,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official site is readable; no identifiable current vacancy list was located in the audited pages."
+      "integrationBlocker": "Official homepage rechecked; no vacancy list or supported ATS link found in navigation."
     },
     {
       "id": "valani-global",
@@ -436,7 +436,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Official site is readable; audited career-related links lead to editorial content rather than a vacancy list."
+      "integrationBlocker": "Official homepage rechecked; career-related link remains an editorial interview. No supported public vacancy feed identified."
     },
     {
       "id": "westcoast-actuaries",
@@ -557,7 +557,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Original official entry returned HTTP 403. Recruiting portal is not yet verified; no claim that every official path is blocked."
+      "integrationBlocker": "Official Phenom recruiting search is accessible, unlike the old corporate URL. No existing supported ATS board identified; new Phenom collector would be needed and is deferred per user preference."
     },
     {
       "id": "bce",
@@ -620,8 +620,10 @@
       "id": "autorit-des-march-s-financiers",
       "name": "Autorité des marchés financiers",
       "actuarialEmployerEvidence": true,
-      "status": "entry-access-failed",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:lautorite/wd10/AMF"
+      ],
       "pages": [
         {
           "url": "https://lautorite.qc.ca/en/general-public",
@@ -629,8 +631,7 @@
           "error": null,
           "platforms": []
         }
-      ],
-      "integrationBlocker": "Original official entry returned HTTP 403. Recruiting portal is not yet verified."
+      ]
     },
     {
       "id": "canada-revenue-agency",
@@ -766,7 +767,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Original official entry returned HTTP 403. HTTPS recruiting alternatives still need verification."
+      "integrationBlocker": "Correct official recruitment and student pages are accessible. Jobs link to Quebec government recruiting platform; no existing supported adapter available. Dedicated collector deferred; not marked universally access-blocked."
     },
     {
       "id": "wcb-alberta",
@@ -897,7 +898,7 @@
           "platforms": []
         }
       ],
-      "integrationBlocker": "Ontario Blue Cross and Medavie Blue Cross already have separate verified feeds. The directory umbrella includes other provincial organizations; it is not credited as fully integrated."
+      "integrationBlocker": "Existing Ontario and Medavie feeds retained. Added and verified Alberta (Workday: 23 listings / 0 internships) and Saskatchewan (UKG: 6 / 0). Manitoba uses Dayforce; Pacific has a separate custom surface. Umbrella remains partial and does not increment the CIA-evidenced coverage count."
     },
     {
       "id": "canada-life",
@@ -3853,8 +3854,10 @@
       "id": "alberta-blue-cross",
       "name": "Alberta Blue Cross",
       "actuarialEmployerEvidence": false,
-      "status": "entry-access-failed",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "workday:abbluecross/wd3/careers"
+      ],
       "pages": [
         {
           "url": "https://www.ab.bluecross.ca/",
@@ -4210,8 +4213,10 @@
       "id": "saskatchewan-blue-cross",
       "name": "Saskatchewan Blue Cross",
       "actuarialEmployerEvidence": false,
-      "status": "needs-adapter-or-feed-verification",
-      "boards": [],
+      "status": "configured",
+      "boards": [
+        "ukg:recruiting.ultipro.ca/SAS5000SKBC/ca16fca0-a89e-40d6-a159-7538bb324182"
+      ],
       "pages": [
         {
           "url": "https://www.sk.bluecross.ca/about-us/careers/",

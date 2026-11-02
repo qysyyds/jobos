@@ -137,7 +137,7 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:24:43.156Z",
+      "checkedAt": "2026-11-02T01:44:08.911Z",
       "resolvedUrl": "https://www.eckler.ca/careers/"
     }
   },
@@ -476,13 +476,19 @@
     "roles": "Actuarial; retirement consulting; pension administration; benefits; risk modelling",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://www.normandin-beaudry.ca/en/job-opportunities/",
     "id": "normandin-beaudry",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:13.626Z",
       "resolvedUrl": "https://www.normandin-beaudry.ca/en/"
+    },
+    "careerCheck": {
+      "status": "blocked",
+      "http": 403,
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://www.normandin-beaudry.ca/en/job-opportunities/"
     }
   },
   {
@@ -1736,13 +1742,19 @@
     "roles": "Data analysis; forecasting; business intelligence; AI workflow automation",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://careers.aircanada.com/ca/en/search-results",
     "id": "air-canada",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:36.967Z",
       "resolvedUrl": "https://www.aircanada.com/ca/en/aco/home.html"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://careers.aircanada.com/ca/en/search-results"
     }
   },
   {
@@ -7000,13 +7012,19 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://lautorite.wd10.myworkdayjobs.com/AMF",
     "id": "autorit-des-march-s-financiers",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:39.827Z",
       "resolvedUrl": "https://lautorite.qc.ca/en/general-public"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://lautorite.wd10.myworkdayjobs.com/AMF"
     }
   },
   {
@@ -8071,13 +8089,19 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://www.retraitequebec.gouv.qc.ca/fr/carriere/offres-emploi",
     "id": "retraite-qu-bec",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:49.303Z",
       "resolvedUrl": "http://www.retraitequebec.gouv.qc.ca/en/Pages/accueil.aspx"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://www.retraitequebec.gouv.qc.ca/fr/carriere/offres-emploi"
     }
   },
   {
@@ -8822,13 +8846,19 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://abbluecross.wd3.myworkdayjobs.com/careers",
     "id": "alberta-blue-cross",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:54.268Z",
       "resolvedUrl": "https://www.ab.bluecross.ca/"
+    },
+    "careerCheck": {
+      "status": "api-verified",
+      "http": 200,
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://abbluecross.wd3.myworkdayjobs.com/careers"
     }
   },
   {
@@ -9061,7 +9091,7 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:07.747Z",
+      "checkedAt": "2026-11-02T01:44:08.911Z",
       "resolvedUrl": "https://www.bluecross.ca/careers/"
     }
   },
@@ -9992,7 +10022,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.sk.bluecross.ca/about-us/careers/",
+    "careerUrl": "https://recruiting.ultipro.ca/SAS5000SKBC/JobBoard/ca16fca0-a89e-40d6-a159-7538bb324182/",
     "id": "saskatchewan-blue-cross",
     "linkCheck": {
       "status": "reachable",
@@ -10002,10 +10032,10 @@
     },
     "careerLinkOrigin": "Found in official website navigation (destination not yet checked)",
     "careerCheck": {
-      "status": "reachable",
+      "status": "api-verified",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:16.517Z",
-      "resolvedUrl": "https://www.sk.bluecross.ca/about-us/careers/"
+      "checkedAt": "2026-11-02T01:44:08.911Z",
+      "resolvedUrl": "https://recruiting.ultipro.ca/SAS5000SKBC/JobBoard/ca16fca0-a89e-40d6-a159-7538bb324182/"
     }
   },
   {

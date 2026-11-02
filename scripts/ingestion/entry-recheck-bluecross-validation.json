@@ -1,0 +1,16 @@
+{
+  "replayComparisonScope": "selected payload jobs and sources; global identity and personal-record safeguards retained",
+  "verifiedSourceCount": 2,
+  "sourceCheckpointsVerified": true,
+  "beforeSources": 255,
+  "afterSources": 257,
+  "reusedFirstPayload": false,
+  "verifiedAt": "2026-11-02T01:41:22.854Z",
+  "beforeJobs": 183,
+  "afterJobs": 183,
+  "newJobs": 0,
+  "existingIdsAndFirstIngestedPreserved": true,
+  "identicalReplayStable": true,
+  "personalRecordCountsUnchanged": true,
+  "uniqueFingerprints": true
+}
