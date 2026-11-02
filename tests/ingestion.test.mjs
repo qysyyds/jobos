@@ -236,3 +236,14 @@ test('ADP verifies detail and tenant identity, ignores server date, and rejects 
 test('Replay comparison tolerates unrelated concurrent source refreshes but detects selected changes',async()=>{
  const {selectedReplayStable}=await import('../scripts/ingestion/validation.mjs');const {stableId}=await import('../scripts/ingestion/pipeline.mjs');const company={provider:'adp',board:'a'},id=stableId('source:adp:a'),batches=[{company,jobs:[{id:'job'}]}],first={jobs:[{id:'job',fingerprint:'same',ingested_at:'original'}],sources:[{id,last_success_at:'same',last_error:null},{id:'other',last_success_at:'old'}]},second={jobs:[...first.jobs,{id:'unrelated-new'}],sources:[first.sources[0],{id:'other',last_success_at:'refreshed'}]};assert.equal(selectedReplayStable(first,second,batches),true);assert.equal(selectedReplayStable(first,{...second,jobs:[{...first.jobs[0],fingerprint:'changed'}]},batches),false);assert.equal(selectedReplayStable(first,{...second,sources:[]},batches),false);
 });
+
+test('Employer taxonomy combines affiliation, company sector, role and bilingual keyword search',async()=>{
+ const {matchesEmployerTaxonomy,employerRoleIds}=await import('../src/lib/employer-taxonomy.mjs');
+ const e={name:'Retraite Québec',aliases:[],sector:'Government & public sector',roles:'Statistics; actuarial analysis; economic research; policy evaluation; data analysis'},f={affiliation:'actuarial',sector:'Government & public sector',role:'policy',query:'quebec'};
+ assert.equal(matchesEmployerTaxonomy(e,f,true),true);assert.equal(matchesEmployerTaxonomy(e,f,false),false);
+ assert.equal(matchesEmployerTaxonomy(e,{...f,sector:'Insurance & reinsurance'},true),false);
+ assert.equal(matchesEmployerTaxonomy(e,{...f,role:'ai'},true),false);
+ assert.equal(matchesEmployerTaxonomy(e,{...f,query:'政策'},true),true);
+ assert.equal(matchesEmployerTaxonomy(e,{...f,affiliation:'other'},false),true);
+ assert.ok(employerRoleIds(e).includes('actuarial'));assert.ok(employerRoleIds(e).includes('statistics'));
+});

@@ -1,0 +1,769 @@
+[
+  {
+    "number": 1,
+    "name": "Actuarial Solutions Inc.",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Actuarial Solutions Inc."
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 2,
+    "name": "Aon",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Aon"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 3,
+    "name": "Axxima Inc.",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Axxima Inc."
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 4,
+    "name": "Deloitte",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Deloitte"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 5,
+    "name": "Dion Strategic Consulting Group Inc.",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Dion Strategic Consulting Group Inc."
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 6,
+    "name": "Eckler",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Eckler"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 7,
+    "name": "Ellement",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Ellement"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 8,
+    "name": "EY",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Ernst & Young"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 9,
+    "name": "Gallagher",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Buck"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 10,
+    "name": "Guy Carpenter",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Guy Carpenter"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 11,
+    "name": "JSCP",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "JSCP"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 12,
+    "name": "KPMG",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "KPMG"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 13,
+    "name": "Lussier",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Lussier"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 14,
+    "name": "Mercer",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Mercer"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 15,
+    "name": "Mondelis",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Mondelis"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 16,
+    "name": "Normandin Beaudry",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Normandin Beaudry"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 17,
+    "name": "Oliver Wyman",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Oliver Wyman"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 18,
+    "name": "PBI Actuarial Consultants",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "PBI Actuarial Consultants"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 19,
+    "name": "PwC",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "PWC"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 20,
+    "name": "Robertson, Eadie & Associates",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Robertson, Eadie & Associates"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 21,
+    "name": "RSM Canada",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "RSM Canada"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 22,
+    "name": "SAI Actuarial Services",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "SAI Actuarial Services"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 23,
+    "name": "Segal",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "The Segal Group"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 24,
+    "name": "TT Actuarial Inc.",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "TT Actuarial Inc."
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 25,
+    "name": "Valani Global",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Valani Global"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 26,
+    "name": "Westcoast Actuaries",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "Westcoast Actuaries"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 27,
+    "name": "WTW",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "WTW"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 28,
+    "name": "BMO",
+    "sector": "Banking & credit",
+    "originals": [
+      "BMO Financial"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 29,
+    "name": "Desjardins",
+    "sector": "Banking & credit",
+    "originals": [
+      "Desjardins"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 30,
+    "name": "National Bank",
+    "sector": "Banking & credit",
+    "originals": [
+      "National Bank"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 31,
+    "name": "RBC",
+    "sector": "Banking & credit",
+    "originals": [
+      "RBC"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 32,
+    "name": "Scotiabank",
+    "sector": "Banking & credit",
+    "originals": [
+      "Scotiabank"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 33,
+    "name": "TD",
+    "sector": "Banking & credit",
+    "originals": [
+      "TD"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 34,
+    "name": "Air Canada",
+    "sector": "Data & business analytics",
+    "originals": [
+      "Air Canada"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 35,
+    "name": "BCE",
+    "sector": "Data & business analytics",
+    "originals": [
+      "BCE"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 36,
+    "name": "Bombardier",
+    "sector": "Data & business analytics",
+    "originals": [
+      "Bombardier"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 37,
+    "name": "Moody’s",
+    "sector": "Data & business analytics",
+    "originals": [
+      "Moody’s Analytics"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 38,
+    "name": "Autorité des marchés financiers",
+    "sector": "Government & public sector",
+    "originals": [
+      "Autorité des marchés financiers"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 39,
+    "name": "Canada Revenue Agency",
+    "sector": "Government & public sector",
+    "originals": [
+      "Canada Revenue Agency"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 40,
+    "name": "CMHC",
+    "sector": "Government & public sector",
+    "originals": [
+      "CMHC"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 41,
+    "name": "CNESST",
+    "sector": "Government & public sector",
+    "originals": [
+      "CNESST"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 42,
+    "name": "Export Development Canada",
+    "sector": "Government & public sector",
+    "originals": [
+      "Export Development Canada"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 43,
+    "name": "FSRA",
+    "sector": "Government & public sector",
+    "originals": [
+      "FSRA"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 44,
+    "name": "ICBC",
+    "sector": "Government & public sector",
+    "originals": [
+      "ICBC"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 45,
+    "name": "OSFI",
+    "sector": "Government & public sector",
+    "originals": [
+      "OSFI"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 46,
+    "name": "Retraite Québec",
+    "sector": "Government & public sector",
+    "originals": [
+      "Retraite Québec"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 47,
+    "name": "WCB-Alberta",
+    "sector": "Government & public sector",
+    "originals": [
+      "WCB-Alberta"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 48,
+    "name": "WSIB",
+    "sector": "Government & public sector",
+    "originals": [
+      "WSIB"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 49,
+    "name": "Allstate",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Allstate"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 50,
+    "name": "Assumption",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Assumption"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 51,
+    "name": "Aviva Canada",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Aviva"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 52,
+    "name": "Beneva",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Beneva"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 53,
+    "name": "Berkshire Hathaway Specialty Insurance",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Berkshire Hathaway Specialty Insurance"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 54,
+    "name": "Blue Cross",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Blue Cross"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 55,
+    "name": "Canada Life",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "The Canada Life Assurance Company"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 56,
+    "name": "Chubb",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Chubb Group"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 57,
+    "name": "Co-operators",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "The Co-operators",
+      "CUMIS"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 58,
+    "name": "Definity",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Economical Insurance"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 59,
+    "name": "Empire Life",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Empire Life"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 60,
+    "name": "Equitable Life of Canada",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Equitable Life of Canada"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 61,
+    "name": "Foresters Financial",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Foresters Financial"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 62,
+    "name": "Gore Mutual",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Gore Mutual"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 63,
+    "name": "iA Financial Group",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "iA Financial Group"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 64,
+    "name": "Intact",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Intact Insurance",
+      "RSA"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 65,
+    "name": "ivari",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "ivari"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 66,
+    "name": "Manulife",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Manulife"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 67,
+    "name": "Munich Re",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Munich Re"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 68,
+    "name": "Northbridge",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Northbridge"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 69,
+    "name": "Optimum Group",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Optimum Group"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 70,
+    "name": "Pacific Life Re",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Pacific Life Re"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 71,
+    "name": "PartnerRe",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "PartnerRe"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 72,
+    "name": "RGA",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "RGA"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 73,
+    "name": "SCOR",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "SCOR"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 74,
+    "name": "Sun Life",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Sun Life"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 75,
+    "name": "Swiss Re",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Swiss Re"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 76,
+    "name": "TELUS Health",
+    "sector": "Actuarial consulting",
+    "originals": [
+      "TELUS Health"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 77,
+    "name": "Travelers Canada",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Travelers Canada"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 78,
+    "name": "UV Insurance",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "UV Insurance"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 79,
+    "name": "Wawanesa Insurance",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Wawanesa Insurance"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 80,
+    "name": "Zurich",
+    "sector": "Insurance & reinsurance",
+    "originals": [
+      "Zurich"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 81,
+    "name": "CDPQ",
+    "sector": "Pension & investment",
+    "originals": [
+      "Caisse de dépôt et placement du Québec"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 82,
+    "name": "HOOPP",
+    "sector": "Pension & investment",
+    "originals": [
+      "Healthcare of Ontario Pension Plan"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 83,
+    "name": "IG Wealth Management",
+    "sector": "Pension & investment",
+    "originals": [
+      "IG Wealth Management"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 84,
+    "name": "OMERS",
+    "sector": "Pension & investment",
+    "originals": [
+      "OMERS"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "number": 85,
+    "name": "Ontario Teachers’ Pension Plan",
+    "sector": "Pension & investment",
+    "originals": [
+      "Ontario Teacher’s Pension Plan"
+    ],
+    "source": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  }
+]
