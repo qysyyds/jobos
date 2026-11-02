@@ -3435,5 +3435,27 @@
     "relevantOnly": true,
     "originalDirectoryId": "zurich",
     "sourceEvidence": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+  },
+  {
+    "name": "PartnerRe",
+    "website": "https://www.partnerre.com/",
+    "careerUrl": "https://careers.partnerre.com/",
+    "provider": "successfactors",
+    "board": "careers.partnerre.com",
+    "scope": "original-actuarial-next",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
+  },
+  {
+    "name": "CMHC",
+    "website": "https://www.cmhc-schl.gc.ca/",
+    "careerUrl": "https://careers.cmhc-schl.gc.ca/",
+    "provider": "successfactors",
+    "board": "careers.cmhc-schl.gc.ca",
+    "scope": "original-actuarial-next",
+    "studentOnly": true,
+    "internshipsOnly": true,
+    "relevantOnly": true
   }
 ]

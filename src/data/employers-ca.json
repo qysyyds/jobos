@@ -7382,13 +7382,19 @@
     "roles": "Statistics; actuarial analysis; economic research; policy evaluation; data analysis",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": null,
+    "careerUrl": "https://careers.cmhc-schl.gc.ca/",
     "id": "cmhc",
     "linkCheck": {
       "status": "blocked",
       "http": 403,
       "checkedAt": "2026-10-31T00:22:44.034Z",
       "resolvedUrl": "https://www.cmhc-schl.gc.ca/en/index.cfm"
+    },
+    "careerCheck": {
+      "status": "reachable",
+      "http": 200,
+      "checkedAt": "2026-11-02T00:45:01.151Z",
+      "resolvedUrl": "https://careers.cmhc-schl.gc.ca/"
     }
   },
   {
@@ -9815,7 +9821,7 @@
     "roles": "Actuarial pricing; reserving; claims analytics; underwriting analytics; catastrophe risk",
     "country": "Canada",
     "reviewedAt": "2026-10-30",
-    "careerUrl": "https://www.partnerre.com/careers/",
+    "careerUrl": "https://careers.partnerre.com/",
     "id": "partnerre",
     "linkCheck": {
       "status": "reachable",
@@ -9827,7 +9833,7 @@
     "careerCheck": {
       "status": "reachable",
       "http": 200,
-      "checkedAt": "2026-10-31T00:25:16.283Z",
+      "checkedAt": "2026-11-02T00:45:01.151Z",
       "resolvedUrl": "https://careers.partnerre.com/"
     }
   },

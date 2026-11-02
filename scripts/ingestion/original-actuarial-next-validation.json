@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "company": "PartnerRe",
+      "board": "careers.partnerre.com",
+      "provider": "successfactors",
+      "fetched": 40,
+      "closed": 0,
+      "accepted": 1,
+      "checkedAt": "2026-11-02T00:45:01.151Z",
+      "error": null
+    },
+    {
+      "company": "CMHC",
+      "board": "careers.cmhc-schl.gc.ca",
+      "provider": "successfactors",
+      "fetched": 58,
+      "closed": 0,
+      "accepted": 0,
+      "checkedAt": "2026-11-02T00:45:01.151Z",
+      "error": null
+    }
+  ],
+  "verification": {
+    "verifiedSourceCount": 2,
+    "sourceCheckpointsVerified": true,
+    "beforeSources": 232,
+    "afterSources": 234,
+    "reusedFirstPayload": false,
+    "verifiedAt": "2026-11-02T00:45:07.232Z",
+    "beforeJobs": 177,
+    "afterJobs": 178,
+    "newJobs": 1,
+    "existingIdsAndFirstIngestedPreserved": true,
+    "identicalReplayStable": true,
+    "personalRecordCountsUnchanged": true,
+    "uniqueFingerprints": true
+  },
+  "existingSourcesPreserved": true
+}

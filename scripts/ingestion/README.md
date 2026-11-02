@@ -175,3 +175,7 @@ by the normal Canada filter. Existing Workday sources retain the unfiltered
 search behavior and their original registry entries. All six boards passed live
 writes/replay; current matching counts are Aon 2, Swiss Re 1, others 0. School term
 and academic requirements remain to be checked per posting.
+
+## Original actuarial follow-up (November 1, 2026, Toronto)
+
+PartnerRe and CMHC added using the existing SuccessFactors adapter, scope `original-actuarial-next`. All previous 232 source entries preserved exactly. Live reads: PartnerRe 40 fetched / 1 accepted; CMHC 58 / 0. Real-write and identical replay verified one new job (177 to 178), stable existing IDs/first-ingested dates and unchanged personal records. Original-directory coverage is now 75/288; CIA-evidenced coverage 32/85. Current role eligibility and term must be checked separately. Registry changes must be pushed before the cloud schedule includes these boards.
