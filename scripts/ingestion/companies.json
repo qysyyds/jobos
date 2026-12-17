@@ -2613,8 +2613,8 @@
   {
     "name": "Cribl",
     "website": "https://boards.greenhouse.io/cribl",
-    "careerUrl": "https://boards.greenhouse.io/cribl",
-    "provider": "greenhouse",
+    "careerUrl": "https://jobs.ashbyhq.com/cribl",
+    "provider": "ashby",
     "board": "cribl",
     "scope": "canada-scale",
     "studentOnly": true,
@@ -2622,7 +2622,7 @@
     "industry": "Canadian data and quantitative opportunities",
     "discoverySource": "https://github.com/haoawake/career-radar",
     "directoryMatch": false,
-    "sourceEvidence": "https://boards-api.greenhouse.io/v1/boards/cribl/jobs",
+    "sourceEvidence": "https://api.ashbyhq.com/posting-api/job-board/cribl",
     "canadaCount": 1,
     "internshipsOnly": true
   },
@@ -3420,7 +3420,8 @@
     "internshipsOnly": true,
     "relevantOnly": true,
     "originalDirectoryId": "swiss-re",
-    "sourceEvidence": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+    "sourceEvidence": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "searchPath": "/search/?q=&optionsFacetsDD_country=CA&startrow=0"
   },
   {
     "name": "Zurich",
@@ -3434,7 +3435,8 @@
     "internshipsOnly": true,
     "relevantOnly": true,
     "originalDirectoryId": "zurich",
-    "sourceEvidence": "https://www.cia-ica.ca/actuaries/actuarial-employers/"
+    "sourceEvidence": "https://www.cia-ica.ca/actuaries/actuarial-employers/",
+    "searchPath": "/search/?q=&optionsFacetsDD_country=CA&startrow=0"
   },
   {
     "name": "PartnerRe",
@@ -3553,6 +3555,7 @@
     "careerUrl": "https://jobs.bombardier.com/",
     "provider": "sap-unify",
     "board": "jobs.bombardier.com",
+    "searchLocation": "Canada",
     "scope": "actuarial-remaining-platforms",
     "studentOnly": true,
     "internshipsOnly": true,

@@ -1,6 +1,7 @@
 // Trusted local/backend command only. Never import this module into the Next.js client.
 import {createClient} from '@supabase/supabase-js';
-import {readFile} from 'node:fs/promises';
+import {saveLeads,accessIssue} from './public-index.mjs';
+import {readFile,appendFile} from 'node:fs/promises';
 import {ingestionDir,parseShard} from './selection.mjs';
 import {resolve} from 'node:path';
 import {stableId} from './pipeline.mjs';
@@ -24,16 +25,27 @@ if(!reuse&&!args.includes('--scope')&&!args.includes('--provider')&&(parseShard(
  try{await import('./data-sync.mjs');console.log('Data internship refresh finished');}
  catch(e){console.error('Data internship refresh failed:',e.message);process.exitCode=1;}
 }
-if(!reuse)await import('./fetch.mjs');
+if(!reuse){process.env.JOBOS_SYNC_DRIVER='1';await import('./fetch.mjs');}
 const {fetchedAt,batches}=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
 if(reuse&&(!Number.isFinite(Date.parse(fetchedAt))||Date.now()-Date.parse(fetchedAt)>3600000)){console.error('Replay payload is older than one hour. Fetch again before syncing.');process.exit(1);}
 function checked(result){if(result.error)throw new Error(result.error.message);return result.data;}
+let complete=0,blocked=0,failures=0,leads=0;
+const warnings=[];
 for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
  try{
   const companyId=stableId(`company:${company.website}`);
   checked(await db.from('companies').upsert({id:companyId,name:company.name,website:company.website,career_url:company.careerUrl,...(company.industry?{industry:company.industry}:{})},{onConflict:'id'}));
   const source=checked(await db.from('job_sources').upsert({id:stableId(`source:${company.provider}:${company.board}`),company_id:companyId,provider:company.provider,board_key:company.board,career_url:company.careerUrl,last_checked_at:fetchedAt},{onConflict:'provider,board_key'}).select('id').single());
   sourceId=source.id;
+  if(error&&accessIssue(company,error)){
+   const n=await saveLeads(db,company,companyId,fetchedAt);
+   const warning=error+(n?' | '+n+' unverified index leads':'');
+   checked(await db.from('job_sources').update({last_error:warning}).eq('id',sourceId));
+   blocked++;leads+=n;
+   warnings.push(company.name+' · '+warning);
+   console.warn('::warning::'+company.name+' · '+warning);
+   continue;
+  }
   if(error)throw new Error(error);
   for(let offset=0;offset<jobs.length;offset+=100){
    const chunk=jobs.slice(offset,offset+100);
@@ -43,6 +55,16 @@ for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
    checked(await db.from('job_source_records').upsert(chunk.map(j=>({source_id:sourceId,external_id:j.externalId,job_id:j.id,source_url:j.url,last_seen_at:fetchedAt})),{onConflict:'source_id,external_id'}));
   }
   checked(await db.from('job_sources').update({last_success_at:fetchedAt,last_error:null}).eq('id',sourceId));
+  complete++;
+  if(company.provider==='ashby'&&company.board==='cribl'){
+   checked(await db.from('job_sources').update({enabled:false}).eq('provider','greenhouse').eq('board_key','cribl'));
+  }
   console.log(`${company.name}: synced ${jobs.length} jobs`);
- }catch(e){if(sourceId)await db.from('job_sources').update({last_error:String(e.message).slice(0,1000)}).eq('id',sourceId);console.error(`${company.name}: sync failed; last successful checkpoint retained`);process.exitCode=1;}
+ }catch(e){failures++;if(sourceId)await db.from('job_sources').update({last_error:String(e.message).slice(0,1000)}).eq('id',sourceId);console.error(`${company.name}: sync failed; last successful checkpoint retained · ${String(e.message).slice(0,150)}`);process.exitCode=1;}
 }
+
+const summary=`Direct success ${complete}/${batches.length} · Access blocked ${blocked} · Other failures ${failures} · Unverified leads ${leads}`;
+console.log(summary);
+if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,
+ '### '+summary+'\n\n'+warnings.map(x=>'- '+x).join('\n')+'\n');
+if(!complete||failures)process.exitCode=1;

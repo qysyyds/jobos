@@ -58,4 +58,4 @@ await writeFile(resolve(dir,'latest.sql'),`-- Public ATS catalog fetched ${now}.
 await writeFile(resolve(dir,'latest-batches.json'),JSON.stringify({fetchedAt:now,batches:results.map(({company,jobs,error})=>({company,jobs,error}))}));
 await writeFile(resolve(dir,'latest-report.json'),JSON.stringify(results.map(r=>r.report),null,2)+'\n');
 console.log(JSON.stringify({report:results.map(r=>r.report),sqlFile:'work/ingestion/latest.sql'},null,2));
-if(results.some(r=>r.error))process.exitCode=1;
+if(!process.env.JOBOS_SYNC_DRIVER&&results.some(r=>r.error))process.exitCode=1;

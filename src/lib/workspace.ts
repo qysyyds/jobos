@@ -26,7 +26,7 @@ export async function loadWorkspace() {
     db.from('user_job_states').select('job_id,ignored_at').eq('user_id',user.id),
     db.from('applications').select('id,job_id,status,notes,applied_at').eq('user_id',user.id).order('created_at',{ascending:false}),
     db.from('application_events').select('id,application_id,type,from_status,to_status,note,occurred_at').eq('user_id',user.id).order('occurred_at',{ascending:true}),
-    db.from('job_sources').select('id,company_id,provider,board_key,last_checked_at,last_success_at,last_error')
+    db.from('job_sources').select('id,company_id,provider,board_key,last_checked_at,last_success_at,last_error').eq('enabled',true)
   ]);
   for(const r of results) if(r.error) throw new Error(r.error.message);
   return {userId:user.id,jobs:results[0].data as CatalogJob[], companies:results[1].data as {id:string;name:string;industry:string|null}[],saved:results[2].data as Saved[],states:results[3].data as State[],applications:results[4].data as TrackedApplication[],events:results[5].data as History[],sources:results[6].data as {id:string;company_id:string;provider:string;board_key:string;last_checked_at:string|null;last_success_at:string|null;last_error:string|null}[]};

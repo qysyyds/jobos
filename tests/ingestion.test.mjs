@@ -255,3 +255,28 @@ test('Discover maps aliases and shared sources explicitly without guessing unmat
 test('Discover classifies actual jobs independently of employer interests and benefits boilerplate',async()=>{
  const {jobRoleIds,matchesDiscoverTaxonomy}=await import('../src/lib/discover-taxonomy.mjs');const meta={name:'Insurer',affiliation:'actuarial',sectors:['Insurance & reinsurance'],shared:false,matched:true};const job={title:'Software Engineering Intern',category:'Other',location:'Toronto',description:'Pension and health benefits are provided.'};assert.equal(jobRoleIds(job).includes('pension'),false);assert.equal(jobRoleIds(job).includes('actuarial'),false);const f={affiliation:'actuarial',sector:'Insurance & reinsurance',role:'unclassified',query:'Toronto'};assert.equal(matchesDiscoverTaxonomy(job,meta,f),true);assert.equal(matchesDiscoverTaxonomy(job,meta,{...f,role:'actuarial'}),false);assert.equal(matchesDiscoverTaxonomy(job,{...meta,sectors:[]},{...f,sector:'unmatched'}),true);assert.ok(jobRoleIds({...job,title:'Financial Analyst',category:'Finance'}).includes('finance'));assert.equal(jobRoleIds({...job,title:'Financial Analyst',category:'Finance'}).includes('investment'),false);
 });
+
+test('Workday stops on interactive verification and respects long Retry-After',async()=>{
+ const {request}=await import('../scripts/ingestion/workday.mjs');
+ let calls=0;
+ await assert.rejects(request('https://example.org',null,async()=>{
+  calls++;return new Response('Security Check',{status:429,headers:{'content-type':'text/html'}});
+ }),/browser verification/);
+ await assert.rejects(request('https://example.org',null,async()=>{
+  calls++;return new Response('',{status:429,headers:{'retry-after':'120'}});
+ }),/retry after 120/);
+ assert.equal(calls,2);
+});
+test('Index leads require a configured employer, public Canadian posting and current term',async()=>{
+ const {indexJobs,accessIssue}=await import('../scripts/ingestion/public-index.mjs');
+ const c={provider:'workday',board:'demo/wd3/Campus',website:'https://example.org'};
+ const row={role:'Actuarial Analyst Intern',location:'Toronto, Canada',status:'open',term:'Summer 2027',link:'https://demo.wd3.myworkdayjobs.com/Campus/job/Toronto/Analyst_R-0000195011-1',date_posted:'2026-12-10'};
+ const now='2026-12-17T00:00:00Z';
+ const jobs=indexJobs(c,[row,row],now);
+ assert.equal(jobs.length,1);assert.equal(jobs[0].externalId,'R-0000195011');
+ for(const change of [{status:'closed'},{link:row.link.replace('demo','evil')},{link:row.link.replace('Campus','Privileged')},{location:'New York'},{term:'Summer 2026'},{date_posted:'2026-01-01'}])
+  assert.equal(indexJobs(c,[{...row,...change}],now).length,0);
+ assert.equal(accessIssue(c,'Workday HTTP 429'),true);
+ assert.equal(accessIssue(c,'Workday repeated a page'),false);
+ assert.equal(accessIssue(c,'Workday HTTP 500'),false);
+});

@@ -10,11 +10,16 @@ export function workdayBoard(board){
  const origin=`https://${tenant}.${pod}.myworkdayjobs.com`;
  return {tenant,pod,site,origin,root:`${origin}/wday/cxs/${tenant}/${site}`,career:`${origin}/${site}`};
 }
-async function request(url,body){
+export async function request(url,body,send=fetch){
+
  for(let attempt=0;attempt<2;attempt++){
   let r;
-  try{r=await fetch(url,{method:body?'POST':'GET',headers:{Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(15000)});}catch(e){if(attempt===1)throw e;await pause(1000);continue;}
-  if((r.status===429||r.status>=500)&&attempt===0){const delay=Number(r.headers.get('retry-after')||1);if(delay>30)throw new Error(`Workday rate limited; retry after ${delay}s`);await pause(Math.max(1000,delay*1000));continue;}
+  try{r=await send(url,{method:body?'POST':'GET',headers:{Accept:'application/json',...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(15000)});}catch(e){if(attempt===1)throw e;await pause(1000);continue;}
+  if(r.status===429&&r.headers.get('content-type')?.includes('text/html')){
+   const page=await r.text();
+   if(/Security Check|Enable JavaScript and cookies|_cf_chl_opt/i.test(page))throw new Error('Workday HTTP 429: browser verification required');
+  }
+  if((r.status===429||r.status>=500)&&attempt===0){const header=r.headers.get('retry-after')||'3';const delay=/^\d+$/.test(header)?Number(header):Math.ceil((Date.parse(header)-Date.now())/1000);if(!Number.isFinite(delay))throw new Error('Workday HTTP '+r.status);if(delay>30)throw new Error(`Workday HTTP ${r.status}; retry after ${delay}s`);await pause(Math.max(1000,delay*1000));continue;}
   if(!r.ok)throw new Error(`Workday HTTP ${r.status}`);
   return r.json();
  }
