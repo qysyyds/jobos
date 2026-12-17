@@ -1,0 +1,19 @@
+import Link from 'next/link';
+import {Card} from '@/components/ui/card';
+import {Button} from '@/components/ui/button';
+import {ROLE_CATEGORIES,SECTOR_LABELS} from '@/lib/employer-taxonomy.mjs';
+type Props={affiliation:string;sector:string;role:string;query:string;company:string;type:string;pendingOnly:boolean;studyOnly:boolean;samples:boolean;ignored:boolean;companies:{id:string;name:string}[];onAffiliation:(v:string)=>void;onSector:(v:string)=>void;onRole:(v:string)=>void;onQuery:(v:string)=>void;onCompany:(v:string)=>void;onType:(v:string)=>void;onPending:(v:boolean)=>void;onStudy:(v:boolean)=>void;onSamples:(v:boolean)=>void;onIgnored:(v:boolean)=>void;onReset:()=>void};
+const style='w-full rounded-lg border border-border bg-white p-3 text-sm';
+export function DiscoverFilters(p:Props){return <Card className="mb-5">
+ <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="font-semibold">筛选岗位</h2><Button size="sm" variant="ghost" onClick={p.onReset}>清除筛选</Button></div>
+ <div className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+  <label className="space-y-2 text-sm font-medium"><span>1 · 雇主精算关联</span><select aria-label="Discover actuarial affiliation" className={style} value={p.affiliation} onChange={e=>p.onAffiliation(e.target.value)}><option value="all">全部雇主</option><option value="actuarial">精算雇主 · CIA列名／共享板关联</option><option value="other">其他相关／待核实</option></select></label>
+  <label className="space-y-2 text-sm font-medium"><span>2 · 公司类型</span><select aria-label="Discover company sector" className={style} value={p.sector} onChange={e=>p.onSector(e.target.value)}><option value="all">全部公司类型</option>{Object.entries(SECTOR_LABELS).map(([id,label])=><option key={id} value={id}>{label}</option>)}<option value="unmatched">未匹配目录类型</option></select></label>
+  <label className="space-y-2 text-sm font-medium"><span>3 · 实际岗位方向</span><select aria-label="Discover role direction" className={style} value={p.role} onChange={e=>p.onRole(e.target.value)}><option value="all">全部岗位方向</option>{ROLE_CATEGORIES.map(r=><option key={r.id} value={r.id}>{r.label}</option>)}<option value="unclassified">方向待核实</option></select></label>
+  <label className="space-y-2 text-sm font-medium"><span>搜索岗位、公司或地点</span><input aria-label="Search jobs" className={style} placeholder="例如：actuarial、Definity、Toronto、养老金" value={p.query} onChange={e=>p.onQuery(e.target.value)}/></label>
+  <label className="space-y-2 text-sm font-medium"><span>具体雇主</span><select aria-label="Company" className={style} value={p.company} onChange={e=>p.onCompany(e.target.value)}><option value="all">全部有岗位记录的雇主</option>{p.companies.map(c=><option key={c.id} value={c.id}>{c.name}</option>)}</select></label>
+  <label className="space-y-2 text-sm font-medium"><span>岗位类型</span><select aria-label="Employment type" className={style} value={p.type} onChange={e=>p.onType(e.target.value)}><option value="all">全部类型</option><option value="co-op">Co-op</option><option value="internship">Internship</option></select></label>
+ </div>
+ <div className="mt-4 flex flex-wrap gap-4 text-sm"><label className="flex items-center gap-2"><input type="checkbox" checked={p.pendingOnly} onChange={e=>p.onPending(e.target.checked)}/>仅待投岗位</label><label className="flex items-center gap-2"><input type="checkbox" checked={p.studyOnly} onChange={e=>p.onStudy(e.target.checked)}/>仅精算／统计相关实习</label><label className="flex items-center gap-2"><input type="checkbox" checked={p.ignored} onChange={e=>p.onIgnored(e.target.checked)}/>显示已忽略</label><label className="flex items-center gap-2"><input type="checkbox" checked={p.samples} onChange={e=>p.onSamples(e.target.checked)}/>包含示例岗位</label></div>
+ <p className="mt-4 text-xs leading-5 text-muted-foreground">公司分类与 <Link href="/employers" className="text-primary underline">雇主目录</Link> 共用。岗位方向按职位标题和已入库类别识别，可有多个方向；不会把保险公司的所有岗位都当作精算岗。其他／待核实不等于公司没有精算业务。</p>
+ </Card>;}

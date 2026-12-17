@@ -1,7 +1,7 @@
 // Trusted local/backend command only. Never import this module into the Next.js client.
 import {createClient} from '@supabase/supabase-js';
 import {readFile} from 'node:fs/promises';
-import {ingestionDir} from './selection.mjs';
+import {ingestionDir,parseShard} from './selection.mjs';
 import {resolve} from 'node:path';
 import {stableId} from './pipeline.mjs';
 const url=process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -18,6 +18,12 @@ const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false
 const check=await db.from('job_sources').select('id').limit(1);
 if(check.error){console.error(`Database connection failed: ${check.error.code}`);process.exit(1);}
 const reuse=process.argv.includes('--reuse');
+// Run once per scheduled catalog refresh, independent of Workday availability.
+const args=process.argv.slice(2);
+if(!reuse&&!args.includes('--scope')&&!args.includes('--provider')&&(parseShard(args)?.index??0)===0){
+ try{await import('./data-sync.mjs');console.log('Data internship refresh finished');}
+ catch(e){console.error('Data internship refresh failed:',e.message);process.exitCode=1;}
+}
 if(!reuse)await import('./fetch.mjs');
 const {fetchedAt,batches}=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
 if(reuse&&(!Number.isFinite(Date.parse(fetchedAt))||Date.now()-Date.parse(fetchedAt)>3600000)){console.error('Replay payload is older than one hour. Fetch again before syncing.');process.exit(1);}

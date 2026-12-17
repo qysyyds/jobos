@@ -17,6 +17,7 @@ export const ROLE_CATEGORIES=[
  {id:'investment',label:'投资／量化／ALM',pattern:/investment|portfolio|quantitative|\bALM\b/i},
  {id:'policy',label:'政策／经济研究',pattern:/policy|economic research/i},
  {id:'ai',label:'AI／机器学习／流程自动化',pattern:/\bAI\b|machine learning|automation/i},
+ {id:'finance',label:'财务／金融分析',pattern:/finance|financial|accounting|audit/i},
  {id:'benefits',label:'福利／健康咨询',pattern:/benefits|health analytics/i}
 ];
 export const foldEmployerText=s=>String(s).normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
