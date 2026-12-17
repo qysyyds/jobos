@@ -31,7 +31,16 @@ export function parseSuccessFactorsDetail(html,list){
  const posted=values('datePosted')[0]||null;
  return {raw:{location,publishedAt:posted},normalized:{jobId:list.id,title:text(title),description:DomUtils.textContent(description).trim(),employmentType:'',location,applyUrl:list.url,jobUrl:list.url}};
 }
-async function get(url){const r=await fetch(url,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error(`SuccessFactors HTTP ${r.status}`);return r.text();}
+async function get(url){
+ for(let attempt=0;attempt<3;attempt++){
+  let r;
+  try{r=await fetch(url,{signal:AbortSignal.timeout(20000)});}
+  catch(e){if(attempt===2)throw Error('SuccessFactors network '+(e.cause?.code||e.message));}
+  if(r?.ok)return r.text();
+  if(r&&(r.status<500||attempt===2))throw Error('SuccessFactors HTTP '+r.status);
+  await new Promise(resolve=>setTimeout(resolve,1500*2**attempt));
+ }
+}
 export async function fetchSuccessFactors(company){
  if(!/^[a-z0-9.-]+$/.test(company.board))throw new Error('Invalid SuccessFactors host');
  const origin=`https://${company.board}`;const search=new URL(company.searchPath||'/search/?q=&startrow=0',origin);if(search.origin!==origin||!/^\/(?:[a-zA-Z0-9_-]+\/)?search\/$/.test(search.pathname))throw new Error('Untrusted SuccessFactors search path');let url=search.href,expected=null;const seenPages=new Set(),jobs=new Map();
@@ -39,7 +48,23 @@ export async function fetchSuccessFactors(company){
   if(page>=100||seenPages.has(url))throw new Error('SuccessFactors repeated page or pagination cap');seenPages.add(url);
   const d=parseSuccessFactorsList(await get(url),url);if(expected===null)expected=d.total;
   for(const j of d.jobs)jobs.set(j.id,j);
-  url=d.next;
+  if(d.next&&company.board==='jobs.scotiabank.com'){
+   const next=new URL(d.next),offset=Number(new URL(url).searchParams.get('startrow'));
+   next.searchParams.set('startrow',String(offset+18));
+   url=offset+d.jobs.length>=d.total?null:next.href;
+  }else url=d.next;
+ }
+ if(jobs.size<expected&&company.board==='jobs.scotiabank.com'){
+  // Reconcile boundary moves in a live board using the reverse ordering.
+  const reverse=new URL(search);
+  reverse.searchParams.set('sortColumn','referencedate');
+  reverse.searchParams.set('sortDirection','asc');
+  for(let offset=0;offset<expected&&offset<2000;offset+=22){
+   reverse.searchParams.set('startrow',String(offset));
+   const d=parseSuccessFactorsList(await get(reverse.href),reverse.href);
+   for(const j of d.jobs)jobs.set(j.id,j);
+   if(!d.next||jobs.size>=expected)break;
+  }
  }
  if(jobs.size<expected)throw new Error('SuccessFactors incomplete listing');
  const entries=[];

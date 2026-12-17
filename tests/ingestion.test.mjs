@@ -280,3 +280,9 @@ test('Index leads require a configured employer, public Canadian posting and cur
  assert.equal(accessIssue(c,'Workday repeated a page'),false);
  assert.equal(accessIssue(c,'Workday HTTP 500'),false);
 });
+test('Employer portal parsing handles nested JSON and ignores trailing scripts',async()=>{
+ const {parseSearch}=await import('../scripts/ingestion/employer-search.mjs');
+ const jobs=[{title:'Analyst ] " Canada',locations:[['Toronto']]}];
+ assert.deepEqual(parseSearch('window.data='+JSON.stringify({totalHits:1,data:{jobs}})+';'),{jobs,total:1});
+ assert.throws(()=>parseSearch('Security Check'));
+});

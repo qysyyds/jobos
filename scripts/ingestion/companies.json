@@ -3466,6 +3466,7 @@
     "careerUrl": "https://jobs.scotiabank.com/",
     "provider": "successfactors",
     "board": "jobs.scotiabank.com",
+    "searchPath": "/search/?q=&optionsFacetsDD_country=CA&startrow=0",
     "scope": "original-actuarial-bulk",
     "studentOnly": true,
     "internshipsOnly": true,

@@ -1,5 +1,6 @@
 // Trusted local/backend command only. Never import this module into the Next.js client.
 import {createClient} from '@supabase/supabase-js';
+import {portalJobs} from './employer-search.mjs';
 import {saveLeads,accessIssue} from './public-index.mjs';
 import {readFile,appendFile} from 'node:fs/promises';
 import {ingestionDir,parseShard} from './selection.mjs';
@@ -29,7 +30,7 @@ if(!reuse){process.env.JOBOS_SYNC_DRIVER='1';await import('./fetch.mjs');}
 const {fetchedAt,batches}=JSON.parse(await readFile(resolve(ingestionDir(process.argv.slice(2)),'latest-batches.json'),'utf8'));
 if(reuse&&(!Number.isFinite(Date.parse(fetchedAt))||Date.now()-Date.parse(fetchedAt)>3600000)){console.error('Replay payload is older than one hour. Fetch again before syncing.');process.exit(1);}
 function checked(result){if(result.error)throw new Error(result.error.message);return result.data;}
-let complete=0,blocked=0,failures=0,leads=0;
+let supplemental=0,complete=0,blocked=0,failures=0,leads=0;
 const warnings=[];
 for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
  try{
@@ -38,8 +39,25 @@ for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
   const source=checked(await db.from('job_sources').upsert({id:stableId(`source:${company.provider}:${company.board}`),company_id:companyId,provider:company.provider,board_key:company.board,career_url:company.careerUrl,last_checked_at:fetchedAt},{onConflict:'provider,board_key'}).select('id').single());
   sourceId=source.id;
   if(error&&accessIssue(company,error)){
+   let official=[];
+   try{official=await portalJobs(company,fetchedAt)}
+   catch(e){console.warn('::warning::'+company.name+' alternate portal unavailable: '+e.message)}
+   for(const j of official){
+    const expiry=new Date(Date.parse(fetchedAt)+72*3600000).toISOString();
+    const row={company_id:companyId,title:j.title,location:j.location,category:j.category,
+     employment_type:j.employmentType,description:j.description,apply_url:j.url,posted_at:j.postedAt,
+     last_seen_at:fetchedAt,deadline_at:j.deadline,expires_at:j.deadline&&j.deadline<expiry?j.deadline:expiry,is_active:true};
+    const old=checked(await db.from('jobs').select('id,ingested_at,deadline_at').eq('id',j.id).maybeSingle());
+    if(old?.deadline_at&&!j.deadline){
+     if(Date.parse(old.deadline_at)<Date.parse(fetchedAt))continue;
+     row.deadline_at=old.deadline_at;
+     if(Date.parse(old.deadline_at)<Date.parse(expiry))row.expires_at=old.deadline_at;
+    }
+    checked(await db.from('jobs').upsert({...row,id:j.id,ingested_at:old?.ingested_at||fetchedAt,fingerprint:j.fingerprint},{onConflict:'id'}));
+    supplemental++;
+   }
    const n=await saveLeads(db,company,companyId,fetchedAt);
-   const warning=error+(n?' | '+n+' unverified index leads':'');
+   const warning=error+(official.length?' | '+official.length+' official portal matches':'')+(n?' | '+n+' unverified index leads':'');
    checked(await db.from('job_sources').update({last_error:warning}).eq('id',sourceId));
    blocked++;leads+=n;
    warnings.push(company.name+' · '+warning);
@@ -63,7 +81,7 @@ for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
  }catch(e){failures++;if(sourceId)await db.from('job_sources').update({last_error:String(e.message).slice(0,1000)}).eq('id',sourceId);console.error(`${company.name}: sync failed; last successful checkpoint retained · ${String(e.message).slice(0,150)}`);process.exitCode=1;}
 }
 
-const summary=`Direct success ${complete}/${batches.length} · Access blocked ${blocked} · Other failures ${failures} · Unverified leads ${leads}`;
+const summary=`Direct success ${complete}/${batches.length} · Access blocked ${blocked} · Other failures ${failures} · Official portal jobs ${supplemental} · Unverified leads ${leads}`;
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,
  '### '+summary+'\n\n'+warnings.map(x=>'- '+x).join('\n')+'\n');

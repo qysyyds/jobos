@@ -1,3 +1,4 @@
+import {parseSearch} from './employer-search.mjs';
 import {createClient} from '@supabase/supabase-js';
 import {stableId} from './pipeline.mjs';
 import {parseSuccessFactorsDetail} from './successfactors.mjs';
@@ -43,18 +44,7 @@ async function rbc(){
  const seen=new Set();
  for(let from=0;from<600;){
   const html=await read('https://jobs.rbc.com/ca/en/featuredopportunities/student-early-talent-jobs?from='+from+'&rk=l-student-early-talent&s=1');
-  const m=html.match(/"totalHits":(\d+),"data":\{"jobs":/);
-  if(!m)throw Error('RBC page unavailable');
-  const part=html.slice(m.index+m[0].length);
-  let depth=0,quoted=false,i=0;
-  for(;i<part.length;i++){
-   const c=part[i];
-   if(quoted&&c==='\\'){i++;continue}
-   if(c==='"')quoted=!quoted;
-   if(!quoted&&c==='[')depth++;
-   if(!quoted&&c===']'&&!--depth)break;
-  }
-  const jobs=JSON.parse(part.slice(0,i+1));
+  const {jobs,total}=parseSearch(html);
   if(!jobs.length)throw Error('RBC pagination stopped');
 
   for(const j of jobs){
@@ -67,7 +57,7 @@ async function rbc(){
    if(end&&detail.includes('"applyUrl"'))await save('RBC',j.jobId,j.title,j.cityState,url,j.descriptionTeaser||'See RBC for requirements.',end,j.jobId.slice(2));
   }
   from+=jobs.length;
-  if(from>=Number(m[1])){if(seen.size<Number(m[1])*0.8)throw Error('RBC results incomplete');break;}
+  if(from>=total){if(seen.size<total*0.8)throw Error('RBC results incomplete');break;}
  }
  console.log('RBC unique listings',seen.size);
 }
