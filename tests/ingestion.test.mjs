@@ -286,3 +286,14 @@ test('Employer portal parsing handles nested JSON and ignores trailing scripts',
  assert.deepEqual(parseSearch('window.data='+JSON.stringify({totalHits:1,data:{jobs}})+';'),{jobs,total:1});
  assert.throws(()=>parseSearch('Security Check'));
 });
+test('Jibe retries only transient transport failures and never masks malformed JSON',async()=>{
+ const {readJibePage}=await import('../scripts/ingestion/jibe.mjs');
+ const {accessIssue}=await import('../scripts/ingestion/public-index.mjs');
+ let attempts=0;
+ const fail=()=>{attempts++;throw new Error('fetch failed',{cause:{code:'UND_ERR_CONNECT_TIMEOUT'}})};
+ const read=send=>readJibePage('https://example.org',1,send,async()=>{});
+ await assert.rejects(read(fail),e=>accessIssue({provider:'jibe'},e.message));
+ assert.equal(attempts,3);
+ assert.deepEqual(await read(()=>attempts===3?fail():Response.json({jobs:[]})),{jobs:[]});
+ await assert.rejects(read(()=>new Response('bad')),SyntaxError);
+});

@@ -81,7 +81,7 @@ for(const batch of batches){const {company,jobs,error}=batch;let sourceId;
  }catch(e){failures++;if(sourceId)await db.from('job_sources').update({last_error:String(e.message).slice(0,1000)}).eq('id',sourceId);console.error(`${company.name}: sync failed; last successful checkpoint retained · ${String(e.message).slice(0,150)}`);process.exitCode=1;}
 }
 
-const summary=`Direct success ${complete}/${batches.length} · Access blocked ${blocked} · Other failures ${failures} · Official portal jobs ${supplemental} · Unverified leads ${leads}`;
+const summary=`Direct success ${complete}/${batches.length} · Access unavailable ${blocked} · Other failures ${failures} · Official portal jobs ${supplemental} · Unverified leads ${leads}`;
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,
  '### '+summary+'\n\n'+warnings.map(x=>'- '+x).join('\n')+'\n');

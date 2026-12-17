@@ -47,6 +47,7 @@ export function loadIndex(){
 
 export function accessIssue(company,error){
  return company.provider==='workday'&&/^Workday HTTP (429|403)\b/.test(error)
+  || company.provider==='jibe'&&error.startsWith('Jibe connection unavailable after 3 attempts:')
   || company.provider==='ukg'&&/^UKG HTTP 403\b/.test(error);
 }
 export async function saveLeads(db,company,companyId,stamp){

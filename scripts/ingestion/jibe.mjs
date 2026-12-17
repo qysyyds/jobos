@@ -19,7 +19,7 @@ export function jibeIsPublic(j){return !(j.meta_data?.icims?.jps_is_public===fal
 export async function fetchJibe(company){
  if(!/^(?:jobs|careers)\.[a-z0-9.-]+$/.test(company.board))throw new Error('Invalid iCIMS/Jibe board host');
  const root=`https://${company.board}`;
- const list=await collectJibePages(async page=>{const r=await fetch(`${root}/api/jobs?page=${page}&limit=100&country=Canada`,{headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error(`iCIMS/Jibe HTTP ${r.status}`);return r.json();});
+ const list=await collectJibePages(page=>readJibePage(root,page));
  const entries=[];let closed=0;
  for(const j of list){
   if(!jibeIsPublic(j)){closed++;continue;}
@@ -30,4 +30,20 @@ export async function fetchJibe(company){
   entries.push({raw:{location,publishedAt:j.posted_date,workplaceType:j.location_type},normalized:{jobId:String(j.req_id),title:j.title,description,employmentType:j.employment_type||'',location,applyUrl:url,jobUrl:url}});
  }
  return {entries,fetched:list.length,closed};
+}
+
+export async function readJibePage(root,page,send=fetch,wait=ms=>new Promise(resolve=>setTimeout(resolve,ms))){
+ for(let attempt=0;attempt<3;attempt++){
+  try{
+   const r=await send(root+'/api/jobs?page='+page+'&limit=100&country=Canada',{
+    headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
+   if(!r.ok)throw Error('iCIMS/Jibe HTTP '+r.status);
+   return await r.json();
+  }catch(e){
+   const code=e.cause?.code||e.name;
+   if(!['UND_ERR_CONNECT_TIMEOUT','ETIMEDOUT','ECONNRESET','TimeoutError','EAI_AGAIN','UND_ERR_SOCKET'].includes(code))throw e;
+   if(attempt===2)throw Error('Jibe connection unavailable after 3 attempts: '+code);
+   await wait(1500*2**attempt);
+  }
+ }
 }
