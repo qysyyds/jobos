@@ -23,7 +23,7 @@ export function destination(raw){
  if(/\.(myworkdayjobs\.com|icims\.com|oraclecloud\.com|bamboohr\.com|applytojob\.com|greenhouse\.io)$/.test(u.hostname)||
  ['jobs.ashbyhq.com','careers.cn.ca','jobs.smartrecruiters.com','jobs.grainger.com','careers.arcresources.com','www.coveo.com','apply.workable.com','jobs.lever.co'].includes(u.hostname))return u.href;
 }
-export async function discovery(read,save){
+export async function discovery(read,save,coveoConfirmed=false){
  const seen=new Set(), errors=[];
  for(const group of ['Tech','Business','Finance']){
   try{
@@ -38,8 +38,12 @@ export async function discovery(read,save){
      if(r.status<300||r.status>=400)throw Error('redirect HTTP '+r.status);
      const url=destination(r.headers.get('location'));
      if(!url)continue;
-     if(/bhcd7JN3Lw|8827727002|61D0F5E0CF|kawartha\.bamboohr\.com\/careers\/(683|687|694)\b/.test(url))continue;
-     await save(j.name,j.key,j.title,j.city,url,'[Index] Coawp · '+group+' 加拿大实习清单。请在雇主官网确认是否仍开放、语言要求和任期。',null,url.includes('_R-4895')?'R-4895':'');
+     if(j.name==='Coveo'&&url==='https://www.coveo.com/en/company/careers/open-positions?gh_jid=8827727002'){
+      if(coveoConfirmed)continue;
+      j.key='cov8827727002';
+     }
+     if(/bhcd7JN3Lw|61D0F5E0CF|kawartha\.bamboohr\.com\/careers\/(683|687|694)\b/.test(url))continue;
+     await save(j.name,j.key,j.title,j.city,url,'[Index] Coawp · '+group+' 加拿大实习清单。请在雇主官网确认是否仍开放、语言要求和任期。',null,j.key==='cov8827727002'?'8827727002':url.includes('_R-4895')?'R-4895':'');
      seen.add(id);
     }catch(e){errors.push(j.name+' '+e.message)}
    }

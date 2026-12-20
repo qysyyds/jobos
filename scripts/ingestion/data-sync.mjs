@@ -106,10 +106,14 @@ async function validus(){
  const j=JSON.parse(await read('https://apply.workable.com/api/v2/accounts/validus-risk-management/jobs/61D0F5E0CF'));
  if(j.state==='published')await save('Validus','validus61',j.title,j.location.city+', ON','https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/',clean(j.description),null,'61D0F5E0CF');
 }
+let coveoConfirmed=false;
 async function coveo(){
  const url='https://www.coveo.com/en/company/careers/open-positions/8827727002?gh_jid=8827727002';
  const html=await read(url);
- if(/<title>Business Analysis Intern, Winter 2027/i.test(html))await save('Coveo','cov8827727002','Business Analysis Intern, Winter 2027','Montreal, QC',url,'Check language requirements and availability on Coveo.');
+ if(/Business Analysis Intern, Winter 2027/i.test(html)){
+  await save('Coveo','cov8827727002','Business Analysis Intern, Winter 2027','Montreal, QC',url,'Check language requirements and availability on Coveo.');
+  coveoConfirmed=true;
+ }
 }
 async function kawartha(){
  const root='https://kawartha.bamboohr.com/careers/';
@@ -117,7 +121,7 @@ async function kawartha(){
   if(['683','687','694'].includes(j.id)&&/Summer Student/i.test(j.jobOpeningName))await save('Kawartha Dairy','kw'+j.id,j.jobOpeningName+' · Summer 2027',j.location.city+', '+j.location.state,root+j.id,'Confirm dates on employer site.');
  }
 }
-async function indexes(){await discovery(read,save)}
+async function indexes(){await discovery(read,save,coveoConfirmed)}
 for(const run of [techInsights,validus,coveo,kawartha,indexes,fan,teck,celestica,rbc]){
  try{await run()}catch(e){console.error(run.name,e.message);process.exitCode=1}
 }
