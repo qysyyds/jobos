@@ -297,3 +297,21 @@ test('Jibe retries only transient transport failures and never masks malformed J
  assert.deepEqual(await read(()=>attempts===3?fail():Response.json({jobs:[]})),{jobs:[]});
  await assert.rejects(read(()=>new Response('bad')),SyntaxError);
 });
+
+test('Canadian data discovery keeps 4-month summer and 8-month winter listings and validates destinations',async()=>{
+ const {candidates,destination}=await import('../scripts/ingestion/data-discovery.mjs');
+ const row='| **Example** | Data Analyst, Intern | Toronto, ON | Winter 2027<br><sub>8 months</sub> | Dec 6 | https://coawp.com/go/2e93ef89-5e13-49d7-b6f8-a2cfc5ed557b?from=github-tech |';
+ assert.equal(candidates(row).length,1);
+ assert.equal(candidates(row.replace('Winter','Summer')).length,0);
+ assert.equal(candidates(row.replace('Winter','Summer').replace('8 months','4 months')).length,1);
+ assert.equal(candidates(row.replace('2027','2026')).length,0);
+ assert.equal(destination('https://evilmyworkdayjobs.com/job'),undefined);
+ assert.equal(destination('https://x.myworkdayjobs.com/job'),'https://x.myworkdayjobs.com/job');
+});
+test('Known Jibe redirects are reported as access issues, unexpected HTML still fails',async()=>{
+ const {readJibePage}=await import('../scripts/ingestion/jibe.mjs');
+ const {accessIssue}=await import('../scripts/ingestion/public-index.mjs');
+ const send=async()=>({ok:true,redirected:true,headers:new Headers({'content-type':'text/html'}),url:'https://ajg.ssogen.com/jobs/'});
+ await assert.rejects(readJibePage('test',1,send),e=>accessIssue({provider:'jibe'},e.message));
+ assert.equal(accessIssue({provider:'jibe'},'Unexpected token <'),false);
+});

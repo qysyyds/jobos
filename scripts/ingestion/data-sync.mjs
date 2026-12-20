@@ -86,6 +86,38 @@ async function celestica(){
   if(start)await save('Celestica','cel'+id,j.title+' · '+(/jan|winter/i.test(start)?'Winter':'Summer')+' 2027','Toronto, ON',url,j.description,null,id);
  }
 }
-for(const run of [fan,teck,celestica,rbc]){
+import {discovery} from './data-discovery.mjs';
+async function techInsights(){
+ const base='https://techinsights.applytojob.com/apply';
+ const board=await read(base);
+ const links=new Set([...board.matchAll(/href="(https:\/\/techinsights\.applytojob\.com\/apply\/[a-z0-9]+\/[^"]+)"/gi)].map(m=>m[1]));
+ if(!links.size)throw Error('Missing job links');
+ for(const url of links){
+  if(!/data|analytics|business-analy|insights-/i.test(url.split('/').at(-1))||!/intern|co-?op/i.test(url))continue;
+  const page=await read(url);
+  for(const m of page.matchAll(/type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
+   const j=JSON.parse(m[1]),a=j.jobLocation?.address;
+   if(j['@type']!=='JobPosting'||!focus.test(j.title)||!page.includes('form_submit_new_resume')||! /^(ON|QC|BC|AB|NS|MB|SK|NB|NL|PE)$/.test(a?.addressRegion))continue;
+   await save('TechInsights','tech-'+url.split('/').at(-2),j.title,a.addressLocality+', '+a.addressRegion,url,clean(j.description));
+  }
+ }
+}
+async function validus(){
+ const j=JSON.parse(await read('https://apply.workable.com/api/v2/accounts/validus-risk-management/jobs/61D0F5E0CF'));
+ if(j.state==='published')await save('Validus','validus61',j.title,j.location.city+', ON','https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/',clean(j.description),null,'61D0F5E0CF');
+}
+async function coveo(){
+ const url='https://www.coveo.com/en/company/careers/open-positions/8827727002?gh_jid=8827727002';
+ const html=await read(url);
+ if(/<title>Business Analysis Intern, Winter 2027/i.test(html))await save('Coveo','cov8827727002','Business Analysis Intern, Winter 2027','Montreal, QC',url,'Check language requirements and availability on Coveo.');
+}
+async function kawartha(){
+ const root='https://kawartha.bamboohr.com/careers/';
+ for(const j of JSON.parse(await read(root+'list')).result){
+  if(['683','687','694'].includes(j.id)&&/Summer Student/i.test(j.jobOpeningName))await save('Kawartha Dairy','kw'+j.id,j.jobOpeningName+' · Summer 2027',j.location.city+', '+j.location.state,root+j.id,'Confirm dates on employer site.');
+ }
+}
+async function indexes(){await discovery(read,save)}
+for(const run of [techInsights,validus,coveo,kawartha,indexes,fan,teck,celestica,rbc]){
  try{await run()}catch(e){console.error(run.name,e.message);process.exitCode=1}
 }

@@ -1,7 +1,7 @@
 import { createClient } from '@/lib/supabase/client';
 export const statuses = ['draft','applied','screening','assessment','interview','offer','rejected','withdrawn'] as const;
 export type Status = typeof statuses[number];
-export type CatalogJob = {id:string; title:string; location:string; workplace:string; employment_type:string; description:string; apply_url:string; company_id:string; posted_at:string|null; last_seen_at:string; category:string|null; is_active:boolean; deadline_at:string|null; expires_at:string|null};
+export type CatalogJob = {id:string; title:string; location:string; workplace:string; employment_type:string; description:string; apply_url:string; company_id:string; posted_at:string|null; last_seen_at:string; ingested_at?:string; category:string|null; is_active:boolean; deadline_at:string|null; expires_at:string|null};
 export type Saved = {job_id:string};
 export type State = {job_id:string; ignored_at:string|null};
 export type TrackedApplication = {id:string; job_id:string; status:Status; notes:string; applied_at:string|null};

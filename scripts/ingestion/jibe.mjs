@@ -38,6 +38,10 @@ export async function readJibePage(root,page,send=fetch,wait=ms=>new Promise(res
    const r=await send(root+'/api/jobs?page='+page+'&limit=100&country=Canada',{
     headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
    if(!r.ok)throw Error('iCIMS/Jibe HTTP '+r.status);
+   if(r.redirected&&r.headers.get('content-type')?.includes('text/html')&&
+      /^https:\/\/(www\.aon\.com\/en\/about\/careers|ajg\.ssogen\.com\/jobs)\/?(?:[?#]|$)/.test(r.url)){
+    throw Error('Jibe redirected to unavailable careers page: '+new URL(r.url).hostname);
+   }
    return await r.json();
   }catch(e){
    const code=e.cause?.code||e.name;
