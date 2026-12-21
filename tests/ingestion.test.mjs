@@ -315,3 +315,11 @@ test('Known Jibe redirects are reported as access issues, unexpected HTML still 
  await assert.rejects(readJibePage('test',1,send),e=>accessIssue({provider:'jibe'},e.message));
  assert.equal(accessIssue({provider:'jibe'},'Unexpected token <'),false);
 });
+
+test('cloud feed enforces platform, term, freshness and destination',async()=>{
+ const {parseFeed}=await import('../scripts/ingestion/cloud-index.mjs');
+ const xml='<rss><item><title>Winter 2027 Data Analyst Co-op - Indeed</title><source url="https://ca.indeed.com">Indeed</source><pubDate>2026-12-15</pubDate><link>https://news.google.com/rss/articles/abc?oc=5</link></item></rss>';
+ const parse=x=>parseFeed(x,'Indeed',Date.parse('2026-12-20'));
+ assert.equal(parse(xml)[0].term,'Winter');
+ for(const x of ['Winter','2027','news.google.com','ca.indeed.com','2026-12-15','Co-op'])assert.equal(parse(xml.replace(x,'other')).length,0);
+});
