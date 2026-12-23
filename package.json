@@ -8,7 +8,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "jobs:fetch": "node scripts/ingestion/fetch.mjs",
-    "test:ingestion": "node --test tests/ingestion.test.mjs",
+    "test:ingestion": "node --test tests/ingestion.test.mjs tests/external-board-sync.test.mjs",
     "jobs:sync": "node --env-file=.env.local scripts/ingestion/sync.mjs",
     "jobs:verify-sync": "node --env-file=.env.local scripts/ingestion/verify-sync.mjs"
   },

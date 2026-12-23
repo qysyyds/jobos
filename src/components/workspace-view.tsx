@@ -1,6 +1,7 @@
 'use client';
 import {useCallback,useEffect,useState} from 'react';
 import {PrivateLeads} from '@/components/private-leads';
+import {ExternalBoardLeads} from '@/components/external-board-leads';
 import Link from 'next/link';
 import directory from '@/data/employers-ca.json';
 import originalCohort from '@/data/original-employer-cohort.json';
@@ -76,7 +77,7 @@ export function WorkspaceView({view,dataInternships=false}:{view:View;dataIntern
  <p className="mb-3 text-sm text-muted-foreground">所选范围待投 {pendingTotal} · 近 72 小时新收录 {available.filter(recent).length} · 索引待核实 {available.filter(j=>j.description.startsWith('[Index]')).length}
  {latest>0&&<> · 最近看到岗位 {new Date(latest).toLocaleString('en-CA',{timeZone:'America/Toronto',dateStyle:'short',timeStyle:'short'})}（多伦多）</>}</p>
  <div className="flex flex-wrap gap-2">{['All','Winter','Summer'].map(t=><Button key={t} size="sm" aria-pressed={term===t} variant={term===t?'default':'outline'} onClick={()=>{setTerm(t);setPage(1)}}>{t} · {data.jobs.filter(j=>pending(j)&&dataTerm(j,now)&&(t==='All'||dataTerm(j,now)===t)).length}</Button>)}</div></Card>}
- {dataInternships&&<PrivateLeads term={term} user={data.userId}/>}
+ {dataInternships&&<><ExternalBoardLeads term={term} user={data.userId}/><PrivateLeads term={term} user={data.userId}/></>}
  {error&&<Card className="mb-4 border-red-300"><p role="alert">{error}</p></Card>}
  {(view==='Dashboard'||view==='Analytics')?<>
  <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">{[['Pending jobs',pendingTotal],['Saved jobs',data.saved.length],['Applications sent',submitted.length],['Reached interview',interviews.size],['Reached offer',offers.size]].map(([label,value])=><Card key={label}><p className="text-sm text-muted-foreground">{label}</p><p className="mt-4 text-3xl font-semibold">{value}</p></Card>)}</div>
