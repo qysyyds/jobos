@@ -1,0 +1,366 @@
+[
+  {
+    "id": "campus-connect",
+    "name": "Campus Connect",
+    "url": "https://outcomecampusconnect.ca/",
+    "category": "Student & co-op",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Student opportunities, co-op and internships."
+  },
+  {
+    "id": "arts",
+    "name": "Canada Council for the Arts",
+    "url": "https://careers.canadacouncil.ca/home.html#filter=p_web_site_id%3D100040%26p_published_to%3DWWW%26p_language%3DDEFAULT%26p_direct%3DY%26p_format%3DMOBILE%26p_include_exclude_from_list%3DN%26p_search%3D",
+    "category": "Government & public",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Public-sector administration and arts funding."
+  },
+  {
+    "id": "placement-spot",
+    "name": "CMAI: The Spot",
+    "url": "https://placementspot.ca/stages",
+    "category": "Student & co-op",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Transportation and aerospace work-integrated learning."
+  },
+  {
+    "id": "csa",
+    "name": "Canadian Space Agency",
+    "url": "https://www.asc-csa.gc.ca/eng/jobs/default.asp",
+    "category": "Government & public",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Space-related student programs and research."
+  },
+  {
+    "id": "careerbeacon",
+    "name": "CareerBeacon",
+    "url": "https://www.careerbeacon.com/",
+    "category": "General",
+    "priority": "high",
+    "mode": "index",
+    "description": "Canadian jobs, especially Atlantic Canada.",
+    "indexHost": "careerbeacon.com",
+    "indexPath": "/en/job"
+  },
+  {
+    "id": "charityvillage",
+    "name": "CharityVillage",
+    "url": "https://charityvillage.com/",
+    "category": "Nonprofit & research",
+    "priority": "medium",
+    "mode": "index",
+    "description": "Nonprofit administration, finance and operations.",
+    "indexHost": "charityvillage.com",
+    "indexPath": ""
+  },
+  {
+    "id": "communitech",
+    "name": "Communitech: Work In Tech",
+    "url": "https://www1.communitech.ca/jobs",
+    "category": "Technology & startups",
+    "priority": "high",
+    "mode": "index",
+    "description": "Technology, product, data, finance and business operations.",
+    "indexHost": "www1.communitech.ca",
+    "indexPath": "/jobs"
+  },
+  {
+    "id": "technata",
+    "name": "Discover Technata",
+    "url": "https://jobs.discovertechnata.com/",
+    "category": "Technology & startups",
+    "priority": "high",
+    "mode": "index",
+    "description": "Kanata and Canadian technology employers.",
+    "indexHost": "jobs.discovertechnata.com",
+    "indexPath": "/jobs"
+  },
+  {
+    "id": "eco",
+    "name": "ECO Canada",
+    "url": "https://eco.ca/new-practitioners/employment-support/job-board/",
+    "category": "Engineering & environment",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Environmental employment."
+  },
+  {
+    "id": "energy",
+    "name": "Energy Jobline",
+    "url": "https://www.energyjobline.com/",
+    "category": "Engineering & environment",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Energy, utilities and engineering."
+  },
+  {
+    "id": "engineers",
+    "name": "Engineers4Hire",
+    "url": "https://ospe.on.ca/members/careers/engineers4hire/",
+    "category": "Engineering & environment",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Engineering and STEM employment."
+  },
+  {
+    "id": "findyourjob",
+    "name": "FindYourJob.ca",
+    "url": "https://www.findyourjob.ca/",
+    "category": "General",
+    "priority": "high",
+    "mode": "index",
+    "description": "Waterloo, Wellington, Guelph and Dufferin employers.",
+    "indexHost": "findyourjob.ca",
+    "indexPath": ""
+  },
+  {
+    "id": "foundersbeta",
+    "name": "FoundersBeta",
+    "url": "https://www.foundersbeta.com/startup-jobs/",
+    "category": "Technology & startups",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Startup roles including product and marketing."
+  },
+  {
+    "id": "goodwork",
+    "name": "GoodWork",
+    "url": "https://www.goodwork.ca/",
+    "category": "Engineering & environment",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Sustainability and environmental opportunities."
+  },
+  {
+    "id": "gcjobs",
+    "name": "Government of Canada Jobs",
+    "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true&toggleLanguage=en",
+    "category": "Government & public",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Federal vacancies; check eligibility."
+  },
+  {
+    "id": "fswep",
+    "name": "Federal Student Work Experience Program",
+    "url": "https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html",
+    "category": "Student & co-op",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Federal student inventory; registration is not a specific vacancy."
+  },
+  {
+    "id": "jobbank",
+    "name": "Government of Canada: Job Bank",
+    "url": "https://www.jobbank.gc.ca/home",
+    "category": "General",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Official job search. XML redistribution requires a partner application."
+  },
+  {
+    "id": "agri",
+    "name": "Ontario: Agriculture and Food Jobs",
+    "url": "https://www.ontario.ca/page/agriculture-and-food-jobs-ontario",
+    "category": "Government & public",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Agriculture and food jobs."
+  },
+  {
+    "id": "hirediverse",
+    "name": "HireDiverse",
+    "url": "https://hirediverse.ca/",
+    "category": "General",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Employment for underrepresented job seekers."
+  },
+  {
+    "id": "humanmovement",
+    "name": "Human Movement Careers",
+    "url": "https://humanmovementcareers.com/",
+    "category": "Nonprofit & research",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Movement and health professions."
+  },
+  {
+    "id": "ops",
+    "name": "Ontario Public Service Careers",
+    "url": "https://www.gojobs.gov.on.ca/Jobs.aspx",
+    "category": "Government & public",
+    "priority": "high",
+    "mode": "index",
+    "description": "Ontario public-service opportunities; verify posting eligibility.",
+    "indexHost": "gojobs.gov.on.ca",
+    "indexPath": ""
+  },
+  {
+    "id": "indeed",
+    "name": "Indeed",
+    "url": "https://ca.indeed.com/",
+    "category": "General",
+    "priority": "high",
+    "mode": "existing",
+    "description": "Existing Canadian public search-index and private leads."
+  },
+  {
+    "id": "interninsider",
+    "name": "Intern Insider",
+    "url": "https://portal.uwaterloo.ca/jobslanding",
+    "category": "Student & co-op",
+    "priority": "high",
+    "mode": "manual",
+    "description": "Use Waterloo student portal access; no automated login or private-board extraction."
+  },
+  {
+    "id": "jobsscience",
+    "name": "Jobs Science",
+    "url": "https://jobsscience.ca/",
+    "category": "Nonprofit & research",
+    "priority": "high",
+    "mode": "index",
+    "description": "Science, quantitative research and research assistant roles.",
+    "indexHost": "jobsscience.ca",
+    "indexPath": ""
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "category": "General",
+    "priority": "high",
+    "mode": "existing",
+    "description": "Existing Canadian public search-index and private leads."
+  },
+  {
+    "id": "ontarioparks",
+    "name": "Ontario Parks Association",
+    "url": "https://ontariocampsassociation.ca/work-at-camp/job-postings/",
+    "category": "Nonprofit & research",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Camps and outdoor education employment."
+  },
+  {
+    "id": "parkscanada",
+    "name": "Parks Canada",
+    "url": "https://www.pc.gc.ca/en/agence-agency/emplois-jobs/etudiants-students",
+    "category": "Government & public",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Student opportunities, particularly spring and summer."
+  },
+  {
+    "id": "remotive",
+    "name": "Remotive",
+    "url": "https://remotive.io/remote-jobs",
+    "category": "Remote",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Remote jobs. Public API terms restrict sign-up-gated display and third-party redistribution."
+  },
+  {
+    "id": "sirc",
+    "name": "Sport Information Resource Centre",
+    "url": "https://sirc.ca/careers/",
+    "category": "Nonprofit & research",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Canadian sports employment and volunteering."
+  },
+  {
+    "id": "talent",
+    "name": "Talent.com",
+    "url": "https://talent.com/",
+    "category": "General",
+    "priority": "medium",
+    "mode": "index",
+    "description": "Aggregator; verify original employer listing.",
+    "indexHost": "talent.com",
+    "indexPath": ""
+  },
+  {
+    "id": "techtalent",
+    "name": "Tech Talent Canada",
+    "url": "https://jobs.techtalent.ca/",
+    "category": "Technology & startups",
+    "priority": "high",
+    "mode": "index",
+    "description": "Canadian technology employers.",
+    "indexHost": "jobs.techtalent.ca",
+    "indexPath": ""
+  },
+  {
+    "id": "volunteerwr",
+    "name": "Volunteer Action Centre",
+    "url": "https://volunteerwr.ca/index.php?MenuItemID=20",
+    "category": "Nonprofit & research",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Waterloo region volunteering; not necessarily paid or co-op eligible."
+  },
+  {
+    "id": "volunteercanada",
+    "name": "Volunteer Canada",
+    "url": "https://volunteer.ca/",
+    "category": "Nonprofit & research",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Volunteer opportunities; not automatically co-op employment."
+  },
+  {
+    "id": "wellfound",
+    "name": "Wellfound",
+    "url": "https://wellfound.com/",
+    "category": "Technology & startups",
+    "priority": "medium",
+    "mode": "index",
+    "description": "Startup roles; confirm country and work authorization.",
+    "indexHost": "wellfound.com",
+    "indexPath": "/jobs"
+  },
+  {
+    "id": "wwr",
+    "name": "We Work Remotely",
+    "url": "https://weworkremotely.com/#job-listings",
+    "category": "Remote",
+    "priority": "medium",
+    "mode": "rss",
+    "description": "Public RSS permitted with attribution; only explicit Canadian/worldwide student-term roles."
+  },
+  {
+    "id": "womenintech",
+    "name": "Women In Tech",
+    "url": "https://www.womentech.net/en-ca/node/24033",
+    "category": "Technology & startups",
+    "priority": "medium",
+    "mode": "manual",
+    "description": "Technology network and job discovery."
+  },
+  {
+    "id": "workcabin",
+    "name": "Work Cabin",
+    "url": "https://www.workcabin.ca/",
+    "category": "Engineering & environment",
+    "priority": "low",
+    "mode": "manual",
+    "description": "Environmental and conservation employment."
+  },
+  {
+    "id": "yc",
+    "name": "Y Combinator",
+    "url": "https://www.workatastartup.com/internships",
+    "category": "Technology & startups",
+    "priority": "medium",
+    "mode": "index",
+    "description": "Startup internships; confirm Canadian location or remote eligibility.",
+    "indexHost": "workatastartup.com",
+    "indexPath": "/jobs"
+  }
+]

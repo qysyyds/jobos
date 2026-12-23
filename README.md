@@ -108,3 +108,36 @@ Aon, Gallagher, PwC, Wawanesa, Swiss Re and Zurich, without changing any of the
 source checkpoints and identical replay were verified; three jobs were added.
 See `scripts/ingestion/original-actuarial-validation.json`. These are not 200
 completed original-directory integrations.
+
+## Waterloo external job boards
+
+Opportunities includes a searchable directory of the 38 external job boards
+provided in the WaterlooWorks list. Priorities are an editorial suggestion for
+math, analytics, finance and co-op search, not a statement of current openings.
+
+The six-hour cloud sync (shard 0) also runs a separate external-board lead
+collector. It preserves the existing employer catalog and LinkedIn/Indeed
+sources:
+
+- 11 public search-index adapters look for explicitly tagged Winter/Summer 2027
+  student postings on the configured board domains using Google News RSS.
+  These are leads, not a verified job-board API, and can return zero or stale
+  results. Original posting and Canadian location must be checked.
+- We Work Remotely has a direct, attribution-preserving public RSS adapter.
+  It requires an explicit eligible region, student title, relevant role,
+  recent publication and stated 2027 work term.
+- Other sources remain links (including Intern Insider through Waterloo's
+  student portal, federal student inventory, Job Bank and Remotive). They are
+  not scraped through login, and are not counted as feed integrations.
+
+Data lives in a new owner-only saved_searches record
+`jobos:external:boards:v1`. The Data Internships view shows source checks,
+term filtering, attribution, and expiring leads separately from verified
+employer catalog vacancies. A failed or empty read never deletes the existing
+employer catalog. This uses no new database migration or client-side secret.
+
+Validation: fixture tests include correct host, explicit work term, stale
+results, direct RSS attribution and eligible region, simulated blocked/zero
+results, idempotent replay, and mocked storage readback. Live acceptance on December 23, 2026: all 12 new adapters returned valid RSS responses; 7 index leads (5 Winter and 2 Summer) were saved to the owner-only record, read back, and replayed without alteration. The direct WWR feed returned zero eligible student-term matches. These are successful source checks, not 12 verified vacancy integrations. The next scheduled execution still needs monitoring. Public feed references:
+https://weworkremotely.com/remote-job-rss-feed and
+https://www.jobbank.gc.ca/reseau (partner XML access requirements).

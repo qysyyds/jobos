@@ -24,6 +24,8 @@ const reuse=process.argv.includes('--reuse');
 const args=process.argv.slice(2);
 if(!reuse&&!args.includes('--scope')&&!args.includes('--provider')&&(parseShard(args)?.index??0)===0){
  try{await (await import("./cloud-index.mjs")).cloudIndex(db)}catch(e){console.error("Cloud index failed",e.message);process.exitCode=1}
+ try{await (await import('./external-board-sync.mjs')).syncExternalBoards(db);}
+ catch(e){console.error('External board sync failed:',e.message);process.exitCode=1;}
  try{await import('./data-sync.mjs');console.log('Data internship refresh finished');}
  catch(e){console.error('Data internship refresh failed:',e.message);process.exitCode=1;}
 }
